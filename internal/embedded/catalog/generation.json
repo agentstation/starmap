@@ -1,12 +1,12 @@
 {
   "manifest_version": 2,
-  "generation_id": "bindings-a491da6a80c619a54fd9ef47e963465791dba55da01b6585330fcd9a2bbff0f9.local.1e254945b2da",
-  "generated_at": "2026-11-29T01:17:29.538572664Z",
+  "generation_id": "bindings-7e03519353a44f8c02f6bbaec96545df9c70233cefd5be1df89e94a5e3757c5a.local.cbdeaab6c654",
+  "generated_at": "2026-11-29T13:22:43.365811705Z",
   "schema_version": 19,
-  "semantic_checksum": "sha256:30548c59c0126c1c0790c32d22742d4ded3b65fb016a600efd23df30fea328bf",
+  "semantic_checksum": "sha256:6e125f728ff2f65f9bc2c8f2f604c08c28e21c1b9ebe1c2a381199107a72e601",
   "payload": {
-    "checksum": "sha256:0773fbeeaf3298d734b14f20e0f37443ab24f19d297b33ddb3030490b41bfb3b",
-    "size_bytes": 26871514,
+    "checksum": "sha256:6787899eba1452b9ef30a46620d7a00def303939c78a62379c7f9c5cfa826867",
+    "size_bytes": 26876147,
     "media_type": "application/vnd.agentstation.starmap.catalog+json"
   }
 }
