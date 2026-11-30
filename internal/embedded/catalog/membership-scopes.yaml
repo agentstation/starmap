@@ -7,8 +7,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:c58e06bcfa19ba7c48d8ec039af6b5d90e8ec3a50f4f127b2737c01231d83cb1
-    observed_at: "2026-11-29T22:43:05.455836514Z"
+    observation_id: observation:v4:c2ee3c5bd6df527d67514ab2fa4ffb9d1a0b1208a1255f0215e0a5848953f2d8
+    observed_at: "2026-11-30T08:14:45.62571219Z"
     model_ids:
     - deepseek-v4-flash-0731
     - deepseek-v4-flash-0731-us
@@ -83,8 +83,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:4420810e8b5eedc5a7420efa2d0023eda828e4485346fd06ffb3ed2bfc286981
-    observed_at: "2026-11-29T22:43:04.661029148Z"
+    observation_id: observation:v4:6f350e1507db86f3d5052dbc9645a63ba1223a3bb14fba509287ac5aee390c8a
+    observed_at: "2026-11-30T08:14:45.315152959Z"
     model_ids:
     - claude-fable-5
     - claude-fable-5-1
@@ -111,8 +111,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:0e9f87e8c5d4006f816446d3a711af383ac9ab46b54f663bf0f43175e30b9f84
-    observed_at: "2026-11-29T22:43:05.322952979Z"
+    observation_id: observation:v4:584573a0e4ca7c2ce0f5051fc3cae82dffa1e39d7c6380b25325352e0c3010df
+    observed_at: "2026-11-30T08:14:45.213766802Z"
     model_ids:
     - gpt-oss-120b
     - qwen-3.8-27b
@@ -126,8 +126,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:460bf027c3a6da6fe12f24b9eb21d642026ba957a7b0ed8914e11c3c1af0b55f
-    observed_at: "2026-11-29T22:43:04.771466949Z"
+    observation_id: observation:v4:acca5b102153ec115e5a3b515deb33d47c4374a2d6b2582499ba07ecd3c3534a
+    observed_at: "2026-11-30T08:14:45.381544424Z"
     model_ids:
     - BAAI/bge-base-en-v1.5
     - BAAI/bge-en-icl
@@ -276,7 +276,6 @@
     - nvidia/NVIDIA-Nemotron-3.5-Lightning
     - nvidia/NVIDIA-Nemotron-3.5-Super-VL
     - nvidia/Nemotron-3.5-ASR-Streaming-Multilingual-0.6b
-    - nvidia/Nemotron-Content-Safety-3.5
     - nvidia/llama-nemotron-embed-vl-1b-v2
     - openai/gpt-oss-120b
     - openai/gpt-oss-120b-Ultra
@@ -315,8 +314,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:785827079f4a8044a2e92ee558a6ec02f909e83ec831e48462810b18c48da2f4
-    observed_at: "2026-11-29T22:43:05.452513033Z"
+    observation_id: observation:v4:b4aedfda985507b52ac51905c98b22d1a48243c071b665050808c65833c68445
+    observed_at: "2026-11-30T08:14:45.42038263Z"
     model_ids:
     - deepseek-flash
     - deepseek-v4-pro
@@ -330,8 +329,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:57a367b47788a93e49bafc5bd34703845dbe92b7f63f6a592fd09873717c237a
-    observed_at: "2026-11-29T22:43:05.097620712Z"
+    observation_id: observation:v4:f56f0d2375fba419a31936e93d583b884492523ea1e0c822cb1efeec1eb7dfdc
+    observed_at: "2026-11-30T08:14:45.347548051Z"
     model_ids:
     - accounts/fireworks/models/deepseek-v4p1-flash
     - accounts/fireworks/models/deepseek-v4p1-flash-1017
@@ -382,8 +381,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:bf9b8c8d5af1dbe7f64f933c6f35640f83aba41fa6fc1778ff6e6fb3f6f3e73e
-    observed_at: "2026-11-29T22:43:04.658659136Z"
+    observation_id: observation:v4:e5f14ce92f236711ad5a22e3c049ba0f71ce4df20c09b4d28c093b445759885e
+    observed_at: "2026-11-30T08:14:45.171790034Z"
     model_ids:
     - antigravity-preview-05-2026
     - antigravity-preview-09-2026
@@ -460,8 +459,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:d983b7d93b2bbd97780db37ec5fe337f32b4bbaa58a384de9ee8056bd10dda71
-    observed_at: "2026-11-29T22:43:04.970021551Z"
+    observation_id: observation:v4:692a28e17cd767ecf0800200090a5befd718697bcbd1f9890c0f497d5bbcc10f
+    observed_at: "2026-11-30T08:14:45.394182725Z"
     model_ids:
     - allam-2-7b
     - canopylabs/orpheus-arabic-saudi
@@ -501,8 +500,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:487321c1c9d4af325a49e0af3eede2aad196681bb33debc4e5ff565240cef217
-    observed_at: "2026-11-29T22:43:04.816593697Z"
+    observation_id: observation:v4:93cfc82d35343042e68df20514a8f711c7a6709be6883984da60d7ec06e0351c
+    observed_at: "2026-11-30T08:14:45.613728049Z"
     model_ids:
     - codestral-2508
     - codestral-embed
@@ -565,8 +564,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:a30e7ed4b3bce4ced2016b822e4af2856a7788f8f40c2a5d1e57c67abb9ac28c
-    observed_at: "2026-11-29T22:43:05.028025441Z"
+    observation_id: observation:v4:1a6d10715149e1f04a3de372b946c0fc95737f81de1beb3b7942994bd7d36362
+    observed_at: "2026-11-30T08:14:45.583669442Z"
     model_ids:
     - kimi-k2.6
     - kimi-k2.7-code
@@ -583,8 +582,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:0cc6a1861b090d7a1c2277ec497866f9fc1c0b8c62600789272b5316be00043d
-    observed_at: "2026-11-29T22:43:05.485786537Z"
+    observation_id: observation:v4:67ba2a5b005e2494310b630eb3ce58aebee1b35a814015bfca1627cd58638f57
+    observed_at: "2026-11-30T08:14:46.151064303Z"
     model_ids:
     - chat-latest
     - chatgpt-image-latest
