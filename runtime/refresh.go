@@ -9,6 +9,7 @@ import (
 	"time"
 
 	"github.com/agentstation/starmap/internal/fleet"
+	"github.com/agentstation/starmap/internal/lease"
 	"github.com/agentstation/starmap/internal/sources/github"
 	"github.com/agentstation/starmap/pkg/catalogs"
 	"github.com/agentstation/starmap/pkg/errors"
@@ -397,7 +398,13 @@ func (r *Runtime) readSource(ctx context.Context, report *RefreshReport, epoch u
 		SourceIdentity: source.Identity(),
 	}
 
-	read, err := r.readWithRetry(ctx, source)
+	// A reactive source keeps its stream open after the read returns. The
+	// stream belongs to the lease holder, so it ends with this run's grant.
+	readCtx := ctx
+	if grant := r.lease.grantLifetime(epoch); grant != nil {
+		readCtx = lease.WithLifetime(ctx, grant)
+	}
+	read, err := r.readWithRetry(readCtx, source)
 	if canceled := ctx.Err(); canceled != nil {
 		err = stderrors.Join(err, canceled)
 	}
