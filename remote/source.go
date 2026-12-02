@@ -3,6 +3,7 @@ package remote
 import (
 	"context"
 	stderrors "errors"
+	"net/http"
 	"strings"
 	"sync"
 	"time"
@@ -174,15 +175,13 @@ func (s *Source) ReadOnce(ctx context.Context) (source.Read, error) {
 
 func (s *Source) readCurrent(ctx context.Context) (source.Read, error) {
 	chain, chainErr := s.subscriber.protocol.FetchSourceChain(ctx)
-	// An upstream that serves no chain answers with a status, and an origin
-	// answers with a not-found status. Both stay readable without disclosure.
-	// A transport failure and a malformed document carry no status, so the
-	// read reports them instead of guessing at an origin.
-	if chainErr != nil {
-		var apiErr *errors.APIError
-		if !stderrors.As(chainErr, &apiErr) || apiErr.StatusCode == 0 {
-			return source.Read{}, chainErr
-		}
+	// An upstream that serves no chain answers with a not-found status, so the
+	// read continues without a disclosure. Every other failure fails the read:
+	// a transport failure, a malformed document, a refused credential, and an
+	// unavailable upstream. The runtime then keeps its last verified
+	// generation and reports the source as unavailable.
+	if chainErr != nil && !chainUndisclosed(chainErr) {
+		return source.Read{}, chainErr
 	}
 	disclosed := chainErr == nil
 	if disclosed {
@@ -267,6 +266,13 @@ func (s *Source) start(ctx context.Context) error {
 	}
 	s.started = true
 	return nil
+}
+
+// chainUndisclosed reports whether the upstream answered that it serves no
+// source chain. Only a not-found status means that.
+func chainUndisclosed(err error) bool {
+	var apiErr *errors.APIError
+	return stderrors.As(err, &apiErr) && apiErr.StatusCode == http.StatusNotFound
 }
 
 // acceptChain bounds the disclosed cascade. A chain longer than the hop budget
