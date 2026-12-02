@@ -320,7 +320,7 @@ func TestExternalServerStorageMatrixStaysOptional(t *testing.T) {
 	}
 	for _, check := range []string{
 		`SERVER_STORAGE_MODULE=`,
-		`SERVER_STORAGE_MAX_NON_STANDARD_PACKAGES=130`,
+		`SERVER_STORAGE_MAX_NON_STANDARD_PACKAGES=131`,
 		`go list -deps -test`,
 		`starmap/pkg/catalogs/storage/s3`,
 		`starmap/remote`,
