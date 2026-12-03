@@ -2172,6 +2172,32 @@ paths:
               schema:
                 type: object
           description: OK
+        "404":
+          content:
+            application/json:
+              schema:
+                allOf:
+                - $ref: '#/components/schemas/error'
+                properties:
+                  data:
+                    type: object
+                  error:
+                    $ref: '#/components/schemas/response.Error'
+                type: object
+          description: Not Found
+        "503":
+          content:
+            application/json:
+              schema:
+                allOf:
+                - $ref: '#/components/schemas/error'
+                properties:
+                  data:
+                    type: object
+                  error:
+                    $ref: '#/components/schemas/response.Error'
+                type: object
+          description: Service Unavailable
       summary: Source chain manifest
       tags:
       - catalog
