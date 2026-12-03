@@ -254,6 +254,8 @@ The default source is the attested public GitHub channel. A caller that opens th
 - [type RetainedCatalogPermissionRequest](<#RetainedCatalogPermissionRequest>)
 - [type RetainedFile](<#RetainedFile>)
 - [type RetainedRecordReader](<#RetainedRecordReader>)
+- [type RetainedSchedulerIdentity](<#RetainedSchedulerIdentity>)
+  - [func InspectRetainedSchedulerIdentity\(ctx context.Context, directory string, owner DirectoryOwner, configured string\) \(RetainedSchedulerIdentity, error\)](<#InspectRetainedSchedulerIdentity>)
 - [type RetentionPolicy](<#RetentionPolicy>)
   - [func DefaultRetentionPolicy\(\) RetentionPolicy](<#DefaultRetentionPolicy>)
   - [func \(p RetentionPolicy\) Validate\(\) error](<#RetentionPolicy.Validate>)
@@ -292,6 +294,7 @@ The default source is the attested public GitHub channel. A caller that opens th
   - [func \(r \*Runtime\) UpdateObservations\(ctx context.Context, prepare func\(context.Context, ObservationInputs\) \(\[\]sources.Observation, error\), resets ...ObservationReset\) \(starmap.CatalogState, error\)](<#Runtime.UpdateObservations>)
   - [func \(r \*Runtime\) Updates\(\) \<\-chan starmap.CatalogState](<#Runtime.Updates>)
   - [func \(r \*Runtime\) UpstreamPublication\(\) \*SourcePublication](<#Runtime.UpstreamPublication>)
+- [type SchedulerIdentityOrigin](<#SchedulerIdentityOrigin>)
 - [type Source](<#Source>)
 - [type SourceAcquirer](<#SourceAcquirer>)
 - [type SourceAcquisitionRequest](<#SourceAcquisitionRequest>)
@@ -2442,7 +2445,7 @@ type OwnedSource interface {
 ```
 
 <a name="OwnerRecordStatus"></a>
-## type [OwnerRecordStatus](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L14>)
+## type [OwnerRecordStatus](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L16>)
 
 OwnerRecordStatus describes a stored binding, not an active lock or seed verification.
 
@@ -2468,7 +2471,7 @@ const (
 ```
 
 <a name="InspectDirectoryOwnerRecord"></a>
-### func [InspectDirectoryOwnerRecord](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L31>)
+### func [InspectDirectoryOwnerRecord](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L53>)
 
 ```go
 func InspectDirectoryOwnerRecord(ctx context.Context, directory string, owner DirectoryOwner, identity string) (OwnerRecordStatus, error)
@@ -2655,6 +2658,28 @@ RetainedRecordReader reads a record from a verified backup with the supplied byt
 ```go
 type RetainedRecordReader = privatefiles.RetainedRecordReader
 ```
+
+<a name="RetainedSchedulerIdentity"></a>
+## type [RetainedSchedulerIdentity](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L45-L49>)
+
+RetainedSchedulerIdentity reports the scheduler identity that a runtime directory retains. Identity and Origin have values only when Status is OwnerRecordMatches. OwnerRecordAbsent means the directory, owner record, or instance seed does not exist yet, so the next Open selects the identity.
+
+```go
+type RetainedSchedulerIdentity struct {
+    Status   OwnerRecordStatus
+    Identity string
+    Origin   SchedulerIdentityOrigin
+}
+```
+
+<a name="InspectRetainedSchedulerIdentity"></a>
+### func [InspectRetainedSchedulerIdentity](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L66>)
+
+```go
+func InspectRetainedSchedulerIdentity(ctx context.Context, directory string, owner DirectoryOwner, configured string) (RetainedSchedulerIdentity, error)
+```
+
+InspectRetainedSchedulerIdentity reads the scheduler identity that Open would use for the directory, without writes or locks. It accepts an active runtime. The configured value is the identity override. Pass an empty value when the deployment has no override. A record that binds another owner or another override reports OwnerRecordConflict. The result does not verify active ownership, migration completion, or fleet fencing.
 
 <a name="RetentionPolicy"></a>
 ## type [RetentionPolicy](<https://github.com/agentstation/starmap/blob/main/runtime/retention_policy.go#L12-L19>)
@@ -3008,6 +3033,26 @@ func (r *Runtime) UpstreamPublication() *SourcePublication
 ```
 
 UpstreamPublication returns a caller\-owned copy of the accepted source run record. It returns nil when the source supplies no run receipt. The artifact manifest stays unchanged.
+
+<a name="SchedulerIdentityOrigin"></a>
+## type [SchedulerIdentityOrigin](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L32>)
+
+SchedulerIdentityOrigin names the setting or record that defines a retained scheduler identity.
+
+```go
+type SchedulerIdentityOrigin string
+```
+
+<a name="SchedulerIdentityConfigured"></a>
+
+```go
+const (
+    // SchedulerIdentityConfigured means the owner record binds the configured identity override.
+    SchedulerIdentityConfigured SchedulerIdentityOrigin = "configured"
+    // SchedulerIdentityInstanceSeed means the identity derives from the retained instance seed and the owner.
+    SchedulerIdentityInstanceSeed SchedulerIdentityOrigin = "instance_seed"
+)
+```
 
 <a name="Source"></a>
 ## type [Source](<https://github.com/agentstation/starmap/blob/main/runtime/vocabulary.go#L20>)

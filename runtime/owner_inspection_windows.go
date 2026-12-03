@@ -10,13 +10,13 @@ import (
 
 const ownerRecordInspectionSupported = true
 
-func openOwnerRecordForInspection(root *os.Root) (*os.File, error) {
+func openRecordForInspection(root *os.Root, record string) (*os.File, error) {
 	parent, err := root.Open(".")
 	if err != nil {
 		return nil, err
 	}
 	defer func() { _ = parent.Close() }()
-	name, err := windows.NewNTUnicodeString(ownerRecordName)
+	name, err := windows.NewNTUnicodeString(record)
 	if err != nil {
 		return nil, err
 	}
@@ -34,7 +34,7 @@ func openOwnerRecordForInspection(root *os.Root) (*os.File, error) {
 		if native, ok := err.(windows.NTStatus); ok {
 			err = native.Errno()
 		}
-		return nil, &os.PathError{Op: "inspect runtime owner", Path: ownerRecordName, Err: err}
+		return nil, &os.PathError{Op: "inspect runtime owner", Path: record, Err: err}
 	}
-	return os.NewFile(uintptr(handle), filepath.Join(root.Name(), ownerRecordName)), nil
+	return os.NewFile(uintptr(handle), filepath.Join(root.Name(), record)), nil
 }
