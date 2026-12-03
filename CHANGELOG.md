@@ -7,6 +7,10 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- `runtime.InspectRetainedSchedulerIdentity` reports the scheduler identity that `Open` would use for a runtime directory and its origin, the configured override or the retained instance seed. It reads without writes or locks, so it is safe while a runtime is active (#337).
+
 ### Fixed
 
 - A cascaded source read fails when the upstream source chain answers with an error other than 404. Before, an upstream 503 or 500 was treated as a source that serves no chain, so the status reported a healthy source. Now the runtime reports the source as unavailable, records the reason, and keeps the last verified generation.
