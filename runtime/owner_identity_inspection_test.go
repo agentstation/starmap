@@ -1,10 +1,12 @@
 package runtime
 
 import (
+	"crypto/sha256"
 	"io/fs"
 	"maps"
 	"os"
 	"path/filepath"
+	"slices"
 	"testing"
 	"time"
 )
@@ -13,27 +15,68 @@ type inspectedEntry struct {
 	size    int64
 	mode    fs.FileMode
 	modTime time.Time
+	content [sha256.Size]byte
 }
 
 // snapshotRuntimeTree records each entry so a test can prove that inspection wrote nothing.
+// It reads each entry with os.Lstat, not fs.DirEntry.Info: on Windows the directory
+// listing returns the metadata that NTFS keeps in the parent index, and NTFS can
+// refresh that copy when another call opens the file. A regular file also records
+// its content digest.
 func snapshotRuntimeTree(t *testing.T, directory string) map[string]inspectedEntry {
 	t.Helper()
 	tree := make(map[string]inspectedEntry)
-	err := filepath.WalkDir(directory, func(path string, entry fs.DirEntry, err error) error {
+	err := filepath.WalkDir(directory, func(path string, _ fs.DirEntry, err error) error {
 		if err != nil {
 			return err
 		}
-		info, err := entry.Info()
+		info, err := os.Lstat(path)
 		if err != nil {
 			return err
 		}
-		tree[path] = inspectedEntry{size: info.Size(), mode: info.Mode(), modTime: info.ModTime()}
+		entry := inspectedEntry{size: info.Size(), mode: info.Mode(), modTime: info.ModTime()}
+		if info.Mode().IsRegular() {
+			data, err := os.ReadFile(path)
+			if err != nil {
+				return err
+			}
+			entry.content = sha256.Sum256(data)
+		}
+		tree[path] = entry
 		return nil
 	})
 	if err != nil {
 		t.Fatal(err)
 	}
 	return tree
+}
+
+// wantRuntimeTreeUnchanged fails with each entry that differs from the snapshot.
+func wantRuntimeTreeUnchanged(t *testing.T, directory string, before map[string]inspectedEntry) {
+	t.Helper()
+	after := snapshotRuntimeTree(t, directory)
+	if maps.Equal(before, after) {
+		return
+	}
+	for _, path := range slices.Sorted(maps.Keys(maps.Collect(func(yield func(string, struct{}) bool) {
+		for path := range before {
+			if !yield(path, struct{}{}) {
+				return
+			}
+		}
+		for path := range after {
+			if !yield(path, struct{}{}) {
+				return
+			}
+		}
+	}))) {
+		old, hadOld := before[path]
+		current, hasCurrent := after[path]
+		if hadOld != hasCurrent || old != current {
+			t.Errorf("%s: before %+v (present %t), after %+v (present %t)", path, old, hadOld, current, hasCurrent)
+		}
+	}
+	t.Fatal("inspection changed the runtime directory")
 }
 
 func wantRetainedIdentity(t *testing.T, got RetainedSchedulerIdentity, err error, want RetainedSchedulerIdentity) {
@@ -146,9 +189,7 @@ func TestRetainedSchedulerIdentityAbsentWithoutWrites(t *testing.T) {
 			before := snapshotRuntimeTree(t, directory)
 			got, err := InspectRetainedSchedulerIdentity(t.Context(), directory, owner, "")
 			wantRetainedIdentity(t, got, err, RetainedSchedulerIdentity{Status: OwnerRecordAbsent})
-			if after := snapshotRuntimeTree(t, directory); !maps.Equal(before, after) {
-				t.Fatal("inspection changed the runtime directory")
-			}
+			wantRuntimeTreeUnchanged(t, directory, before)
 		})
 	}
 }
@@ -200,9 +241,7 @@ func TestRetainedSchedulerIdentityRefusesInvalidSeedState(t *testing.T) {
 			before := snapshotRuntimeTree(t, directory)
 			got, err := InspectRetainedSchedulerIdentity(t.Context(), directory, owner, "")
 			wantRetainedIdentity(t, got, err, RetainedSchedulerIdentity{Status: OwnerRecordConflict})
-			if after := snapshotRuntimeTree(t, directory); !maps.Equal(before, after) {
-				t.Fatal("inspection changed the runtime directory")
-			}
+			wantRuntimeTreeUnchanged(t, directory, before)
 		})
 	}
 }
