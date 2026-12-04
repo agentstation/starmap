@@ -19,10 +19,9 @@ type inspectedEntry struct {
 }
 
 // snapshotRuntimeTree records each entry so a test can prove that inspection wrote nothing.
-// It reads each entry with os.Lstat, not fs.DirEntry.Info: on Windows the directory
-// listing returns the metadata that NTFS keeps in the parent index, and NTFS can
-// refresh that copy when another call opens the file. A regular file also records
-// its content digest.
+// It reads each entry with os.Lstat, not fs.DirEntry.Info. On Windows, the directory
+// listing returns the metadata copy in the parent index. NTFS can refresh that copy
+// when another call opens the file. A regular file also records its content digest.
 func snapshotRuntimeTree(t *testing.T, directory string) map[string]inspectedEntry {
 	t.Helper()
 	tree := make(map[string]inspectedEntry)
@@ -58,18 +57,14 @@ func wantRuntimeTreeUnchanged(t *testing.T, directory string, before map[string]
 	if maps.Equal(before, after) {
 		return
 	}
-	for _, path := range slices.Sorted(maps.Keys(maps.Collect(func(yield func(string, struct{}) bool) {
-		for path := range before {
-			if !yield(path, struct{}{}) {
-				return
-			}
+	paths := slices.Collect(maps.Keys(before))
+	for path := range after {
+		if _, ok := before[path]; !ok {
+			paths = append(paths, path)
 		}
-		for path := range after {
-			if !yield(path, struct{}{}) {
-				return
-			}
-		}
-	}))) {
+	}
+	slices.Sort(paths)
+	for _, path := range paths {
 		old, hadOld := before[path]
 		current, hasCurrent := after[path]
 		if hadOld != hasCurrent || old != current {
