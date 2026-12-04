@@ -21,7 +21,11 @@ type inspectedEntry struct {
 // snapshotRuntimeTree records each entry so a test can prove that inspection wrote nothing.
 // It reads each entry with os.Lstat, not fs.DirEntry.Info. On Windows, the directory
 // listing returns the metadata copy in the parent index. NTFS can refresh that copy
-// when another call opens the file. A regular file also records its content digest.
+// when another call opens the file.
+//
+// A regular file also records its content digest. A lock file is the exception.
+// On Windows, an active owner holds a byte-range lock on it, so a read fails. Its
+// size, mode, and time still show a write.
 func snapshotRuntimeTree(t *testing.T, directory string) map[string]inspectedEntry {
 	t.Helper()
 	tree := make(map[string]inspectedEntry)
@@ -34,7 +38,7 @@ func snapshotRuntimeTree(t *testing.T, directory string) map[string]inspectedEnt
 			return err
 		}
 		entry := inspectedEntry{size: info.Size(), mode: info.Mode(), modTime: info.ModTime()}
-		if info.Mode().IsRegular() {
+		if info.Mode().IsRegular() && filepath.Base(path) != directoryLockName {
 			data, err := os.ReadFile(path)
 			if err != nil {
 				return err
@@ -104,9 +108,7 @@ func TestRetainedSchedulerIdentityMatchesActiveRuntime(t *testing.T) {
 			wantRetainedIdentity(t, got, err, RetainedSchedulerIdentity{
 				Status: OwnerRecordMatches, Identity: connected.Status().InstanceIdentity, Origin: test.origin,
 			})
-			if after := snapshotRuntimeTree(t, directory); !maps.Equal(before, after) {
-				t.Fatalf("inspection changed the runtime directory:\nbefore %v\nafter  %v", before, after)
-			}
+			wantRuntimeTreeUnchanged(t, directory, before)
 			other, err := Open(t.Context(), WithStateDirectory(directory), WithCatalogSource("embedded"), WithAcquisitionEnabled(false))
 			if other != nil {
 				_ = other.Close()
