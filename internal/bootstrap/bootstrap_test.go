@@ -72,14 +72,28 @@ func TestEmbeddedBootstrapManifestMatchesCanonicalCatalog(t *testing.T) {
 	if err != nil {
 		t.Fatalf("Groq GPT OSS offering: %v", err)
 	}
+	// The provider sets these prices, and each scheduled generation can change
+	// them. The expected values are the authored record that the build reads,
+	// so the test proves that each per-million price reaches the offering.
+	authored := authoredTokenPrices(t, "catalog/providers/groq/models/openai/gpt-oss-120b.yaml")
 	if groqGPTOSS.Pricing == nil || groqGPTOSS.Pricing.Tokens == nil ||
 		groqGPTOSS.Pricing.Tokens.Input == nil ||
 		groqGPTOSS.Pricing.Tokens.Output == nil ||
-		groqGPTOSS.Pricing.Tokens.CacheRead == nil ||
-		groqGPTOSS.Pricing.Tokens.Input.Per1M != 0.15 ||
-		groqGPTOSS.Pricing.Tokens.Output.Per1M != 0.60 ||
-		groqGPTOSS.Pricing.Tokens.CacheRead.Per1M != 0.075 {
-		t.Fatalf("Groq GPT OSS per-million pricing = %#v", groqGPTOSS.Pricing)
+		groqGPTOSS.Pricing.Tokens.CacheRead == nil {
+		t.Fatalf("Groq GPT OSS token pricing is incomplete: %#v", groqGPTOSS.Pricing)
+	}
+	built := map[string]float64{
+		"input":      groqGPTOSS.Pricing.Tokens.Input.Per1M,
+		"output":     groqGPTOSS.Pricing.Tokens.Output.Per1M,
+		"cache_read": groqGPTOSS.Pricing.Tokens.CacheRead.Per1M,
+	}
+	for kind, want := range authored {
+		if want <= 0 {
+			t.Fatalf("authored Groq GPT OSS %s per-million price = %v; want a positive price", kind, want)
+		}
+		if built[kind] != want {
+			t.Fatalf("Groq GPT OSS %s per-million price = %v; authored record has %v", kind, built[kind], want)
+		}
 	}
 	providerYAMLCount := 0
 	if err := fs.WalkDir(embedded.FS, "catalog/providers", func(path string, entry fs.DirEntry, err error) error {
@@ -495,4 +509,34 @@ func countEmbeddedModelYAML(t testing.TB, root string) int {
 		t.Fatalf("walk embedded model YAML under %s: %v", root, err)
 	}
 	return count
+}
+
+// authoredTokenPrices reads the per-million token prices of one embedded
+// provider-model record directly from its YAML, apart from the catalog build.
+func authoredTokenPrices(t *testing.T, path string) map[string]float64 {
+	t.Helper()
+	data, err := embedded.FS.ReadFile(path)
+	if err != nil {
+		t.Fatalf("read %s: %v", path, err)
+	}
+	type price struct {
+		Per1M *float64 `yaml:"per_1m"`
+	}
+	var record struct {
+		Pricing struct {
+			Tokens map[string]price `yaml:"tokens"`
+		} `yaml:"pricing"`
+	}
+	if err := yaml.Unmarshal(data, &record); err != nil {
+		t.Fatalf("decode %s: %v", path, err)
+	}
+	prices := map[string]float64{}
+	for _, kind := range []string{"input", "output", "cache_read"} {
+		entry, ok := record.Pricing.Tokens[kind]
+		if !ok || entry.Per1M == nil {
+			t.Fatalf("%s has no %s per_1m price", path, kind)
+		}
+		prices[kind] = *entry.Per1M
+	}
+	return prices
 }
