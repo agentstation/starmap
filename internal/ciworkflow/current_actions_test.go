@@ -12,16 +12,16 @@ func TestActiveWorkflowsUseReviewedCurrentActions(t *testing.T) {
 	approved := map[string]string{
 		"oven-sh/setup-bun":               "0c5077e51419868618aeaa5fe8019c62421857d6", // v2
 		"actions/checkout":                "3d3c42e5aac5ba805825da76410c181273ba90b1", // v7.0.1
-		"actions/setup-go":                "b7ad1dad31e06c5925ef5d2fc7ad053ef454303e", // v7.0.0
+		"actions/setup-go":                "d8cbb8045d7f43706b9177cceb36c1f91a6644d5", // v7.1.0
 		"actions/attest-build-provenance": "4d101475d8b20a2381f78447822ac1eab6504dd8", // v4.2.2
 		"actions/upload-artifact":         "cf430e030ddbb5b0abf93d22962f4752f3646cd9", // v7.0.2
 		"actions/download-artifact":       "9000827ccba6bdab643e8b6fd33ac0654aef8333", // v8.0.2
-		"actions/create-github-app-token": "64ab729a6294000f5aa4a4bc0b73d1f32bc45510", // v3.3.0
+		"actions/create-github-app-token": "f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc", // v3.4.0
 
-		"anchore/sbom-action/download-syft": "66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c", // v0.24.3
-		"docker/login-action":               "dbcb813823bdd20940b903addbd779551569679f", // v4.6.0
+		"anchore/sbom-action/download-syft": "dfcb83b97731532d72be422cbc51ee64adb6fd56", // v0.24.4
+		"docker/login-action":               "8aa5831fb8d48d8f76594c7ddde61ae58019f550", // v4.8.0
 		"goreleaser/goreleaser-action":      "a4f02ab5355a589de60d917a659ce617ed19b3de", // v7.3.0
-		"oras-project/setup-oras":           "005458ad77f1c8facd38a094e4af2e69e5607ff4", // v2.0.2
+		"oras-project/setup-oras":           "ac735097e22fe643015b0d19645f7c9a69942128", // v2.0.4
 	}
 	seen := make(map[string]bool, len(approved))
 	use := regexp.MustCompile(`uses:\s+([^@\s]+)@([0-9a-f]{40})(?:\s|$)`)
