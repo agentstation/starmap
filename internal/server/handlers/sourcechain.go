@@ -10,14 +10,27 @@ import (
 )
 
 // HandleCatalogSourceChain handles GET /api/v1/catalog/source-chain.
+//
+// A server without a connected runtime has no instance identity, so it serves
+// no chain. It answers with a not-found status, which a downstream reads as an
+// origin without a disclosed chain. Any other failure to build the document
+// answers with an unavailable status, which a downstream reads as an outage.
+//
 // @Summary Source chain manifest
 // @Description Safe identities and bounded detail for each cascade hop
 // @Tags catalog
 // @Produce json
 // @Success 200 {object} object
+// @Failure 404 {object} response.Response{error=response.Error}
+// @Failure 503 {object} response.Response{error=response.Error}
 // @Router /api/v1/catalog/source-chain [get].
 func (h *Handlers) HandleCatalogSourceChain(w http.ResponseWriter, _ *http.Request) {
-	chain := SourceChainOf(h.app.RuntimeStatus())
+	runtimeStatus := h.app.RuntimeStatus()
+	if runtimeStatus.InstanceIdentity == "" {
+		response.NotFound(w, "Source chain not served", "this server has no connected runtime")
+		return
+	}
+	chain := SourceChainOf(runtimeStatus)
 	data, err := protocol.MarshalSourceChain(chain)
 	if err != nil {
 		response.ServiceUnavailable(w, "Source chain not available")
