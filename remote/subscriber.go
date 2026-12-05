@@ -32,8 +32,11 @@ type Subscriber struct {
 	protocol *protocol.Client
 	client   *starmap.Client
 
-	mu              sync.Mutex
-	state           lifecycleState
+	mu    sync.Mutex
+	state lifecycleState
+	// closed reports that Close or shutdown ended the lifecycle for good. A
+	// lifecycle that ended only with its lifetime can start again.
+	closed          bool
 	cancel          context.CancelFunc
 	done            chan struct{}
 	lastEventID     string
@@ -406,6 +409,7 @@ func (s *Subscriber) shutdown(ctx context.Context) error {
 
 func (s *Subscriber) stop() <-chan struct{} {
 	s.mu.Lock()
+	s.closed = true
 	cancel := s.cancel
 	done := s.done
 	if s.state == stateIdle {
@@ -425,6 +429,41 @@ func (s *Subscriber) stop() <-chan struct{} {
 		cancel()
 	}
 	return done
+}
+
+// restart returns a lifecycle that ended with its lifetime to idle, so its
+// owner can start it again under a new lifetime. It waits until the ended run
+// exits. A closed subscriber stays closed.
+func (s *Subscriber) restart(ctx context.Context) error {
+	s.mu.Lock()
+	done, closed := s.done, s.closed
+	s.mu.Unlock()
+	if closed {
+		return &errors.ConflictError{
+			Resource: "remote catalog subscriber", Expected: "idle", Actual: stateStopped.String(),
+			Message: "the subscriber is closed",
+		}
+	}
+	if done != nil {
+		select {
+		case <-done:
+		case <-ctx.Done():
+			return ctx.Err()
+		}
+	}
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	if s.closed || s.state != stateStopped {
+		return &errors.ConflictError{
+			Resource: "remote catalog subscriber", Expected: stateStopped.String(), Actual: s.state.String(),
+			Message: "only a lifecycle that ended with its lifetime can start again",
+		}
+	}
+	s.state = stateIdle
+	s.streamState = StreamStateIdle
+	s.cancel = nil
+	s.done = nil
+	return nil
 }
 
 func (s *Subscriber) run(

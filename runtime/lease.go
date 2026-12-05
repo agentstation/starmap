@@ -95,7 +95,13 @@ type leaseKeeper struct {
 	state   leaseState
 	stopped bool
 
-	stopOnce    sync.Once
+	stopOnce sync.Once
+
+	// lifetime ends with the held grant. Renewal runs under it. It ends when
+	// the lease is lost, when a new grant replaces it, or when the runtime
+	// closes. Source work that belongs to the lease holder, such as an event
+	// stream, ends with it.
+	lifetime    context.Context
 	cancelRenew context.CancelFunc
 }
 
@@ -189,6 +195,7 @@ func (k *leaseKeeper) take(ctx context.Context) error {
 	k.state = leaseHeld
 	previous := k.cancelRenew
 	renewCtx, cancel := context.WithCancel(k.base)
+	k.lifetime = renewCtx
 	k.cancelRenew = cancel
 	k.mu.Unlock()
 
@@ -260,6 +267,11 @@ func (k *leaseKeeper) renewOnce(ctx context.Context) error {
 	}
 	if err != nil {
 		k.state = leaseLost
+		// The lost grant ends its lifetime. Source work that belongs to the
+		// lease holder stops with it, and renewal returns after this attempt.
+		if k.cancelRenew != nil {
+			k.cancelRenew()
+		}
 		k.mu.Unlock()
 		if capabilityLost {
 			k.release(current)
@@ -335,6 +347,24 @@ func (k *leaseKeeper) grant(epoch uint64) (Lease, error) {
 		}
 	}
 	return current, nil
+}
+
+// grantLifetime returns the lifetime of the held grant with the given epoch.
+// A grant that already ended returns an ended context, so a stale read starts
+// no work. A deployment without a lease store returns nil, because no grant
+// bounds its work.
+func (k *leaseKeeper) grantLifetime(epoch uint64) context.Context {
+	if k == nil || k.store == nil {
+		return nil
+	}
+	k.mu.RLock()
+	defer k.mu.RUnlock()
+	if k.state == leaseHeld && !k.stopped && k.lease.Epoch == epoch && k.lifetime != nil {
+		return k.lifetime
+	}
+	ended, cancel := context.WithCancel(context.Background())
+	cancel()
+	return ended
 }
 
 // status reports the current lease state.
