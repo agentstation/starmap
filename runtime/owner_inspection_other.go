@@ -6,6 +6,6 @@ import "os"
 
 const ownerRecordInspectionSupported = false
 
-func openOwnerRecordForInspection(_ *os.Root) (*os.File, error) {
+func openRecordForInspection(_ *os.Root, _ string) (*os.File, error) {
 	return nil, os.ErrPermission
 }

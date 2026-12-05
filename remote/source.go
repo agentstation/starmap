@@ -3,10 +3,12 @@ package remote
 import (
 	"context"
 	stderrors "errors"
+	"net/http"
 	"strings"
 	"sync"
 	"time"
 
+	"github.com/agentstation/starmap/internal/lease"
 	"github.com/agentstation/starmap/pkg/catalogs"
 	protocol "github.com/agentstation/starmap/pkg/catalogs/remote"
 	"github.com/agentstation/starmap/pkg/catalogs/storage"
@@ -44,9 +46,11 @@ type SourceConfig struct {
 // verified generation, the sanitized upstream chain, and the propagated
 // channel time of the origin.
 //
-// The source owns one background lifecycle. Read starts it once, and Close
-// stops it. A read context never bounds the stream, because one refresh run is
-// far shorter than one subscription.
+// The source owns one background lifecycle. Read starts it, and Close stops
+// it. A read context never bounds the stream, because one refresh run is far
+// shorter than one subscription. A lease grant that the read carries does
+// bound it, because the stream belongs to the lease holder. The first read
+// under a later grant starts the lifecycle again.
 type Source struct {
 	subscriber *Subscriber
 	store      storage.Store
@@ -56,6 +60,9 @@ type Source struct {
 
 	startMu sync.Mutex
 	started bool
+	// lifetime ends when the lease grant that the running lifecycle started
+	// under ends. It never ends for a read that carries no grant.
+	lifetime context.Context
 
 	mu                sync.Mutex
 	lastGenerationID  string
@@ -174,15 +181,13 @@ func (s *Source) ReadOnce(ctx context.Context) (source.Read, error) {
 
 func (s *Source) readCurrent(ctx context.Context) (source.Read, error) {
 	chain, chainErr := s.subscriber.protocol.FetchSourceChain(ctx)
-	// An upstream that serves no chain answers with a status, and an origin
-	// answers with a not-found status. Both stay readable without disclosure.
-	// A transport failure and a malformed document carry no status, so the
-	// read reports them instead of guessing at an origin.
-	if chainErr != nil {
-		var apiErr *errors.APIError
-		if !stderrors.As(chainErr, &apiErr) || apiErr.StatusCode == 0 {
-			return source.Read{}, chainErr
-		}
+	// An upstream that serves no chain answers with a not-found status, so the
+	// read continues without a disclosure. Every other failure fails the read:
+	// a transport failure, a malformed document, a refused credential, and an
+	// unavailable upstream. The runtime then keeps its last verified
+	// generation and reports the source as unavailable.
+	if chainErr != nil && !chainUndisclosed(chainErr) {
+		return source.Read{}, chainErr
 	}
 	disclosed := chainErr == nil
 	if disclosed {
@@ -239,9 +244,11 @@ func (s *Source) readCurrent(ctx context.Context) (source.Read, error) {
 	return read, nil
 }
 
-// start opens the subscriber lifecycle once. The lifetime outlives one refresh
-// run, so the source detaches the read context from its cancel signal and
-// keeps its values.
+// start opens the subscriber lifecycle. The lifetime outlives one refresh run,
+// so the source detaches the read context from its cancel signal and keeps its
+// values. A lease grant that the read carries still ends the lifecycle. After
+// that grant ends, the next read starts the lifecycle again under its own
+// grant.
 //
 // A failed start is never sticky. An upstream that refuses the first
 // credential must not disable this source for the life of the process. The
@@ -254,19 +261,63 @@ func (s *Source) start(ctx context.Context) error {
 	s.startMu.Lock()
 	defer s.startMu.Unlock()
 	if s.started {
-		s.subscriber.mu.Lock()
-		state := s.subscriber.state
-		s.subscriber.mu.Unlock()
-		if state != stateRunning {
-			return &errors.ConflictError{Resource: "remote catalog source", Expected: "running", Actual: state.String(), Message: "the source lifecycle has ended"}
+		if s.lifetime.Err() == nil {
+			s.subscriber.mu.Lock()
+			state := s.subscriber.state
+			s.subscriber.mu.Unlock()
+			if state != stateRunning {
+				return &errors.ConflictError{Resource: "remote catalog source", Expected: "running", Actual: state.String(), Message: "the source lifecycle has ended"}
+			}
+			return nil
 		}
-		return nil
+		// The grant that bounded the running lifecycle ended, so its stream
+		// ended too. This read starts the lifecycle again under its own grant.
+		if err := s.subscriber.restart(ctx); err != nil {
+			return err
+		}
+		s.started = false
 	}
-	if err := s.subscriber.start(ctx, context.WithoutCancel(ctx)); err != nil {
+	lifetime, run, release := lifecycleContext(ctx)
+	if lifetime.Err() != nil {
+		release()
+		return &errors.ConflictError{
+			Resource: "remote catalog source", Expected: "held lease", Actual: "lease ended",
+			Message: "the lease grant of this read ended before the source lifecycle started",
+		}
+	}
+	if err := s.subscriber.start(ctx, run); err != nil {
+		release()
 		return err
 	}
 	s.started = true
+	s.lifetime = lifetime
 	return nil
+}
+
+// lifecycleContext returns the lifetime that ends the subscriber lifecycle and
+// the context that the lifecycle runs under. The run context keeps the values
+// of the read context and drops its cancel signal. When the read carries a
+// lease grant, both end with that grant. The release function ends the run
+// context early for a lifecycle that did not start.
+func lifecycleContext(ctx context.Context) (lifetime, run context.Context, release func()) {
+	detached := context.WithoutCancel(ctx)
+	grant, bound := lease.Lifetime(ctx)
+	if !bound {
+		return detached, detached, func() {}
+	}
+	run, cancel := context.WithCancelCause(detached)
+	stop := context.AfterFunc(grant, func() { cancel(context.Cause(grant)) })
+	return grant, run, func() {
+		stop()
+		cancel(nil)
+	}
+}
+
+// chainUndisclosed reports whether the upstream answered that it serves no
+// source chain. Only a not-found status means that.
+func chainUndisclosed(err error) bool {
+	var apiErr *errors.APIError
+	return stderrors.As(err, &apiErr) && apiErr.StatusCode == http.StatusNotFound
 }
 
 // acceptChain bounds the disclosed cascade. A chain longer than the hop budget

@@ -46,7 +46,7 @@ Package handlers provides HTTP request handlers for the Starmap API.
 
 
 <a name="SourceChainOf"></a>
-## func [SourceChainOf](<https://github.com/agentstation/starmap/blob/main/internal/server/handlers/sourcechain.go#L36>)
+## func [SourceChainOf](<https://github.com/agentstation/starmap/blob/main/internal/server/handlers/sourcechain.go#L49>)
 
 ```go
 func SourceChainOf(status status.Status) protocol.SourceChain
@@ -123,13 +123,17 @@ func (h *Handlers) HandleCatalogPermission(writer http.ResponseWriter, request *
 HandleCatalogPermission serves a finite receipt independently of catalog availability. The reader owns issuance or relay validation. This handler never creates or renews a receipt. @Summary Current catalog permission receipt @Description Returns the confirmed upstream receipt with its original expiry. Catalog activation is not required. Unavailable permission returns 503. @Tags catalog @Produce application/vnd.agentstation.starmap.catalog\-permission\+json @Success 200 \{object\} catalogs.CatalogPermissionEnvelope @Failure 401 \{object\} response.Response @Failure 503 \{object\} response.Response @Router /api/v1/catalog/permission \[get\].
 
 <a name="Handlers.HandleCatalogSourceChain"></a>
-### func \(\*Handlers\) [HandleCatalogSourceChain](<https://github.com/agentstation/starmap/blob/main/internal/server/handlers/sourcechain.go#L19>)
+### func \(\*Handlers\) [HandleCatalogSourceChain](<https://github.com/agentstation/starmap/blob/main/internal/server/handlers/sourcechain.go#L27>)
 
 ```go
 func (h *Handlers) HandleCatalogSourceChain(w http.ResponseWriter, _ *http.Request)
 ```
 
-HandleCatalogSourceChain handles GET /api/v1/catalog/source\-chain. @Summary Source chain manifest @Description Safe identities and bounded detail for each cascade hop @Tags catalog @Produce json @Success 200 \{object\} object @Router /api/v1/catalog/source\-chain \[get\].
+HandleCatalogSourceChain handles GET /api/v1/catalog/source\-chain.
+
+A server without a connected runtime has no instance identity, so it serves no chain. It answers with a not\-found status, which a downstream reads as an origin without a disclosed chain. Any other failure to build the document answers with an unavailable status, which a downstream reads as an outage.
+
+@Summary Source chain manifest @Description Safe identities and bounded detail for each cascade hop @Tags catalog @Produce json @Success 200 \{object\} object @Failure 404 \{object\} response.Response\{error=response.Error\} @Failure 503 \{object\} response.Response\{error=response.Error\} @Router /api/v1/catalog/source\-chain \[get\].
 
 <a name="Handlers.HandleGetModel"></a>
 ### func \(\*Handlers\) [HandleGetModel](<https://github.com/agentstation/starmap/blob/main/internal/server/handlers/models.go#L107>)
