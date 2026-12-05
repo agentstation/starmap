@@ -7,6 +7,16 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- `runtime.InspectRetainedSchedulerIdentity` reports the scheduler identity that `Open` would use for a runtime directory and its origin, the configured override or the retained instance seed. It reads without writes or locks, so it is safe while a runtime is active (#337).
+
+### Fixed
+
+- A cascaded source read fails when the upstream source chain answers with an error other than 404. Before, an upstream 503 or 500 was treated as a source that serves no chain, so the status reported a healthy source. Now the runtime reports the source as unavailable, records the reason, and keeps the last verified generation.
+- A server without a connected runtime answers the source-chain route with 404. Before, it answered with 503. After the fix above, a downstream reader treated that 503 as an outage, graded the source unavailable, and kept no generation. A server that `starmap serve` starts always has a runtime, so it is not affected.
+- The cascade event stream ends when the instance loses its refresh lease, and it starts again under the next grant. Before, the stream stayed open until `Close`. A runtime without a lease store keeps the old behavior. In wake-only mode (poll interval 0), an instance that loses the lease keeps its stream closed until a manual refresh or a wake event.
+
 ## [0.17.2] - 2026-10-19
 
 ### Fixed

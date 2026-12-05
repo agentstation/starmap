@@ -254,6 +254,8 @@ The default source is the attested public GitHub channel. A caller that opens th
 - [type RetainedCatalogPermissionRequest](<#RetainedCatalogPermissionRequest>)
 - [type RetainedFile](<#RetainedFile>)
 - [type RetainedRecordReader](<#RetainedRecordReader>)
+- [type RetainedSchedulerIdentity](<#RetainedSchedulerIdentity>)
+  - [func InspectRetainedSchedulerIdentity\(ctx context.Context, directory string, owner DirectoryOwner, configured string\) \(RetainedSchedulerIdentity, error\)](<#InspectRetainedSchedulerIdentity>)
 - [type RetentionPolicy](<#RetentionPolicy>)
   - [func DefaultRetentionPolicy\(\) RetentionPolicy](<#DefaultRetentionPolicy>)
   - [func \(p RetentionPolicy\) Validate\(\) error](<#RetentionPolicy.Validate>)
@@ -292,6 +294,7 @@ The default source is the attested public GitHub channel. A caller that opens th
   - [func \(r \*Runtime\) UpdateObservations\(ctx context.Context, prepare func\(context.Context, ObservationInputs\) \(\[\]sources.Observation, error\), resets ...ObservationReset\) \(starmap.CatalogState, error\)](<#Runtime.UpdateObservations>)
   - [func \(r \*Runtime\) Updates\(\) \<\-chan starmap.CatalogState](<#Runtime.Updates>)
   - [func \(r \*Runtime\) UpstreamPublication\(\) \*SourcePublication](<#Runtime.UpstreamPublication>)
+- [type SchedulerIdentityOrigin](<#SchedulerIdentityOrigin>)
 - [type Source](<#Source>)
 - [type SourceAcquirer](<#SourceAcquirer>)
 - [type SourceAcquisitionRequest](<#SourceAcquisitionRequest>)
@@ -713,7 +716,7 @@ func (p AcquisitionPolicy) Validate() error
 Validate checks the acquisition period. Zero is valid and selects one startup pass, so an operator schedules a single run without a cadence.
 
 <a name="AcquisitionReport"></a>
-## type [AcquisitionReport](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L81-L118>)
+## type [AcquisitionReport](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L82-L119>)
 
 AcquisitionReport says what one acquisition run produced. A partial failure still publishes: the report names the providers that kept their own last\-known\-good observation.
 
@@ -861,7 +864,7 @@ type BaselineStatus struct {
 ```
 
 <a name="BindingAcquirer"></a>
-## type [BindingAcquirer](<https://github.com/agentstation/starmap/blob/main/runtime/provider_policy_acquisition.go#L16-L18>)
+## type [BindingAcquirer](<https://github.com/agentstation/starmap/blob/main/runtime/provider_policy.go#L21-L23>)
 
 BindingAcquirer observes only the supplied active declarations. It must preserve each declaration from credential selection through its receipt. Implementations also implement Acquirer for runtime injection.
 
@@ -1280,7 +1283,7 @@ func (u CatalogRetentionUsage) RawBytes() int64
 RawBytes counts the serialized manifest, payload, compressed recovery, and original descriptor bytes.
 
 <a name="DirectoryMigrationCompletion"></a>
-## type [DirectoryMigrationCompletion](<https://github.com/agentstation/starmap/blob/main/runtime/migration_completion.go#L17-L24>)
+## type [DirectoryMigrationCompletion](<https://github.com/agentstation/starmap/blob/main/runtime/migration_completion.go#L18-L25>)
 
 DirectoryMigrationCompletion binds a completed move to its retained source and target.
 
@@ -1296,7 +1299,7 @@ type DirectoryMigrationCompletion struct {
 ```
 
 <a name="ReadDirectoryMigrationCompletion"></a>
-### func [ReadDirectoryMigrationCompletion](<https://github.com/agentstation/starmap/blob/main/runtime/migration_completion.go#L29>)
+### func [ReadDirectoryMigrationCompletion](<https://github.com/agentstation/starmap/blob/main/runtime/migration_completion.go#L30>)
 
 ```go
 func ReadDirectoryMigrationCompletion(ctx context.Context, directory string) (DirectoryMigrationCompletion, error)
@@ -1963,7 +1966,7 @@ func WithCoalesceWindow(window time.Duration) Option
 WithCoalesceWindow bounds how long completed provider observations wait for a slower sibling before they publish.
 
 <a name="WithCompletedDirectoryMigration"></a>
-### func [WithCompletedDirectoryMigration](<https://github.com/agentstation/starmap/blob/main/runtime/migration_completion_guard.go#L8>)
+### func [WithCompletedDirectoryMigration](<https://github.com/agentstation/starmap/blob/main/runtime/migration_completion.go#L141>)
 
 ```go
 func WithCompletedDirectoryMigration(completion DirectoryMigrationCompletion) Option
@@ -2044,7 +2047,7 @@ func WithModelsDevGitCommit(commit string) Option
 WithModelsDevGitCommit sets the exact commit for models.dev Git acquisition. Empty clears an inherited pin. This option does not select the Git source.
 
 <a name="WithOwnedSource"></a>
-### func [WithOwnedSource](<https://github.com/agentstation/starmap/blob/main/runtime/source_lifecycle.go#L17>)
+### func [WithOwnedSource](<https://github.com/agentstation/starmap/blob/main/runtime/source_lifecycle.go#L25>)
 
 ```go
 func WithOwnedSource(source OwnedSource) Option
@@ -2080,7 +2083,7 @@ func WithPermissionClockUncertainty(sample func() (time.Duration, bool)) Option
 WithPermissionClockUncertainty supplies the host's cached clock assurance. The callback reads cached memory only. It reports uncertainty for WithClock's time and false when its evidence is absent or expired. No callback means unknown.
 
 <a name="WithProviderBindings"></a>
-### func [WithProviderBindings](<https://github.com/agentstation/starmap/blob/main/runtime/provider_policy.go#L37>)
+### func [WithProviderBindings](<https://github.com/agentstation/starmap/blob/main/runtime/provider_policy.go#L46>)
 
 ```go
 func WithProviderBindings(bindings ...sources.ProviderAcquisitionBinding) Option
@@ -2224,7 +2227,7 @@ func WithSourceAliases(aliases ...string) Option
 WithSourceAliases declares the other stable identities that name this same runtime. A served source chain that names one of them is a self reference. The runtime then refuses the read instead of serving its own catalog back to itself.
 
 <a name="WithSourceAuthority"></a>
-### func [WithSourceAuthority](<https://github.com/agentstation/starmap/blob/main/runtime/authority_policy.go#L26>)
+### func [WithSourceAuthority](<https://github.com/agentstation/starmap/blob/main/runtime/authority_policy.go#L29>)
 
 ```go
 func WithSourceAuthority(authorityID, policyID string) Option
@@ -2233,7 +2236,7 @@ func WithSourceAuthority(authorityID, policyID string) Option
 WithSourceAuthority pins the authority and policy used by require\_authority. It changes neither the source address nor the startup policy.
 
 <a name="WithSourceAuthorityID"></a>
-### func [WithSourceAuthorityID](<https://github.com/agentstation/starmap/blob/main/runtime/authority_policy.go#L34>)
+### func [WithSourceAuthorityID](<https://github.com/agentstation/starmap/blob/main/runtime/authority_policy.go#L37>)
 
 ```go
 func WithSourceAuthorityID(identity string) Option
@@ -2278,7 +2281,7 @@ func WithSourcePolicy(policy SourcePolicy) Option
 WithSourcePolicy replaces the whole upstream source policy.
 
 <a name="WithSourcePolicyID"></a>
-### func [WithSourcePolicyID](<https://github.com/agentstation/starmap/blob/main/runtime/authority_policy.go#L39>)
+### func [WithSourcePolicyID](<https://github.com/agentstation/starmap/blob/main/runtime/authority_policy.go#L42>)
 
 ```go
 func WithSourcePolicyID(identity string) Option
@@ -2430,7 +2433,7 @@ type OriginConfig struct {
 ```
 
 <a name="OwnedSource"></a>
-## type [OwnedSource](<https://github.com/agentstation/starmap/blob/main/runtime/source_lifecycle.go#L9-L12>)
+## type [OwnedSource](<https://github.com/agentstation/starmap/blob/main/runtime/source_lifecycle.go#L17-L20>)
 
 OwnedSource supplies a source and its shutdown operation. Shutdown cancels and joins source\-owned work unless its context ends first. With a live context, it must finish joining before returning any cleanup error. Repeated calls must be safe.
 
@@ -2442,7 +2445,7 @@ type OwnedSource interface {
 ```
 
 <a name="OwnerRecordStatus"></a>
-## type [OwnerRecordStatus](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L14>)
+## type [OwnerRecordStatus](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L16>)
 
 OwnerRecordStatus describes a stored binding, not an active lock or seed verification.
 
@@ -2468,7 +2471,7 @@ const (
 ```
 
 <a name="InspectDirectoryOwnerRecord"></a>
-### func [InspectDirectoryOwnerRecord](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L31>)
+### func [InspectDirectoryOwnerRecord](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L53>)
 
 ```go
 func InspectDirectoryOwnerRecord(ctx context.Context, directory string, owner DirectoryOwner, identity string) (OwnerRecordStatus, error)
@@ -2537,7 +2540,7 @@ type Random func() float64
 ```
 
 <a name="RefreshReport"></a>
-## type [RefreshReport](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L123-L145>)
+## type [RefreshReport](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L124-L146>)
 
 RefreshReport says what one whole refresh produced. A source\-only run leaves the acquisition report empty, and an acquisition\-only run leaves the source report empty.
 
@@ -2656,6 +2659,28 @@ RetainedRecordReader reads a record from a verified backup with the supplied byt
 type RetainedRecordReader = privatefiles.RetainedRecordReader
 ```
 
+<a name="RetainedSchedulerIdentity"></a>
+## type [RetainedSchedulerIdentity](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L45-L49>)
+
+RetainedSchedulerIdentity reports the scheduler identity that a runtime directory retains. Identity and Origin have values only when Status is OwnerRecordMatches. OwnerRecordAbsent means the directory, owner record, or instance seed does not exist yet, so the next Open selects the identity.
+
+```go
+type RetainedSchedulerIdentity struct {
+    Status   OwnerRecordStatus
+    Identity string
+    Origin   SchedulerIdentityOrigin
+}
+```
+
+<a name="InspectRetainedSchedulerIdentity"></a>
+### func [InspectRetainedSchedulerIdentity](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L66>)
+
+```go
+func InspectRetainedSchedulerIdentity(ctx context.Context, directory string, owner DirectoryOwner, configured string) (RetainedSchedulerIdentity, error)
+```
+
+InspectRetainedSchedulerIdentity reads the scheduler identity that Open would use for the directory, without writes or locks. It accepts an active runtime. The configured value is the identity override. Pass an empty value when the deployment has no override. A record that binds another owner or another override reports OwnerRecordConflict. The result does not verify active ownership, migration completion, or fleet fencing.
+
 <a name="RetentionPolicy"></a>
 ## type [RetentionPolicy](<https://github.com/agentstation/starmap/blob/main/runtime/retention_policy.go#L12-L19>)
 
@@ -2729,7 +2754,7 @@ func (r *Runtime) AcquisitionSources() ([]sources.ID, bool)
 AcquisitionSources returns an owned explicit source set and its presence. Without a selection, the supplied acquisition roles keep their defaults.
 
 <a name="Runtime.AllowsCatalogAttempt"></a>
-### func \(\*Runtime\) [AllowsCatalogAttempt](<https://github.com/agentstation/starmap/blob/main/runtime/authority_consumer.go#L11>)
+### func \(\*Runtime\) [AllowsCatalogAttempt](<https://github.com/agentstation/starmap/blob/main/runtime/authority_policy.go#L85>)
 
 ```go
 func (r *Runtime) AllowsCatalogAttempt(head catalogs.CatalogAuthorityHead) bool
@@ -2738,7 +2763,7 @@ func (r *Runtime) AllowsCatalogAttempt(head catalogs.CatalogAuthorityHead) bool
 AllowsCatalogAttempt checks permission for a consumer's separately accepted catalog. The consumer must bind this validated authority head to its exact catalog before publication. A retained catalog can serve new attempts only while its permission revision remains current. Equal permission revisions allow route preparation without interrupting the previous catalog. Ordinary sources use the same admission policy as AllowsNewAttempt. Call this memory\-only check for every attempt, retry, and cached response delivery.
 
 <a name="Runtime.AllowsNewAttempt"></a>
-### func \(\*Runtime\) [AllowsNewAttempt](<https://github.com/agentstation/starmap/blob/main/runtime/authority_policy.go#L62>)
+### func \(\*Runtime\) [AllowsNewAttempt](<https://github.com/agentstation/starmap/blob/main/runtime/authority_policy.go#L65>)
 
 ```go
 func (r *Runtime) AllowsNewAttempt() bool
@@ -2882,7 +2907,7 @@ func (r *Runtime) PublishObservations(ctx context.Context, observations ...sourc
 PublishObservations retains caller\-supplied observations with their accepted catalog. The runtime validates receipts and active bindings before it publishes any input. This operation reads no source and joins runtime cancellation and shutdown.
 
 <a name="Runtime.ReadPermission"></a>
-### func \(\*Runtime\) [ReadPermission](<https://github.com/agentstation/starmap/blob/main/runtime/authority_relay.go#L15>)
+### func \(\*Runtime\) [ReadPermission](<https://github.com/agentstation/starmap/blob/main/runtime/authority_policy.go#L116>)
 
 ```go
 func (r *Runtime) ReadPermission(ctx context.Context) (catalogs.CatalogPermissionEnvelope, error)
@@ -2891,7 +2916,7 @@ func (r *Runtime) ReadPermission(ctx context.Context) (catalogs.CatalogPermissio
 ReadPermission issues an origin receipt or returns a confirmed upstream receipt without renewing it. Origins read current authoritative storage with a qualified clock. Relays read retained receipts from memory. It forwards a required revision even when this runtime cannot activate its catalog or permission schema. A newer manifest without a matching receipt, uncertain retention, or unknown clock validity prevents delivery. Callers must authenticate the downstream connection and enforce the receipt's original expiry.
 
 <a name="Runtime.Refresh"></a>
-### func \(\*Runtime\) [Refresh](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L264>)
+### func \(\*Runtime\) [Refresh](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L265>)
 
 ```go
 func (r *Runtime) Refresh(ctx context.Context) (RefreshReport, error)
@@ -2918,7 +2943,7 @@ func (r *Runtime) RefreshPermission(ctx context.Context) error
 RefreshPermission reads and retains the configured authority's requirement. It runs independently of catalog refresh and the shared acquisition lease.
 
 <a name="Runtime.RefreshSource"></a>
-### func \(\*Runtime\) [RefreshSource](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L276>)
+### func \(\*Runtime\) [RefreshSource](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L277>)
 
 ```go
 func (r *Runtime) RefreshSource(ctx context.Context) (SourceRefreshReport, error)
@@ -2963,7 +2988,7 @@ func (r *Runtime) Status() Status
 Status returns the current runtime status. It reads retained state only, so it reaches no external system and never blocks on the source.
 
 <a name="Runtime.Sync"></a>
-### func \(\*Runtime\) [Sync](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L285>)
+### func \(\*Runtime\) [Sync](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L286>)
 
 ```go
 func (r *Runtime) Sync(ctx context.Context, providers ...catalogs.ProviderID) (AcquisitionReport, error)
@@ -3009,6 +3034,26 @@ func (r *Runtime) UpstreamPublication() *SourcePublication
 
 UpstreamPublication returns a caller\-owned copy of the accepted source run record. It returns nil when the source supplies no run receipt. The artifact manifest stays unchanged.
 
+<a name="SchedulerIdentityOrigin"></a>
+## type [SchedulerIdentityOrigin](<https://github.com/agentstation/starmap/blob/main/runtime/owner_inspection.go#L32>)
+
+SchedulerIdentityOrigin names the setting or record that defines a retained scheduler identity.
+
+```go
+type SchedulerIdentityOrigin string
+```
+
+<a name="SchedulerIdentityConfigured"></a>
+
+```go
+const (
+    // SchedulerIdentityConfigured means the owner record binds the configured identity override.
+    SchedulerIdentityConfigured SchedulerIdentityOrigin = "configured"
+    // SchedulerIdentityInstanceSeed means the identity derives from the retained instance seed and the owner.
+    SchedulerIdentityInstanceSeed SchedulerIdentityOrigin = "instance_seed"
+)
+```
+
 <a name="Source"></a>
 ## type [Source](<https://github.com/agentstation/starmap/blob/main/runtime/vocabulary.go#L20>)
 
@@ -3047,7 +3092,7 @@ type SourceAcquisitionRequest struct {
 ```
 
 <a name="SourceDescriber"></a>
-## type [SourceDescriber](<https://github.com/agentstation/starmap/blob/main/runtime/source_configuration.go#L13-L15>)
+## type [SourceDescriber](<https://github.com/agentstation/starmap/blob/main/runtime/source_lifecycle.go#L38-L40>)
 
 SourceDescriber declares metadata capabilities and default selection without acquisition. The runtime calls it once when it opens. It must not read external data. The runtime treats omitted metadata sources as unsupported. Eligibility remains unknown until acquisition.
 
@@ -3242,7 +3287,7 @@ func ParseSourceRefreshMode(value string) (SourceRefreshMode, error)
 ParseSourceRefreshMode accepts an explicit automatic or manual selection.
 
 <a name="SourceRefreshReport"></a>
-## type [SourceRefreshReport](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L39-L76>)
+## type [SourceRefreshReport](<https://github.com/agentstation/starmap/blob/main/runtime/refresh.go#L40-L77>)
 
 SourceRefreshReport says what one upstream source read produced.
 
