@@ -246,6 +246,28 @@ class SignedPromotionTests(unittest.TestCase):
         self.publisher.require_signed_promotion_history(main, updated)
         self.assertEqual([self.payload, self.payload], self.platform["blob_uploads"])
 
+    def test_large_text_file_uploads_as_blob_outside_tree_request(self):
+        # GitHub times out a tree request that carries a 26 MB provenance file
+        # inline, so a large text file goes through the blob endpoint.
+        large = "".join(f"model-{index:07d}: provenance\n" for index in range(90000))
+        self.assertGreater(len(large.encode()), 2 * 1024 * 1024)
+        (self.catalog / "provenance.yaml").write_text(large)
+        self.git("add", ".")
+        expected = self.git("write-tree")
+        actual_api = self.publisher.api
+        trees = []
+        def recorded(endpoint, **options):
+            if endpoint == "git/trees":
+                trees.append(options["body"])
+            return actual_api(endpoint, **options)
+        with patch.object(self.publisher, "api", side_effect=recorded):
+            head = self.publisher.signed_promotion_commit(self.checkout, [self.base], "large update")
+        self.assertEqual(expected, self.git("rev-parse", head + "^{tree}"))
+        self.assertTrue(large.encode() in self.platform["blob_uploads"], "the large file did not use the blob endpoint")
+        [tree] = trees
+        inline = {entry["path"]: entry["content"] for entry in tree["tree"] if "content" in entry}
+        self.assertEqual({"internal/embedded/catalog/new.yaml": "name: catalog\n"}, inline)
+
     def test_refuses_wrong_binary_blob_before_creating_tree(self):
         actual_api = self.publisher.api
         endpoints = []

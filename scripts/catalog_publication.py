@@ -32,6 +32,9 @@ MAX_CORRECTION_ID_LENGTH = 4096
 ACQUISITION_ADMISSION_ERROR = re.compile(r"validation failed for field ([a-z][a-z0-9_]{0,47}(?:\.[a-z][a-z0-9_]{0,47}){0,6}): "
                                          r"([A-Za-z][A-Za-z0-9,.'_-]{0,23}(?: [A-Za-z0-9,.'_-]{1,24}){0,23})\Z")
 MAX_ACQUISITION_ERROR_LENGTH = 256
+# GitHub times out a tree request that carries a large file inline. A file above
+# this size goes through the blob endpoint, and the tree names it by its hash.
+MAX_INLINE_TREE_CONTENT = 256 * 1024
 ACQUISITION_ERROR_CATEGORY = "unclassified"
 REQUIRED_CHECKS = (
     "Security & Reliability", "Verification Gate", "Runtime ubuntu-24.04",
@@ -706,7 +709,7 @@ class Publisher:
         base_tree = self.git("rev-parse", base + "^{tree}").stdout.strip()
         paths = command(["git", "diff", "--name-only", "--no-renames", "-z", base, tree], cwd=checkout).stdout.split("\0")
         entries = []
-        binary_blobs = []
+        uploaded_blobs = []
         for path in filter(None, paths):
             if not path.startswith("internal/embedded/catalog/"):
                 raise PublicationError("signed promotion changes files outside the embedded catalog")
@@ -721,11 +724,13 @@ class Publisher:
             try:
                 text = content.decode("utf-8")
             except UnicodeDecodeError:
-                binary_blobs.append((blob, content))
+                text = None
+            if text is None or len(content) > MAX_INLINE_TREE_CONTENT:
+                uploaded_blobs.append((blob, content))
                 entries.append({"path": path, "mode": mode, "type": kind, "sha": blob})
             else:
                 entries.append({"path": path, "mode": mode, "type": kind, "content": text})
-        for blob, content in binary_blobs:
+        for blob, content in uploaded_blobs:
             created_blob = self.api("git/blobs", method="POST", body={
                 "encoding": "base64", "content": base64.b64encode(content).decode("ascii")})
             if created_blob.get("sha") != blob:
