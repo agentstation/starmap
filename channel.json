@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
   "channel": "catalog/v2",
-  "sequence": 39,
-  "channel_updated_at": "2026-12-04T12:34:36.718944055Z",
-  "generation_id": "bindings-d6fb34cb570cf4ffc94f3c21c98ead40fcb43cbbcb38b1a59fb0415ed6224a5a.local.a140c1b80fb1",
-  "tag": "catalog-3de1c266b3a397c30865f17fe4e5b5e389f823ebddcac44dc361438469ba4646",
-  "catalog_digest": "sha256:3de1c266b3a397c30865f17fe4e5b5e389f823ebddcac44dc361438469ba4646",
-  "published_at": "2026-11-30T08:36:47Z",
+  "sequence": 40,
+  "channel_updated_at": "2026-12-06T03:13:05.129719317Z",
+  "generation_id": "bindings-e62317c81162b937fa3fecfbf4f804699130cd55b6bc70ee8b5aba366ca5aec3.local.fc3457ae16b2",
+  "tag": "catalog-dbdc935c01d90fad3f2361fa270af30b1afd9dd739163f791584143b501684ae",
+  "catalog_digest": "sha256:dbdc935c01d90fad3f2361fa270af30b1afd9dd739163f791584143b501684ae",
+  "published_at": "2026-12-06T02:09:56Z",
   "assets": [
     {
       "name": "starmap-catalog.intoto.json",
       "media_type": "application/vnd.in-toto+json",
-      "checksum": "sha256:fa2a97ea33d3f675d8e6ebd15aa7206fe46269b6c4b278e216c16cf8500cbd40",
+      "checksum": "sha256:4572fbcf70c2ad8e1b464928b2cbda4a6cc5eb51b52307193e62212c68e47267",
       "size_bytes": 824
     },
     {
       "name": "starmap-catalog.tar.gz",
       "media_type": "application/vnd.agentstation.starmap.catalog-artifact.v1+tar+gzip",
-      "checksum": "sha256:09e29ffe3d7069b48dbfa3fae996137cf3282679e131d4b6dd3eeabeb0284fb9",
-      "size_bytes": 1102491
+      "checksum": "sha256:a265812b86acc5338c88cc023a5b270bd1e27d0327949e1e8548a8695da86884",
+      "size_bytes": 1130344
     },
     {
       "name": "starmap-catalog.tar.gz.sha256",
       "media_type": "text/plain",
-      "checksum": "sha256:0dbda44623ccdc52a8fcdaf6322a3e5d76468142f93ab907a4c0b705c9eef960",
+      "checksum": "sha256:81d4a69c8d7e42307a88b1db87cd703a08a80e15edb0232e3b55509113ae1045",
       "size_bytes": 89
     }
   ],
   "publication": {
-    "receipt_tag": "catalog-run-d616681257f3840f8ee789af19b4ebe12c39571fd4f9f0be6f4daa69fe7a93c6",
+    "receipt_tag": "catalog-run-0c590ad638bc3c151cca5235acb96f485d94afb7d7054c6e3debe7b052d2a61c",
     "receipt": {
       "name": "starmap-catalog-run.json",
       "media_type": "application/vnd.agentstation.starmap.catalog-run.v1+json",
-      "checksum": "sha256:d616681257f3840f8ee789af19b4ebe12c39571fd4f9f0be6f4daa69fe7a93c6",
-      "size_bytes": 252179
+      "checksum": "sha256:0c590ad638bc3c151cca5235acb96f485d94afb7d7054c6e3debe7b052d2a61c",
+      "size_bytes": 263101
     },
-    "source_commit": "6f618e5bab17be944399712a6a095e9c777ecf66",
+    "source_commit": "7b165dd0f6f770ecc6452b1f0219e4f61cdbaec4",
     "checkpoint": {
       "name": "starmap-catalog-state.json",
       "media_type": "application/vnd.agentstation.starmap.catalog-checkpoint.v1+json",
-      "checksum": "sha256:83c4818a9edd830142db8779e675c6fb156e923a78146c0ce94a643b382f3a9b",
-      "size_bytes": 94673777
+      "checksum": "sha256:f7274f679d419c35bb6cd46dfb674410fc9537e0ec423b40a25c387ba82d2023",
+      "size_bytes": 87159816
     }
   }
 }
