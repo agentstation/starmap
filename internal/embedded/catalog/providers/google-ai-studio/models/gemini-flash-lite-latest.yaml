@@ -111,6 +111,9 @@ billing:
 # Model pricing
 pricing:
   tokens:
+    audio_input:
+      per_token: 0.0
+      per_1m: 0.3
     cache_read:
       per_token: 0.0
       per_1m: 0.03

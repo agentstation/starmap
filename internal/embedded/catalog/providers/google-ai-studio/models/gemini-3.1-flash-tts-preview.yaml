@@ -6,6 +6,7 @@ authors:
 - id: google
   name: Google
 description: Low-latency speech generation with steerable prompts and expressive audio tags
+status: deprecated
 
 # Model metadata
 metadata:
@@ -13,7 +14,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2025-01-01
 lineage:
-  family: gemini-flash
+  family: gemini-tts-flash
 
 # Model features
 features:

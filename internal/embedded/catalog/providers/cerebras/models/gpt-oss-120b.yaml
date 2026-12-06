@@ -11,6 +11,7 @@ description: Open GPT reasoning model for self-hosted agents and controllable de
 metadata:
   release_date: 2025-08-05
   open_weights: true
+  knowledge_cutoff: 2024-06-01
 lineage:
   family: gpt-oss
 
@@ -84,6 +85,9 @@ reasoning:
 # Model pricing
 pricing:
   tokens:
+    cache_read:
+      per_token: 0.0
+      per_1m: 0.35
     input:
       per_token: 0.0
       per_1m: 0.35

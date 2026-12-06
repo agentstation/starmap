@@ -81,9 +81,8 @@ features:
   streaming: true
 reasoning:
   levels:
-  - low
-  - medium
   - high
+  - maximum
   default: null
 
 # Model pricing

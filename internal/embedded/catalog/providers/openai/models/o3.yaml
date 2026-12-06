@@ -6,12 +6,13 @@ authors:
 - id: openai
   name: openai
 description: Deliberate o-series reasoner for hard math, coding, and multi-step analysis
+status: deprecated
 
 # Model metadata
 metadata:
   release_date: 2025-04-16
   open_weights: false
-  knowledge_cutoff: 2024-05-01
+  knowledge_cutoff: 2024-06-01
 lineage:
   family: o
 

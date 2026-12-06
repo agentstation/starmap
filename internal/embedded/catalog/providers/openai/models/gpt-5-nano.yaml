@@ -6,6 +6,7 @@ authors:
 - id: openai
   name: openai
 description: Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs
+status: deprecated
 
 # Model metadata
 metadata:

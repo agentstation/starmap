@@ -6,12 +6,13 @@ authors:
 - id: openai
   name: openai
 description: Omni-era GPT for multimodal chat, practical coding, and general assistants
+status: deprecated
 
 # Model metadata
 metadata:
   release_date: 2024-05-13
   open_weights: false
-  knowledge_cutoff: 2023-09-01
+  knowledge_cutoff: 2023-10-01
 lineage:
   family: gpt
 

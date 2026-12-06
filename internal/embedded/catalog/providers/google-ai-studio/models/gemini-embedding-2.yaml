@@ -15,7 +15,7 @@ metadata:
   tags:
   - embed
 lineage:
-  family: gemini
+  family: gemini-embedding
 
 # Model features
 features:

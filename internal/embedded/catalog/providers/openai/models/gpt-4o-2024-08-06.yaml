@@ -6,12 +6,13 @@ authors:
 - id: openai
   name: openai
 description: GPT model for general reasoning, writing, coding, and tool-assisted tasks
+status: deprecated
 
 # Model metadata
 metadata:
   release_date: 2024-08-06
   open_weights: false
-  knowledge_cutoff: 2023-09-01
+  knowledge_cutoff: 2023-10-01
 lineage:
   family: gpt
 

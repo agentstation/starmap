@@ -17,7 +17,7 @@ metadata:
   - vision
   - reasoning_effort
 lineage:
-  family: qwen
+  family: qwen-vl
   root: Qwen/Qwen3-VL-30B-A3B-Instruct
 
 # Model features

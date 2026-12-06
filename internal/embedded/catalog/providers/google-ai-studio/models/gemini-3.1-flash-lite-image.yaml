@@ -13,7 +13,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2025-01-01
 lineage:
-  family: gemini-flash-lite
+  family: nano-banana-lite
 
 # Model features
 features:
@@ -21,6 +21,8 @@ features:
     input:
     - text
     - image
+    - video
+    - pdf
     output:
     - text
     - image
@@ -103,7 +105,7 @@ pricing:
       per_1m: 0.25
     output:
       per_token: 0.0
-      per_1m: 30.0
+      per_1m: 1.5
   currency: USD
 
 # Model limits

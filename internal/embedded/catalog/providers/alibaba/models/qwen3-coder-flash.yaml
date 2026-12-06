@@ -6,6 +6,7 @@ authors:
 - id: qwen
   name: qwen
 description: Qwen coding model for software agents, repository edits, and code reasoning
+status: deprecated
 
 # Model metadata
 metadata:
@@ -13,7 +14,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2025-04-01
 lineage:
-  family: qwen
+  family: qwen-coder-flash
 
 # Model features
 features:
@@ -79,6 +80,12 @@ features:
 # Model pricing
 pricing:
   tokens:
+    cache_read:
+      per_token: 0.0
+      per_1m: 0.06
+    cache_write:
+      per_token: 0.0
+      per_1m: 0.375
     input:
       per_token: 0.0
       per_1m: 0.3
@@ -89,6 +96,12 @@ pricing:
   - type: context
     size: 32000
     tokens:
+      cache_read:
+        per_token: 0.0
+        per_1m: 0.1
+      cache_write:
+        per_token: 0.0
+        per_1m: 0.625
       input:
         per_token: 0.0
         per_1m: 0.5
@@ -98,6 +111,12 @@ pricing:
   - type: context
     size: 128000
     tokens:
+      cache_read:
+        per_token: 0.0
+        per_1m: 0.16
+      cache_write:
+        per_token: 0.0
+        per_1m: 1.0
       input:
         per_token: 0.0
         per_1m: 0.8
@@ -107,6 +126,12 @@ pricing:
   - type: context
     size: 256000
     tokens:
+      cache_read:
+        per_token: 0.0
+        per_1m: 0.32
+      cache_write:
+        per_token: 0.0
+        per_1m: 2.0
       input:
         per_token: 0.0
         per_1m: 1.6

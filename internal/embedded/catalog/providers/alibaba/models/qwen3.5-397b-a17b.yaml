@@ -6,6 +6,7 @@ authors:
 - id: qwen
   name: qwen
 description: Large open Qwen multimodal MoE for visual agents and long technical tasks
+status: deprecated
 
 # Model metadata
 metadata:

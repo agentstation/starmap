@@ -6,6 +6,7 @@ authors:
 - id: moonshot-ai
   name: moonshot-ai
 description: Coding-focused Kimi model, stronger on long-horizon repo work with less overthinking
+status: deprecated
 
 # Model metadata
 metadata:
@@ -13,7 +14,7 @@ metadata:
   open_weights: true
   knowledge_cutoff: 2025-01-01
 lineage:
-  family: kimi-k2
+  family: kimi-code
 
 # Model features
 features:

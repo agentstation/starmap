@@ -11,6 +11,7 @@ description: Compact Llama instruction model for fast chat and local deployment
 metadata:
   release_date: 2024-12-06
   open_weights: true
+  knowledge_cutoff: 2023-12-01
   tags:
   - chat
 lineage:
@@ -94,6 +95,12 @@ limits:
   context_window: 131072
   input_tokens: 0
   output_tokens: 16384
+extensions:
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:2bf0f6df944b3be5b74181ec8f082c7f1628b734a6908c47fd877a04843b9fb4
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2024-12-06T00:00:00Z

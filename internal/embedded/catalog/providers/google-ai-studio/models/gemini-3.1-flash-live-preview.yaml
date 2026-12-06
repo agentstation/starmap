@@ -13,7 +13,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2025-01-01
 lineage:
-  family: gemini-flash
+  family: gemini-live
 
 # Model features
 features:
@@ -139,4 +139,4 @@ extensions:
 
 # Timestamps
 created_at: 2026-07-11T20:15:12.209375Z
-updated_at: 2026-10-20T04:49:28.629592589Z
+updated_at: 2026-12-06T01:43:02.048767318Z

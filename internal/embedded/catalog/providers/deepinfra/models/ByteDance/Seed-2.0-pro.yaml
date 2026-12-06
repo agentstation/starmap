@@ -18,7 +18,7 @@ metadata:
   - prompt_cache
   - reasoning
 lineage:
-  family: seed
+  family: seed-pro
   root: ByteDance/Seed-2.0-pro
 
 # Model features
@@ -45,7 +45,7 @@ features:
   verbosity: false
 
   # Generation control support flags
-  temperature: true
+  temperature: false
   top_p: true
   top_k: false
   top_a: false
@@ -100,7 +100,7 @@ pricing:
 # Model limits
 limits:
   context_window: 256000
-  input_tokens: 0
+  input_tokens: 224000
   output_tokens: 128000
 extensions:
   models.dev:

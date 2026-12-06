@@ -1,17 +1,19 @@
-# Sao10K/L3.1-70B-Euryale-v2.2 - Euryale 3.1 - 70B v2.2 is a model focused on creative rolepl...
+# Sao10K/L3.1-70B-Euryale-v2.2 - Open Llama instruction model for multilingual chat, reasonin...
 id: Sao10K/L3.1-70B-Euryale-v2.2
 model: sao10k/l3.1-70b-euryale-v2.2
 name: Sao10K/L3.1-70B-Euryale-v2.2
-description: |-
-  Euryale 3.1 - 70B v2.2 is a model focused on creative roleplay from Sao10k
+description: Open Llama instruction model for multilingual chat, reasoning, and coding
+status: deprecated
 
 # Model metadata
 metadata:
-  release_date: null
-  open_weights: false
+  release_date: 2024-08-28
+  open_weights: true
+  knowledge_cutoff: 2023-12-31
   tags:
   - chat
 lineage:
+  family: euryale
   root: Sao10K/L3.1-70B-Euryale-v2.2
 
 # Model features
@@ -23,9 +25,9 @@ features:
     - text
 
   # Core capabilities
-  tool_calls: false
-  tools: false
-  tool_choice: false
+  tool_calls: true
+  tools: true
+  tool_choice: true
   web_search: false
   attachments: false
 
@@ -72,7 +74,7 @@ features:
 
   # Response delivery
   format_response: false
-  structured_outputs: false
+  structured_outputs: true
   streaming: true
 
 # Model pricing
@@ -90,7 +92,13 @@ pricing:
 limits:
   context_window: 131072
   input_tokens: 0
-  output_tokens: 131072
+  output_tokens: 16384
+extensions:
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:0b33c87d771c8bbe40b265409598e16cc03424c6edc44034c60824e26a979a10
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2026-07-11T20:15:13.09484Z

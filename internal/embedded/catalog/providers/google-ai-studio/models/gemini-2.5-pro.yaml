@@ -6,6 +6,7 @@ authors:
 - id: google
   name: Google
 description: Google's proven reasoning model for coding, math, and multimodal analysis
+status: deprecated
 
 # Model metadata
 metadata:
@@ -104,10 +105,15 @@ billing:
 # Model pricing
 pricing:
   tokens:
+    cache_read:
+      per_token: 0.0
+      per_1m: 0.075
     input:
-      per_1m: 1.25
+      per_token: 0.0
+      per_1m: 0.75
     output:
-      per_1m: 10.00
+      per_token: 0.0
+      per_1m: 3.75
   currency: USD
 
 # Model limits

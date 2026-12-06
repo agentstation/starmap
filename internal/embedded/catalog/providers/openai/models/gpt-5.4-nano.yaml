@@ -6,6 +6,7 @@ authors:
 - id: openai
   name: openai
 description: Cheapest GPT-5.4 lane for simple routing, extraction, and bulk automation
+status: deprecated
 
 # Model metadata
 metadata:

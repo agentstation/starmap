@@ -6,6 +6,7 @@ authors:
 - id: qwen
   name: qwen
 description: Efficient Qwen model for fast chat, extraction, and high-volume workloads
+status: deprecated
 
 # Model metadata
 metadata:
@@ -13,7 +14,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2024-04-01
 lineage:
-  family: qwen
+  family: qwen-flash
 
 # Model features
 features:
@@ -79,6 +80,12 @@ features:
 # Model pricing
 pricing:
   tokens:
+    cache_read:
+      per_token: 0.0
+      per_1m: 0.01
+    cache_write:
+      per_token: 0.0
+      per_1m: 0.0625
     input:
       per_token: 0.0
       per_1m: 0.05
@@ -89,6 +96,12 @@ pricing:
   - type: context
     size: 256000
     tokens:
+      cache_read:
+        per_token: 0.0
+        per_1m: 0.05
+      cache_write:
+        per_token: 0.0
+        per_1m: 0.3125
       input:
         per_token: 0.0
         per_1m: 0.25
@@ -99,6 +112,12 @@ pricing:
     type: context
     size: 200000
     tokens:
+      cache_read:
+        per_token: 0.0
+        per_1m: 0.05
+      cache_write:
+        per_token: 0.0
+        per_1m: 0.3125
       input:
         per_token: 0.0
         per_1m: 0.25

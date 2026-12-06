@@ -6,6 +6,7 @@ authors:
 - id: openai
   name: openai
 description: Small GPT-5 for responsive agents, coding help, and everyday automation
+status: deprecated
 
 # Model metadata
 metadata:

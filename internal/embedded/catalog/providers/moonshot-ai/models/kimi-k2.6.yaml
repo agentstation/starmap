@@ -6,6 +6,7 @@ authors:
 - id: moonshot-ai
   name: moonshot-ai
 description: Multimodal Kimi workhorse for agent loops, coding tasks, and visual context
+status: deprecated
 
 # Model metadata
 metadata:
@@ -13,7 +14,7 @@ metadata:
   open_weights: true
   knowledge_cutoff: 2025-01-01
 lineage:
-  family: kimi-k2
+  family: kimi
 
 # Model features
 features:

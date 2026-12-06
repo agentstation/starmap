@@ -1,15 +1,15 @@
-# gemini-flash-latest - High-efficiency Gemini model for agentic workflows, coding, ...
+# gemini-flash-latest - Google's most intelligent Flash model, engineered for long-h...
 id: gemini-flash-latest
 model: google/gemini-flash-latest
 name: Gemini Flash Latest
 authors:
 - id: google
   name: Google
-description: High-efficiency Gemini model for agentic workflows, coding, and multimodal reasoning
+description: Google's most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows
 
 # Model metadata
 metadata:
-  release_date: 2026-08-13
+  release_date: 2026-09-02
   open_weights: false
   knowledge_cutoff: 2026-03-01
   tags:

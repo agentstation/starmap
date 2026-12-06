@@ -1,21 +1,22 @@
-# Qwen/Qwen3-14B - Qwen3 is the latest generation of large language models in Q...
+# Qwen/Qwen3-14B - Dense 14B Qwen3 model with switchable thinking for chat, rea...
 id: Qwen/Qwen3-14B
 model: qwen/qwen3-14b
 name: Qwen/Qwen3-14B
 authors:
 - id: qwen
   name: qwen
-description: Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models. Built upon extensive training, Qwen3 delivers groundbreaking advancements in reasoning, instruction-following, agent capabilities, and multilingual support.
+description: Dense 14B Qwen3 model with switchable thinking for chat, reasoning, and tool use
 
 # Model metadata
 metadata:
-  release_date: null
-  open_weights: false
+  release_date: 2025-04-28
+  open_weights: true
   tags:
   - chat
   - reasoning_effort
   - reasoning
 lineage:
+  family: qwen
   root: Qwen/Qwen3-14B
 
 # Model features
@@ -27,9 +28,9 @@ features:
     - text
 
   # Core capabilities
-  tool_calls: false
-  tools: false
-  tool_choice: false
+  tool_calls: true
+  tools: true
+  tool_choice: true
   web_search: false
   attachments: false
 
@@ -76,7 +77,7 @@ features:
 
   # Response delivery
   format_response: false
-  structured_outputs: false
+  structured_outputs: true
   streaming: true
 
 # Model pricing
@@ -94,7 +95,13 @@ pricing:
 limits:
   context_window: 40960
   input_tokens: 0
-  output_tokens: 40960
+  output_tokens: 32768
+extensions:
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:d22a0cc99d4e081ea2b541851da25c4fc448bbf1d95a56ff9a445028bbfae224
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2026-07-11T20:15:13.091393Z

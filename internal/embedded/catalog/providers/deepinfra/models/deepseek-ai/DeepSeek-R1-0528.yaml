@@ -10,13 +10,14 @@ description: DeepSeek reasoning model for multi-step analysis, math, coding, and
 # Model metadata
 metadata:
   release_date: 2025-05-28
-  open_weights: false
+  open_weights: true
   knowledge_cutoff: 2024-07-01
   tags:
   - chat
   - prompt_cache
   - reasoning
 lineage:
+  family: deepseek-r
   root: deepseek-ai/DeepSeek-R1-0528
 
 # Model features
@@ -105,6 +106,9 @@ extensions:
       interleaved:
         enabled: true
         field: reasoning_content
+      unknown_fields:
+      - checksum: sha256:924de8619a7a25ddc72e03eec656aeba21e6cb305edc390b8bb438e29a5728aa
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2025-05-28T00:00:00Z

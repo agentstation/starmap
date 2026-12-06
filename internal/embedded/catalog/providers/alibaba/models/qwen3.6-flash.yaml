@@ -12,7 +12,7 @@ metadata:
   release_date: 2026-04-27
   open_weights: false
 lineage:
-  family: qwen3.6
+  family: qwen-flash
 
 # Model features
 features:

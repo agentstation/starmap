@@ -30,6 +30,8 @@ status: active
 metadata:
   release_date: 2025-01-23
   open_weights: true
+lineage:
+  family: allam
 
 # Model features
 features:

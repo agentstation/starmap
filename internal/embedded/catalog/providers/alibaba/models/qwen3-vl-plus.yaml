@@ -6,6 +6,7 @@ authors:
 - id: qwen
   name: qwen
 description: Qwen vision-language model for visual reasoning, documents, and agent tasks
+status: deprecated
 
 # Model metadata
 metadata:
@@ -13,7 +14,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2025-04-01
 lineage:
-  family: qwen
+  family: qwen-vl-plus
 
 # Model features
 features:
@@ -21,6 +22,7 @@ features:
     input:
     - text
     - image
+    - video
     output:
     - text
 
@@ -80,6 +82,12 @@ features:
 # Model pricing
 pricing:
   tokens:
+    cache_read:
+      per_token: 0.0
+      per_1m: 0.04
+    cache_write:
+      per_token: 0.0
+      per_1m: 0.25
     input:
       per_token: 0.0
       per_1m: 0.2
@@ -90,6 +98,12 @@ pricing:
   - type: context
     size: 32000
     tokens:
+      cache_read:
+        per_token: 0.0
+        per_1m: 0.06
+      cache_write:
+        per_token: 0.0
+        per_1m: 0.375
       input:
         per_token: 0.0
         per_1m: 0.3
@@ -99,6 +113,12 @@ pricing:
   - type: context
     size: 128000
     tokens:
+      cache_read:
+        per_token: 0.0
+        per_1m: 0.12
+      cache_write:
+        per_token: 0.0
+        per_1m: 0.75
       input:
         per_token: 0.0
         per_1m: 0.6

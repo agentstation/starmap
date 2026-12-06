@@ -6,6 +6,7 @@ authors:
 - id: openai
   name: openai
 description: Sharper GPT-5 generation for coding, product work, and tool-assisted tasks
+status: deprecated
 
 # Model metadata
 metadata:

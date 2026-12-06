@@ -6,6 +6,7 @@ authors:
 - id: google
   name: Google
 description: Low-latency Gemini model for high-volume multimodal and agent workloads
+status: deprecated
 
 # Model metadata
 metadata:

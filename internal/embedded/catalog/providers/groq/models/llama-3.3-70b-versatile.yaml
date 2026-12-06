@@ -24,7 +24,7 @@ authors:
 - id: sdaia
   name: sdaia
 description: Open Llama instruction model for multilingual chat, reasoning, and coding
-status: active
+status: deprecated
 
 # Model metadata
 metadata:
@@ -115,7 +115,12 @@ extensions:
   groq:
     fields:
       hugging_face_id: meta-llama/Llama-3.3-70B-Instruct
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:2bf0f6df944b3be5b74181ec8f082c7f1628b734a6908c47fd877a04843b9fb4
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: null
-updated_at: 2026-10-09T16:55:27.97873Z
+updated_at: 2026-12-06T01:43:02.048767318Z

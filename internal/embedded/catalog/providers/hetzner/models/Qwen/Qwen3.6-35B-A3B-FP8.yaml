@@ -6,7 +6,7 @@ authors:
 - id: qwen
   name: qwen
 description: Open multimodal Qwen MoE for local agents that need vision, audio, and code
-status: beta
+status: deprecated
 
 # Model metadata
 metadata:

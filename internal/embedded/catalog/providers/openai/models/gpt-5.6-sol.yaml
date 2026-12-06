@@ -40,7 +40,7 @@ features:
   verbosity: false
 
   # Generation control support flags
-  temperature: false
+  temperature: true
   top_p: true
   top_k: false
   top_a: false
@@ -90,20 +90,39 @@ modes:
       tokens:
         cache_read:
           per_token: 0.0
-          per_1m: 0.8
+          per_1m: 1.0
         cache_write:
           per_token: 0.0
-          per_1m: 10.00
+          per_1m: 12.5
         input:
           per_token: 0.0
-          per_1m: 8.0
+          per_1m: 10.00
         output:
           per_token: 0.0
-          per_1m: 40.0
+          per_1m: 60.0
       currency: USD
     provider:
       body:
         service_tier: priority
+  flex:
+    pricing:
+      tokens:
+        cache_read:
+          per_token: 0.0
+          per_1m: 0.25
+        cache_write:
+          per_token: 0.0
+          per_1m: 3.125
+        input:
+          per_token: 0.0
+          per_1m: 2.5
+        output:
+          per_token: 0.0
+          per_1m: 15.0
+      currency: USD
+    provider:
+      body:
+        service_tier: flex
   pro:
     provider:
       body:
@@ -115,48 +134,48 @@ pricing:
   tokens:
     cache_read:
       per_token: 0.0
-      per_1m: 0.4
+      per_1m: 0.5
     cache_write:
       per_token: 0.0
-      per_1m: 5.0
+      per_1m: 6.25
     input:
       per_token: 0.0
-      per_1m: 4.0
+      per_1m: 5.0
     output:
       per_token: 0.0
-      per_1m: 20.0
+      per_1m: 30.0
   tiers:
   - type: context
     size: 272000
     tokens:
       cache_read:
         per_token: 0.0
-        per_1m: 0.8
+        per_1m: 1.0
       cache_write:
         per_token: 0.0
-        per_1m: 10.00
+        per_1m: 12.5
       input:
         per_token: 0.0
-        per_1m: 8.0
+        per_1m: 10.00
       output:
         per_token: 0.0
-        per_1m: 30.0
+        per_1m: 45.0
   - name: context_over_200k
     type: context
     size: 200000
     tokens:
       cache_read:
         per_token: 0.0
-        per_1m: 0.8
+        per_1m: 1.0
       cache_write:
         per_token: 0.0
-        per_1m: 10.00
+        per_1m: 12.5
       input:
         per_token: 0.0
-        per_1m: 8.0
+        per_1m: 10.00
       output:
         per_token: 0.0
-        per_1m: 30.0
+        per_1m: 45.0
   currency: USD
 
 # Model limits

@@ -11,6 +11,7 @@ description: Largest Gemma 4 instruction model for open, self-hosted chat and re
 metadata:
   release_date: 2026-04-02
   open_weights: true
+  knowledge_cutoff: 2025-01-01
   tags:
   - chat
   - vlm

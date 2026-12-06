@@ -11,6 +11,7 @@ description: Open-weight GPT model for self-hosted reasoning and instruction-fol
 metadata:
   release_date: 2025-08-05
   open_weights: true
+  knowledge_cutoff: 2024-06-01
   tags:
   - chat
   - prompt_cache
@@ -105,7 +106,13 @@ pricing:
 limits:
   context_window: 131072
   input_tokens: 0
-  output_tokens: 16384
+  output_tokens: 131072
+extensions:
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:773c6ec313e3f108fa5136997201b517e12a148a4cb54dc74e5a13b46d06eadc
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2025-08-05T00:00:00Z

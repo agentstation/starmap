@@ -28,10 +28,10 @@ status: beta
 
 # Model metadata
 metadata:
-  release_date: 2025-05-29
+  release_date: 2025-04-29
   open_weights: true
 lineage:
-  family: llama
+  family: llama-prompt-guard
 
 # Model features
 features:
@@ -116,6 +116,12 @@ limits:
   context_window: 512
   input_tokens: 0
   output_tokens: 512
+extensions:
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:80190ba964af6d4eb6f7e6f5808a9a9ae68ea0da650418601be1451896f3bda1
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: null

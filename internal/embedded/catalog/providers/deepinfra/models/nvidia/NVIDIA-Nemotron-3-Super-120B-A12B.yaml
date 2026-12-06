@@ -1,20 +1,22 @@
-# nvidia/NVIDIA-Nemotron-3-Super-120B-A12B - NVIDIA Nemotron 3 Super is a hybrid Mixture-of-Experts (MoE)...
+# nvidia/NVIDIA-Nemotron-3-Super-120B-A12B - Nemotron middle tier for collaborative agents and high-volum...
 id: nvidia/NVIDIA-Nemotron-3-Super-120B-A12B
 model: nvidia/nvidia-nemotron-3-super-120b-a12b
 name: nvidia/NVIDIA-Nemotron-3-Super-120B-A12B
 authors:
 - id: nvidia
   name: nvidia
-description: NVIDIA Nemotron 3 Super is a hybrid Mixture-of-Experts (MoE) model engineered for highest compute efficiency and accuracy in multi-agent applications and specialized agentic systems. It is optimized to run many collaborating agents per application on a single GPU, delivering high accuracy for reasoning, tool use, and instruction following.
+description: Nemotron middle tier for collaborative agents and high-volume reasoning workloads
 
 # Model metadata
 metadata:
-  release_date: null
-  open_weights: false
+  release_date: 2026-03-11
+  open_weights: true
+  knowledge_cutoff: 2025-06-01
   tags:
   - chat
   - reasoning
 lineage:
+  family: nemotron-super
   root: nvidia/NVIDIA-Nemotron-3-Super-120B-A12B
 
 # Model features
@@ -26,15 +28,15 @@ features:
     - text
 
   # Core capabilities
-  tool_calls: false
-  tools: false
-  tool_choice: false
+  tool_calls: true
+  tools: true
+  tool_choice: true
   web_search: false
   attachments: false
 
   # Reasoning & Verbosity
   reasoning: true
-  reasoning_effort: false
+  reasoning_effort: true
   reasoning_tokens: false
   include_reasoning: false
   verbosity: false
@@ -75,8 +77,13 @@ features:
 
   # Response delivery
   format_response: false
-  structured_outputs: false
+  structured_outputs: true
   streaming: true
+reasoning:
+  levels:
+  - low
+  - high
+  default: null
 
 # Model pricing
 pricing:
@@ -94,6 +101,16 @@ limits:
   context_window: 262144
   input_tokens: 0
   output_tokens: 262144
+extensions:
+  models.dev:
+    fields:
+      reasoning_options:
+      - type: effort
+        values:
+        - none
+      unknown_fields:
+      - checksum: sha256:d12d51a17a018d6334c40a1a1f302a13701f1e9b32a271854edb665d14a5cf62
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2026-07-11T20:15:13.088488Z

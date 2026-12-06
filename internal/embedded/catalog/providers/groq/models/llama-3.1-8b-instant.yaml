@@ -24,7 +24,7 @@ authors:
 - id: sdaia
   name: sdaia
 description: Compact Llama instruction model for fast chat and local deployment
-status: active
+status: deprecated
 
 # Model metadata
 metadata:
@@ -115,7 +115,12 @@ extensions:
   groq:
     fields:
       hugging_face_id: meta-llama/Llama-3.1-8B-Instruct
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:0c6095a6ef9d367546d474c9314ee5575a9207dc8150f779d25f3e0e7fd47ba0
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: null
-updated_at: 2026-10-09T16:55:27.97873Z
+updated_at: 2026-12-06T01:43:02.048767318Z

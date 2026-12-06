@@ -40,7 +40,7 @@ features:
   verbosity: false
 
   # Generation control support flags
-  temperature: false
+  temperature: true
   top_p: true
   top_k: false
   top_a: false
@@ -100,6 +100,22 @@ modes:
     provider:
       body:
         service_tier: priority
+  flex:
+    pricing:
+      tokens:
+        cache_read:
+          per_token: 0.0
+          per_1m: 0.25
+        input:
+          per_token: 0.0
+          per_1m: 2.5
+        output:
+          per_token: 0.0
+          per_1m: 15.0
+      currency: USD
+    provider:
+      body:
+        service_tier: flex
 
 # Model pricing
 pricing:
