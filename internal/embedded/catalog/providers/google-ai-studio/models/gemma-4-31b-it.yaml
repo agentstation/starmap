@@ -88,6 +88,17 @@ response:
   protocols:
   - http
 
+# Model pricing
+pricing:
+  tokens:
+    input:
+      per_token: 0.0
+      per_1m: 0.0
+    output:
+      per_token: 0.0
+      per_1m: 0.0
+  currency: USD
+
 # Model limits
 limits:
   context_window: 262144

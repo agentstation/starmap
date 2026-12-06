@@ -13,7 +13,7 @@ metadata:
   open_weights: true
   knowledge_cutoff: 2025-05-01
 lineage:
-  family: deepseek-thinking
+  family: deepseek-pro
 
 # Model features
 features:

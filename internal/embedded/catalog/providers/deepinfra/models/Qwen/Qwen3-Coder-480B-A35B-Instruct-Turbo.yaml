@@ -9,14 +9,14 @@ description: Qwen coding model for software agents, repository edits, and code r
 
 # Model metadata
 metadata:
-  release_date: 2025-07-23
+  release_date: 2025-07-22
   open_weights: true
   knowledge_cutoff: 2025-04-01
   tags:
   - chat
   - prompt_cache
 lineage:
-  family: qwen
+  family: qwen-coder
   root: Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo
 
 # Model features
@@ -99,6 +99,12 @@ limits:
   context_window: 262144
   input_tokens: 0
   output_tokens: 66536
+extensions:
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:dd7c04e434b3669d3f8167f8bf07957cdfd62cf840d01314b813dac464cc89d6
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2025-07-23T00:00:00Z

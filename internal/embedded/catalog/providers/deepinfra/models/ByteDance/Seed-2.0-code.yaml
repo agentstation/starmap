@@ -18,7 +18,7 @@ metadata:
   - prompt_cache
   - reasoning
 lineage:
-  family: seed
+  family: seed-code
   root: ByteDance/Seed-2.0-code
 
 # Model features

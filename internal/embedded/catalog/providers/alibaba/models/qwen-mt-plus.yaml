@@ -13,7 +13,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2024-04-01
 lineage:
-  family: qwen
+  family: qwen-mt-plus
 
 # Model features
 features:

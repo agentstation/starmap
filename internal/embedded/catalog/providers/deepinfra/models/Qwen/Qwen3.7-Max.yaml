@@ -16,7 +16,7 @@ metadata:
   - prompt_cache
   - reasoning_effort
 lineage:
-  family: qwen
+  family: qwen-max
   root: Qwen/Qwen3.7-Max
 
 # Model features

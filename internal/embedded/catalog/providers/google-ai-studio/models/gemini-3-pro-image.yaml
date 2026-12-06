@@ -13,7 +13,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2025-01-01
 lineage:
-  family: gemini-pro
+  family: nano-banana-pro
 
 # Model features
 features:
@@ -103,7 +103,7 @@ pricing:
       per_1m: 2.0
     output:
       per_token: 0.0
-      per_1m: 120.0
+      per_1m: 12.0
   currency: USD
 
 # Model limits

@@ -1,19 +1,22 @@
-# microsoft/phi-4 - Phi-4 is a model built upon a blend of synthetic datasets, d...
+# microsoft/phi-4 - Compact Microsoft model trained on synthetic data for reason...
 id: microsoft/phi-4
 model: microsoft/phi-4
 name: microsoft/phi-4
 authors:
 - id: microsoft
   name: microsoft
-description: Phi-4 is a model built upon a blend of synthetic datasets, data from filtered public domain websites, and acquired academic books and Q&A datasets. The goal of this approach was to ensure that small capable models were trained with data focused on high quality and advanced reasoning.
+description: Compact Microsoft model trained on synthetic data for reasoning, math, and coding in English
+status: deprecated
 
 # Model metadata
 metadata:
-  release_date: null
-  open_weights: false
+  release_date: 2024-12-12
+  open_weights: true
+  knowledge_cutoff: 2024-06-01
   tags:
   - chat
 lineage:
+  family: phi
   root: microsoft/phi-4
 
 # Model features
@@ -74,7 +77,7 @@ features:
 
   # Response delivery
   format_response: false
-  structured_outputs: false
+  structured_outputs: true
   streaming: true
 
 # Model pricing
@@ -93,6 +96,12 @@ limits:
   context_window: 16384
   input_tokens: 0
   output_tokens: 16384
+extensions:
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:cef067ff07620a03301a10fdfa79a4bc7a7e316f62b26a64b653fb2bc1fade05
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2026-07-11T20:15:13.089142Z

@@ -6,6 +6,7 @@ authors:
 - id: qwen
   name: qwen
 description: Qwen vision-language model for visual reasoning, documents, and agent tasks
+status: deprecated
 
 # Model metadata
 metadata:

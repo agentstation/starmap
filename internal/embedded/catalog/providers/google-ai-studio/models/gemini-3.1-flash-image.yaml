@@ -6,6 +6,7 @@ authors:
 - id: google
   name: Google
 description: Image model for prompt-driven generation, editing, and visual design workflows
+status: deprecated
 
 # Model metadata
 metadata:
@@ -13,7 +14,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2025-01-01
 lineage:
-  family: gemini-flash
+  family: nano-banana
 
 # Model features
 features:
@@ -105,7 +106,7 @@ pricing:
       per_1m: 0.5
     output:
       per_token: 0.0
-      per_1m: 60.0
+      per_1m: 3.0
   currency: USD
 
 # Model limits

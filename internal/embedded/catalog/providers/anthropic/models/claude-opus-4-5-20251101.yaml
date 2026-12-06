@@ -6,6 +6,7 @@ authors:
 - id: anthropic
   name: Anthropic
 description: Flagship Claude model for deep reasoning, coding, and long-horizon agents
+status: deprecated
 
 # Model metadata
 metadata:
@@ -131,6 +132,10 @@ extensions:
         path: $.has_more
       - checksum: sha256:2b016047e6c223edc2f60e0f288af101a6115c76d8b8b7706680660c04b7febb
         path: $.last_id
+  models.dev:
+    fields:
+      reasoning_options:
+      - type: toggle
 
 # Timestamps
 created_at: 2025-11-01T00:00:00Z

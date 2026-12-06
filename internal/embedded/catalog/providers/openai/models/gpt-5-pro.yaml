@@ -6,6 +6,7 @@ authors:
 - id: openai
   name: openai
 description: Higher-accuracy GPT-5 tier for tough analysis, coding reviews, and planning
+status: deprecated
 
 # Model metadata
 metadata:

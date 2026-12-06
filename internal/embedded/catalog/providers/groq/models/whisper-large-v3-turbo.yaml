@@ -49,7 +49,7 @@ features:
   tools: false
   tool_choice: false
   web_search: false
-  attachments: false
+  attachments: true
 
   # Reasoning & Verbosity
   reasoning: false
@@ -115,6 +115,13 @@ extensions:
   groq:
     fields:
       hugging_face_id: openai/whisper-large-v3-turbo
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:3e437a09001637f4ad093d758a3d6affb2b2240b4a19455029b7d58f70887752
+        path: models[].canonical_model_id
+      - checksum: sha256:b747c39a08567ffc53ef7422e1e4dae9f519aa0ec6abb5e522e2bfb23203a66e
+        path: models[].type
 
 # Timestamps
 created_at: null

@@ -6,14 +6,15 @@ authors:
 - id: google
   name: Google
 description: Nano Banana image model for fast generation, edits, and character-consistent assets
+status: deprecated
 
 # Model metadata
 metadata:
-  release_date: 2025-08-26
+  release_date: 2025-10-02
   open_weights: false
-  knowledge_cutoff: 2024-06-01
+  knowledge_cutoff: 2025-06-01
 lineage:
-  family: gemini-flash
+  family: nano-banana
 
 # Model features
 features:
@@ -33,7 +34,7 @@ features:
   attachments: true
 
   # Reasoning & Verbosity
-  reasoning: true
+  reasoning: false
   reasoning_effort: false
   reasoning_tokens: false
   include_reasoning: false
@@ -93,15 +94,12 @@ response:
 # Model pricing
 pricing:
   tokens:
-    cache_read:
-      per_token: 0.0
-      per_1m: 0.075
     input:
       per_token: 0.0
       per_1m: 0.3
     output:
       per_token: 0.0
-      per_1m: 30.0
+      per_1m: 2.5
   currency: USD
 
 # Model limits

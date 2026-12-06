@@ -6,6 +6,7 @@ authors:
 - id: google
   name: Google
 description: Fast Gemini workhorse for multimodal apps where latency and price matter
+status: deprecated
 
 # Model metadata
 metadata:
@@ -112,7 +113,7 @@ pricing:
   tokens:
     audio_input:
       per_token: 0.0
-      per_1m: 1.0
+      per_1m: 0.3
     cache_read:
       per_token: 0.0
       per_1m: 0.03

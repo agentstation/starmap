@@ -1,37 +1,40 @@
-# mistralai/Mistral-Small-3.2-24B-Instruct-2506 - Mistral-Small-3.2-24B-Instruct is a drop-in upgrade over the...
+# mistralai/Mistral-Small-3.2-24B-Instruct-2506 - Efficient Mistral model for fast chat, extraction, and produ...
 id: mistralai/Mistral-Small-3.2-24B-Instruct-2506
 model: mistral/mistral-small-3.2-24b-instruct-2506
 name: mistralai/Mistral-Small-3.2-24B-Instruct-2506
 authors:
 - id: mistral
   name: mistral
-description: Mistral-Small-3.2-24B-Instruct is a drop-in upgrade over the 3.1 release, with markedly better instruction following, roughly half the infinite-generation errors, and a more robust function-calling interface—while otherwise matching or slightly improving on all previous text and vision benchmarks.
+description: Efficient Mistral model for fast chat, extraction, and production assistants
 
 # Model metadata
 metadata:
-  release_date: null
-  open_weights: false
+  release_date: 2025-06-20
+  open_weights: true
+  knowledge_cutoff: 2023-10-31
   tags:
   - chat
   - vlm
   - vision
 lineage:
+  family: mistral-small
   root: mistralai/Mistral-Small-3.2-24B-Instruct-2506
 
 # Model features
 features:
   modalities:
     input:
+    - image
     - text
     output:
     - text
 
   # Core capabilities
-  tool_calls: false
-  tools: false
-  tool_choice: false
+  tool_calls: true
+  tools: true
+  tool_choice: true
   web_search: false
-  attachments: false
+  attachments: true
 
   # Reasoning & Verbosity
   reasoning: false
@@ -76,7 +79,7 @@ features:
 
   # Response delivery
   format_response: false
-  structured_outputs: false
+  structured_outputs: true
   streaming: true
 
 # Model pricing
@@ -94,7 +97,13 @@ pricing:
 limits:
   context_window: 128000
   input_tokens: 0
-  output_tokens: 128000
+  output_tokens: 16384
+extensions:
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:d9248989f02e2a205ab85661f7eefe5349f7a584ef08cb8600321a4cfd776a4e
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2026-07-11T20:15:13.094938Z

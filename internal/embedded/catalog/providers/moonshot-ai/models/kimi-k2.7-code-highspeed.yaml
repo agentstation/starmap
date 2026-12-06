@@ -1,11 +1,12 @@
-# kimi-k2.7-code-highspeed - Coding-focused Kimi model, stronger on long-horizon repo wor...
+# kimi-k2.7-code-highspeed - Lower-latency Kimi Code variant for interactive edits and co...
 id: kimi-k2.7-code-highspeed
 model: moonshot-ai/kimi-k2.7-code
 name: kimi-k2.7-code-highspeed
 authors:
 - id: moonshot-ai
   name: moonshot-ai
-description: Coding-focused Kimi model, stronger on long-horizon repo work with less overthinking
+description: Lower-latency Kimi Code variant for interactive edits and coding-agent loops
+status: deprecated
 
 # Model metadata
 metadata:
@@ -13,7 +14,7 @@ metadata:
   open_weights: true
   knowledge_cutoff: 2025-01-01
 lineage:
-  family: kimi-k2
+  family: kimi-code
 
 # Model features
 features:
@@ -104,7 +105,7 @@ extensions:
         enabled: true
         field: reasoning_content
       unknown_fields:
-      - checksum: sha256:939d3a5af17f6d5ec5ccfa05ac09134873d4258357865f59829f96b94a392836
+      - checksum: sha256:89e25a29b841029a7a5a2d04293dfbf98b4dcd725d41aa7faf8b1ede26f435cd
         path: models[].canonical_model_id
   moonshot-ai:
     fields:

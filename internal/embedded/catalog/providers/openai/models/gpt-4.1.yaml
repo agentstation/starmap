@@ -6,12 +6,13 @@ authors:
 - id: openai
   name: openai
 description: Long-lived GPT workhorse for coding, instruction following, and production apps
+status: deprecated
 
 # Model metadata
 metadata:
   release_date: 2025-04-14
   open_weights: false
-  knowledge_cutoff: 2024-04-01
+  knowledge_cutoff: 2024-06-01
 lineage:
   family: gpt
 

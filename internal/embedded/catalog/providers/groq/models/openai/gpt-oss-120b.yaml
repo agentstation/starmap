@@ -30,6 +30,7 @@ status: active
 metadata:
   release_date: 2025-08-05
   open_weights: true
+  knowledge_cutoff: 2024-06-01
 lineage:
   family: gpt-oss
 
@@ -105,13 +106,13 @@ pricing:
   tokens:
     cache_read:
       per_token: 0.0
-      per_1m: 0.075
+      per_1m: 0.17
     input:
       per_token: 0.0
-      per_1m: 0.15
+      per_1m: 0.33
     output:
       per_token: 0.0
-      per_1m: 0.6
+      per_1m: 0.71
   operations:
     request: 0.0
     image_gen: 0.0
@@ -137,4 +138,4 @@ extensions:
 
 # Timestamps
 created_at: null
-updated_at: 2026-10-09T16:55:27.97873Z
+updated_at: 2026-12-06T01:43:01.385923999Z

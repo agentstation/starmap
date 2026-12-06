@@ -13,7 +13,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2025-01-01
 lineage:
-  family: gemini-pro
+  family: gemini-deep-research
 
 # Model features
 features:

@@ -28,7 +28,7 @@ status: active
 
 # Model metadata
 metadata:
-  release_date: 2023-09-01
+  release_date: 2023-11-06
   open_weights: true
   tags:
   - stt
@@ -49,7 +49,7 @@ features:
   tools: false
   tool_choice: false
   web_search: false
-  attachments: false
+  attachments: true
 
   # Reasoning & Verbosity
   reasoning: false
@@ -114,6 +114,13 @@ extensions:
       unknown_fields:
       - checksum: sha256:57db10f0d2b716fecd483b0d89599eaf3f25a6e545194595c9b29d1b75f13676
         path: data[].model_card
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:2ab1682252b20adb191f83c3159a633cbbd6240943ed90a751449006484c27a8
+        path: models[].canonical_model_id
+      - checksum: sha256:b747c39a08567ffc53ef7422e1e4dae9f519aa0ec6abb5e522e2bfb23203a66e
+        path: models[].type
 
 # Timestamps
 created_at: null

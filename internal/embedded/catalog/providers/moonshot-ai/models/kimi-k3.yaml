@@ -1,18 +1,18 @@
-# kimi-k3 - Multimodal Kimi model with 1M context and toggleable max-eff...
+# kimi-k3 - Multimodal Kimi model with 1M context and always-on thinking...
 id: kimi-k3
 model: moonshot-ai/kimi-k3
 name: kimi-k3
 authors:
 - id: moonshot-ai
   name: moonshot-ai
-description: Multimodal Kimi model with 1M context and toggleable max-effort thinking for long-horizon agent work
+description: Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work
 
 # Model metadata
 metadata:
   release_date: 2026-07-16
   open_weights: true
 lineage:
-  family: kimi-k3
+  family: kimi
 
 # Model features
 features:

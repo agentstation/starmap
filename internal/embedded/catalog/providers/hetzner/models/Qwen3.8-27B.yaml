@@ -6,7 +6,7 @@ authors:
 - id: qwen
   name: qwen
 description: Dense 27B vision-language model for coding, agent tasks, and image and video understanding
-status: beta
+status: deprecated
 
 # Model metadata
 metadata:

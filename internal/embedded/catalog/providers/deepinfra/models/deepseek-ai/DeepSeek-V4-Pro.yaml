@@ -17,7 +17,7 @@ metadata:
   - prompt_cache
   - reasoning
 lineage:
-  family: deepseek-thinking
+  family: deepseek-pro
   root: deepseek-ai/DeepSeek-V4-Pro
 
 # Model features
@@ -83,8 +83,8 @@ features:
 reasoning:
   levels:
   - low
-  - medium
   - high
+  - maximum
   default: null
 
 # Model pricing

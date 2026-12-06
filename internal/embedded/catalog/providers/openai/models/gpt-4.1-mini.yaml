@@ -6,12 +6,13 @@ authors:
 - id: openai
   name: openai
 description: Affordable GPT-4.1 lane for fast coding help and structured extraction
+status: deprecated
 
 # Model metadata
 metadata:
   release_date: 2025-04-14
   open_weights: false
-  knowledge_cutoff: 2024-04-01
+  knowledge_cutoff: 2024-06-01
 lineage:
   family: gpt-mini
 

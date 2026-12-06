@@ -1,19 +1,21 @@
-# mistralai/Mistral-Nemo-Instruct-2407 - 12B model trained jointly by Mistral AI and NVIDIA, it signi...
+# mistralai/Mistral-Nemo-Instruct-2407 - Efficient Mistral-NVIDIA open model for multilingual chat an...
 id: mistralai/Mistral-Nemo-Instruct-2407
 model: mistral/mistral-nemo-instruct-2407
 name: mistralai/Mistral-Nemo-Instruct-2407
 authors:
 - id: mistral
   name: mistral
-description: 12B model trained jointly by Mistral AI and NVIDIA, it significantly outperforms existing models smaller or similar in size.
+description: Efficient Mistral-NVIDIA open model for multilingual chat and local deployment
 
 # Model metadata
 metadata:
-  release_date: null
-  open_weights: false
+  release_date: 2024-07-18
+  open_weights: true
+  knowledge_cutoff: 2024-07-01
   tags:
   - chat
 lineage:
+  family: mistral-nemo
   root: mistralai/Mistral-Nemo-Instruct-2407
 
 # Model features
@@ -25,9 +27,9 @@ features:
     - text
 
   # Core capabilities
-  tool_calls: false
-  tools: false
-  tool_choice: false
+  tool_calls: true
+  tools: true
+  tool_choice: true
   web_search: false
   attachments: false
 
@@ -74,7 +76,7 @@ features:
 
   # Response delivery
   format_response: false
-  structured_outputs: false
+  structured_outputs: true
   streaming: true
 
 # Model pricing
@@ -92,7 +94,13 @@ pricing:
 limits:
   context_window: 131072
   input_tokens: 0
-  output_tokens: 131072
+  output_tokens: 128000
+extensions:
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:9813afe50e7d7e659fdee64605e3dece44d43cd2c020d9b0921e32a1b0ab7d90
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2026-07-11T20:15:13.086681Z

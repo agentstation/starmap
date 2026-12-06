@@ -1,6 +1,6 @@
 schema_version: 2
-generation_id: bindings-d6fb34cb570cf4ffc94f3c21c98ead40fcb43cbbcb38b1a59fb0415ed6224a5a.local.a140c1b80fb1
-catalog_digest: sha256:2b5f7e01896a41bcdd4b23867dad5ff347fe19e56b20012a521e79b9baa692d1
+generation_id: bindings-e62317c81162b937fa3fecfbf4f804699130cd55b6bc70ee8b5aba366ca5aec3.local.fc3457ae16b2
+catalog_digest: sha256:429e23e682ac969dbf8d48c4b4d014e8d949499fff01712705c0448ea379bd66
 models:
   - model: ai21/jamba-1-5-large
     endpoints:
@@ -394,7 +394,7 @@ models:
           input_tokens: 200000
           output_tokens: 64000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -1302,7 +1302,7 @@ models:
           currency: USD
         limits:
           context_window: 256000
-          input_tokens: 0
+          input_tokens: 224000
           output_tokens: 128000
         availability: unknown
         lifecycle: unknown
@@ -2541,7 +2541,7 @@ models:
           tokens:
             audio_input:
               per_token: 0.0
-              per_1m: 1.0
+              per_1m: 0.3
             cache_read:
               per_token: 0.0
               per_1m: 0.03
@@ -2558,7 +2558,7 @@ models:
           output_tokens: 65536
           document_pages: 1000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -2610,26 +2610,22 @@ models:
         provider_model_id: gemini-2.5-flash-image
         pricing:
           tokens:
-            cache_read:
-              per_token: 0.0
-              per_1m: 0.075
             input:
               per_token: 0.0
               per_1m: 0.3
             output:
               per_token: 0.0
-              per_1m: 30.0
+              per_1m: 2.5
           currency: USD
         limits:
           context_window: 32768
           input_tokens: 32768
           output_tokens: 32768
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
-          prompt_cache: true
         service_endpoints:
           - operation: chat-completions
             type: google
@@ -2644,13 +2640,13 @@ models:
               per_1m: 0.3
             output:
               per_token: 0.0
-              per_1m: 30.0
+              per_1m: 2.5
           currency: USD
         limits:
-          context_window: 32768
+          context_window: 65536
           output_tokens: 32768
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -2781,7 +2777,7 @@ models:
           input_tokens: 8192
           output_tokens: 16384
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -2847,10 +2843,15 @@ models:
         provider_model_id: gemini-2.5-pro
         pricing:
           tokens:
+            cache_read:
+              per_token: 0.0
+              per_1m: 0.075
             input:
-              per_1m: 1.25
+              per_token: 0.0
+              per_1m: 0.75
             output:
-              per_1m: 10.0
+              per_token: 0.0
+              per_1m: 3.75
           currency: USD
         limits:
           context_window: 1048576
@@ -2858,11 +2859,12 @@ models:
           output_tokens: 65536
           document_pages: 1000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
             - documents-recognition
+          prompt_cache: true
         service_endpoints:
           - operation: chat-completions
             type: google
@@ -2912,7 +2914,7 @@ models:
           input_tokens: 8192
           output_tokens: 16384
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -3041,7 +3043,7 @@ models:
               per_1m: 2.0
             output:
               per_token: 0.0
-              per_1m: 120.0
+              per_1m: 12.0
           currency: USD
         limits:
           context_window: 131072
@@ -3069,7 +3071,7 @@ models:
               per_1m: 2.0
             output:
               per_token: 0.0
-              per_1m: 120.0
+              per_1m: 12.0
           currency: USD
         limits:
           context_window: 65536
@@ -3181,14 +3183,14 @@ models:
               per_1m: 0.5
             output:
               per_token: 0.0
-              per_1m: 60.0
+              per_1m: 3.0
           currency: USD
         limits:
           context_window: 65536
           input_tokens: 65536
           output_tokens: 65536
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -3209,7 +3211,7 @@ models:
               per_1m: 0.5
             output:
               per_token: 0.0
-              per_1m: 60.0
+              per_1m: 3.0
           currency: USD
         limits:
           context_window: 131072
@@ -3313,7 +3315,7 @@ models:
           output_tokens: 65536
           document_pages: 1000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -3370,7 +3372,7 @@ models:
               per_1m: 0.25
             output:
               per_token: 0.0
-              per_1m: 30.0
+              per_1m: 1.5
           currency: USD
         limits:
           context_window: 65536
@@ -3398,7 +3400,7 @@ models:
               per_1m: 0.25
             output:
               per_token: 0.0
-              per_1m: 30.0
+              per_1m: 1.5
           currency: USD
         limits:
           context_window: 65536
@@ -3529,7 +3531,7 @@ models:
           input_tokens: 8192
           output_tokens: 16384
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -3677,7 +3679,7 @@ models:
           output_tokens: 65536
           document_pages: 1000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -3767,7 +3769,7 @@ models:
           input_tokens: 2048
           output_tokens: 1
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - embeddings
@@ -3901,6 +3903,9 @@ models:
         provider_model_id: gemini-flash-lite-latest
         pricing:
           tokens:
+            audio_input:
+              per_token: 0.0
+              per_1m: 0.3
             cache_read:
               per_token: 0.0
               per_1m: 0.03
@@ -4167,6 +4172,15 @@ models:
             url: https://api.deepinfra.com/v1/openai/chat/completions
       - provider: google-ai-studio
         provider_model_id: gemma-4-26b-a4b-it
+        pricing:
+          tokens:
+            input:
+              per_token: 0.0
+              per_1m: 0.0
+            output:
+              per_token: 0.0
+              per_1m: 0.0
+          currency: USD
         limits:
           context_window: 262144
           input_tokens: 262144
@@ -4260,7 +4274,7 @@ models:
         limits:
           context_window: 262144
           input_tokens: 0
-          output_tokens: 262144
+          output_tokens: 16384
         availability: unknown
         lifecycle: unknown
         service:
@@ -4273,6 +4287,15 @@ models:
             url: https://api.deepinfra.com/v1/openai/chat/completions
       - provider: google-ai-studio
         provider_model_id: gemma-4-31b-it
+        pricing:
+          tokens:
+            input:
+              per_token: 0.0
+              per_1m: 0.0
+            output:
+              per_token: 0.0
+              per_1m: 0.0
+          currency: USD
         limits:
           context_window: 262144
           input_tokens: 262144
@@ -5866,7 +5889,7 @@ models:
         limits:
           context_window: 131072
           input_tokens: 0
-          output_tokens: 131072
+          output_tokens: 4096
         availability: unknown
         lifecycle: unknown
         service:
@@ -5892,7 +5915,7 @@ models:
           input_tokens: 0
           output_tokens: 131072
         availability: unknown
-        lifecycle: active
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -5960,7 +5983,7 @@ models:
           input_tokens: 0
           output_tokens: 32768
         availability: unknown
-        lifecycle: active
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -6158,7 +6181,7 @@ models:
           input_tokens: 0
           output_tokens: 16384
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -6243,7 +6266,7 @@ models:
         limits:
           context_window: 524288
           input_tokens: 0
-          output_tokens: 512000
+          output_tokens: 524288
         availability: unknown
         lifecycle: unknown
         service:
@@ -6270,7 +6293,7 @@ models:
         limits:
           context_window: 131072
           input_tokens: 0
-          output_tokens: 131072
+          output_tokens: 128000
         availability: unknown
         lifecycle: unknown
         service:
@@ -6339,7 +6362,7 @@ models:
         limits:
           context_window: 128000
           input_tokens: 0
-          output_tokens: 128000
+          output_tokens: 16384
         availability: unknown
         lifecycle: unknown
         service:
@@ -6566,7 +6589,7 @@ models:
           input_tokens: 0
           output_tokens: 262144
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -6635,7 +6658,7 @@ models:
           input_tokens: 0
           output_tokens: 262144
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -6663,7 +6686,7 @@ models:
           input_tokens: 0
           output_tokens: 262144
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -7046,7 +7069,7 @@ models:
         limits:
           context_window: 262144
           input_tokens: 0
-          output_tokens: 262144
+          output_tokens: 128000
         availability: unknown
         lifecycle: unknown
         service:
@@ -7262,7 +7285,7 @@ models:
           input_tokens: 0
           output_tokens: 32768
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -7322,7 +7345,7 @@ models:
           input_tokens: 0
           output_tokens: 32768
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -7442,7 +7465,7 @@ models:
           input_tokens: 0
           output_tokens: 16384
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -7545,7 +7568,7 @@ models:
           input_tokens: 0
           output_tokens: 16384
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -7575,7 +7598,7 @@ models:
           input_tokens: 0
           output_tokens: 16384
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -7605,7 +7628,7 @@ models:
           input_tokens: 0
           output_tokens: 16384
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -7821,7 +7844,7 @@ models:
           input_tokens: 272000
           output_tokens: 128000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -7951,7 +7974,7 @@ models:
           input_tokens: 272000
           output_tokens: 128000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -8027,7 +8050,7 @@ models:
           input_tokens: 272000
           output_tokens: 128000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -8084,7 +8107,7 @@ models:
           input_tokens: 272000
           output_tokens: 272000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -8152,7 +8175,7 @@ models:
           input_tokens: 272000
           output_tokens: 128000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -8538,7 +8561,7 @@ models:
           input_tokens: 272000
           output_tokens: 128000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -8637,6 +8660,22 @@ models:
             request:
               body:
                 service_tier: priority
+          flex:
+            pricing:
+              tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.125
+                input:
+                  per_token: 0.0
+                  per_1m: 1.25
+                output:
+                  per_token: 0.0
+                  per_1m: 7.5
+              currency: USD
+            request:
+              body:
+                service_tier: flex
   - model: openai/gpt-5.4-2026-03-05
     endpoints:
       - provider: openai
@@ -8747,7 +8786,7 @@ models:
           input_tokens: 272000
           output_tokens: 128000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -8918,6 +8957,22 @@ models:
             request:
               body:
                 service_tier: priority
+          flex:
+            pricing:
+              tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.25
+                input:
+                  per_token: 0.0
+                  per_1m: 2.5
+                output:
+                  per_token: 0.0
+                  per_1m: 15.0
+              currency: USD
+            request:
+              body:
+                service_tier: flex
   - model: openai/gpt-5.5-2026-04-23
     endpoints:
       - provider: openai
@@ -9075,6 +9130,25 @@ models:
             request:
               body:
                 service_tier: priority
+          flex:
+            pricing:
+              tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.01
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 0.125
+                input:
+                  per_token: 0.0
+                  per_1m: 0.1
+                output:
+                  per_token: 0.0
+                  per_1m: 0.6
+              currency: USD
+            request:
+              body:
+                service_tier: flex
           pro:
             request:
               body:
@@ -9088,48 +9162,48 @@ models:
           tokens:
             cache_read:
               per_token: 0.0
-              per_1m: 0.4
+              per_1m: 0.5
             cache_write:
               per_token: 0.0
-              per_1m: 5.0
+              per_1m: 6.25
             input:
               per_token: 0.0
-              per_1m: 4.0
+              per_1m: 5.0
             output:
               per_token: 0.0
-              per_1m: 20.0
+              per_1m: 30.0
           tiers:
             - type: context
               size: 272000
               tokens:
                 cache_read:
                   per_token: 0.0
-                  per_1m: 0.8
+                  per_1m: 1.0
                 cache_write:
                   per_token: 0.0
-                  per_1m: 10.0
+                  per_1m: 12.5
                 input:
                   per_token: 0.0
-                  per_1m: 8.0
+                  per_1m: 10.0
                 output:
                   per_token: 0.0
-                  per_1m: 30.0
+                  per_1m: 45.0
             - name: context_over_200k
               type: context
               size: 200000
               tokens:
                 cache_read:
                   per_token: 0.0
-                  per_1m: 0.8
+                  per_1m: 1.0
                 cache_write:
                   per_token: 0.0
-                  per_1m: 10.0
+                  per_1m: 12.5
                 input:
                   per_token: 0.0
-                  per_1m: 8.0
+                  per_1m: 10.0
                 output:
                   per_token: 0.0
-                  per_1m: 30.0
+                  per_1m: 45.0
           currency: USD
         limits:
           context_window: 1050000
@@ -9151,20 +9225,39 @@ models:
               tokens:
                 cache_read:
                   per_token: 0.0
-                  per_1m: 0.8
+                  per_1m: 1.0
                 cache_write:
                   per_token: 0.0
-                  per_1m: 10.0
+                  per_1m: 12.5
                 input:
                   per_token: 0.0
-                  per_1m: 8.0
+                  per_1m: 10.0
                 output:
                   per_token: 0.0
-                  per_1m: 40.0
+                  per_1m: 60.0
               currency: USD
             request:
               body:
                 service_tier: priority
+          flex:
+            pricing:
+              tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.25
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 3.125
+                input:
+                  per_token: 0.0
+                  per_1m: 2.5
+                output:
+                  per_token: 0.0
+                  per_1m: 15.0
+              currency: USD
+            request:
+              body:
+                service_tier: flex
           pro:
             request:
               body:
@@ -9255,6 +9348,25 @@ models:
             request:
               body:
                 service_tier: priority
+          flex:
+            pricing:
+              tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.1
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 1.25
+                input:
+                  per_token: 0.0
+                  per_1m: 1.0
+                output:
+                  per_token: 0.0
+                  per_1m: 6.0
+              currency: USD
+            request:
+              body:
+                service_tier: flex
           pro:
             request:
               body:
@@ -9345,6 +9457,25 @@ models:
             request:
               body:
                 service_tier: priority
+          flex:
+            pricing:
+              tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.05
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 1.25
+                input:
+                  per_token: 0.0
+                  per_1m: 1.0
+                output:
+                  per_token: 0.0
+                  per_1m: 5.0
+              currency: USD
+            request:
+              body:
+                service_tier: flex
           pro:
             request:
               body:
@@ -9519,7 +9650,7 @@ models:
           input_tokens: 0
           output_tokens: 0
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -9547,6 +9678,9 @@ models:
         provider_model_id: gpt-oss-120b
         pricing:
           tokens:
+            cache_read:
+              per_token: 0.0
+              per_1m: 0.35
             input:
               per_token: 0.0
               per_1m: 0.35
@@ -9563,6 +9697,7 @@ models:
         service:
           operations:
             - chat-completions
+          prompt_cache: true
         service_endpoints:
           - operation: chat-completions
             type: openai
@@ -9584,7 +9719,7 @@ models:
         limits:
           context_window: 131072
           input_tokens: 0
-          output_tokens: 16384
+          output_tokens: 131072
         availability: unknown
         lifecycle: unknown
         service:
@@ -9670,13 +9805,13 @@ models:
           tokens:
             cache_read:
               per_token: 0.0
-              per_1m: 0.075
+              per_1m: 0.17
             input:
               per_token: 0.0
-              per_1m: 0.15
+              per_1m: 0.33
             output:
               per_token: 0.0
-              per_1m: 0.6
+              per_1m: 0.71
           operations:
             request: 0.0
             image_gen: 0.0
@@ -9731,13 +9866,13 @@ models:
           tokens:
             cache_read:
               per_token: 0.0
-              per_1m: 0.0375
+              per_1m: 0.09
             input:
               per_token: 0.0
-              per_1m: 0.075
+              per_1m: 0.17
             output:
               per_token: 0.0
-              per_1m: 0.3
+              per_1m: 0.36
           operations:
             request: 0.0
             image_gen: 0.0
@@ -9764,13 +9899,13 @@ models:
           tokens:
             cache_read:
               per_token: 0.0
-              per_1m: 0.0375
+              per_1m: 0.09
             input:
               per_token: 0.0
-              per_1m: 0.075
+              per_1m: 0.17
             output:
               per_token: 0.0
-              per_1m: 0.3
+              per_1m: 0.36
           operations:
             request: 0.0
             image_gen: 0.0
@@ -10013,7 +10148,7 @@ models:
           input_tokens: 0
           output_tokens: 100000
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -10575,6 +10710,12 @@ models:
         provider_model_id: qwen-flash
         pricing:
           tokens:
+            cache_read:
+              per_token: 0.0
+              per_1m: 0.01
+            cache_write:
+              per_token: 0.0
+              per_1m: 0.0625
             input:
               per_token: 0.0
               per_1m: 0.05
@@ -10585,6 +10726,12 @@ models:
             - type: context
               size: 256000
               tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.05
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 0.3125
                 input:
                   per_token: 0.0
                   per_1m: 0.25
@@ -10595,6 +10742,12 @@ models:
               type: context
               size: 200000
               tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.05
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 0.3125
                 input:
                   per_token: 0.0
                   per_1m: 0.25
@@ -10607,10 +10760,11 @@ models:
           input_tokens: 0
           output_tokens: 32768
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
+          prompt_cache: true
         service_endpoints:
           - operation: chat-completions
             type: openai
@@ -10688,6 +10842,18 @@ models:
     endpoints:
       - provider: alibaba
         provider_model_id: qwen-mt-flash
+        pricing:
+          tokens:
+            input:
+              per_token: 0.0
+              per_1m: 0.16
+            output:
+              per_token: 0.0
+              per_1m: 0.49
+          currency: USD
+        limits:
+          context_window: 16384
+          output_tokens: 8192
         availability: unknown
         lifecycle: unknown
         service:
@@ -10712,6 +10878,18 @@ models:
             url: "{base_url}/v1/chat/completions"
       - provider: alibaba
         provider_model_id: qwen-mt-lite
+        pricing:
+          tokens:
+            input:
+              per_token: 0.0
+              per_1m: 0.12
+            output:
+              per_token: 0.0
+              per_1m: 0.36
+          currency: USD
+        limits:
+          context_window: 16384
+          output_tokens: 8192
         availability: unknown
         lifecycle: unknown
         service:
@@ -10753,6 +10931,12 @@ models:
         provider_model_id: qwen-plus
         pricing:
           tokens:
+            cache_read:
+              per_token: 0.0
+              per_1m: 0.08
+            cache_write:
+              per_token: 0.0
+              per_1m: 0.5
             input:
               per_token: 0.0
               per_1m: 0.4
@@ -10766,6 +10950,12 @@ models:
             - type: context
               size: 256000
               tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.24
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 1.5
                 input:
                   per_token: 0.0
                   per_1m: 1.2
@@ -10776,6 +10966,12 @@ models:
               type: context
               size: 200000
               tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.24
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 1.5
                 input:
                   per_token: 0.0
                   per_1m: 1.2
@@ -10788,10 +10984,11 @@ models:
           input_tokens: 0
           output_tokens: 32768
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
+          prompt_cache: true
         service_endpoints:
           - operation: chat-completions
             type: openai
@@ -10871,9 +11068,9 @@ models:
               per_1m: 0.16
           currency: USD
         limits:
-          context_window: 34096
+          context_window: 38192
           input_tokens: 0
-          output_tokens: 4096
+          output_tokens: 8192
         availability: unknown
         lifecycle: unknown
         service:
@@ -10912,7 +11109,7 @@ models:
         limits:
           context_window: 32768
           input_tokens: 0
-          output_tokens: 32768
+          output_tokens: 8192
         availability: unknown
         lifecycle: unknown
         service:
@@ -10983,7 +11180,7 @@ models:
         limits:
           context_window: 40960
           input_tokens: 0
-          output_tokens: 40960
+          output_tokens: 32768
         availability: unknown
         lifecycle: unknown
         service:
@@ -11420,6 +11617,12 @@ models:
         provider_model_id: qwen3-coder-flash
         pricing:
           tokens:
+            cache_read:
+              per_token: 0.0
+              per_1m: 0.06
+            cache_write:
+              per_token: 0.0
+              per_1m: 0.375
             input:
               per_token: 0.0
               per_1m: 0.3
@@ -11430,6 +11633,12 @@ models:
             - type: context
               size: 32000
               tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.1
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 0.625
                 input:
                   per_token: 0.0
                   per_1m: 0.5
@@ -11439,6 +11648,12 @@ models:
             - type: context
               size: 128000
               tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.16
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 1.0
                 input:
                   per_token: 0.0
                   per_1m: 0.8
@@ -11448,6 +11663,12 @@ models:
             - type: context
               size: 256000
               tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.32
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 2.0
                 input:
                   per_token: 0.0
                   per_1m: 1.6
@@ -11460,10 +11681,11 @@ models:
           input_tokens: 0
           output_tokens: 65536
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
+          prompt_cache: true
         service_endpoints:
           - operation: chat-completions
             type: openai
@@ -12037,6 +12259,12 @@ models:
         provider_model_id: qwen3-vl-plus
         pricing:
           tokens:
+            cache_read:
+              per_token: 0.0
+              per_1m: 0.04
+            cache_write:
+              per_token: 0.0
+              per_1m: 0.25
             input:
               per_token: 0.0
               per_1m: 0.2
@@ -12047,6 +12275,12 @@ models:
             - type: context
               size: 32000
               tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.06
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 0.375
                 input:
                   per_token: 0.0
                   per_1m: 0.3
@@ -12056,6 +12290,12 @@ models:
             - type: context
               size: 128000
               tokens:
+                cache_read:
+                  per_token: 0.0
+                  per_1m: 0.12
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 0.75
                 input:
                   per_token: 0.0
                   per_1m: 0.6
@@ -12068,10 +12308,11 @@ models:
           input_tokens: 0
           output_tokens: 32768
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
+          prompt_cache: true
         service_endpoints:
           - operation: chat-completions
             type: openai
@@ -12131,7 +12372,7 @@ models:
           input_tokens: 0
           output_tokens: 65536
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -12181,7 +12422,7 @@ models:
           input_tokens: 0
           output_tokens: 65536
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -12231,7 +12472,7 @@ models:
           input_tokens: 0
           output_tokens: 65536
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -12285,7 +12526,7 @@ models:
           input_tokens: 0
           output_tokens: 65536
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -12370,7 +12611,7 @@ models:
           context_window: 1000000
           output_tokens: 65536
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -12398,6 +12639,9 @@ models:
         provider_model_id: qwen3.5-plus
         pricing:
           tokens:
+            cache_write:
+              per_token: 0.0
+              per_1m: 0.5
             input:
               per_token: 0.0
               per_1m: 0.4
@@ -12411,6 +12655,9 @@ models:
             - type: context
               size: 256000
               tokens:
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 0.625
                 input:
                   per_token: 0.0
                   per_1m: 0.5
@@ -12421,6 +12668,9 @@ models:
               type: context
               size: 200000
               tokens:
+                cache_write:
+                  per_token: 0.0
+                  per_1m: 0.625
                 input:
                   per_token: 0.0
                   per_1m: 0.5
@@ -12433,10 +12683,11 @@ models:
           input_tokens: 0
           output_tokens: 65536
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
+          prompt_cache: true
         service_endpoints:
           - operation: chat-completions
             type: openai
@@ -12567,7 +12818,7 @@ models:
           context_window: 262144
           output_tokens: 262144
         availability: unknown
-        lifecycle: preview
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -12784,7 +13035,7 @@ models:
           tokens:
             cache_read:
               per_token: 0.0
-              per_1m: 0.04
+              per_1m: 0.08
             cache_write:
               per_token: 0.0
               per_1m: 0.5
@@ -12800,7 +13051,7 @@ models:
               tokens:
                 cache_read:
                   per_token: 0.0
-                  per_1m: 0.12
+                  per_1m: 0.24
                 cache_write:
                   per_token: 0.0
                   per_1m: 1.5
@@ -12816,7 +13067,7 @@ models:
               tokens:
                 cache_read:
                   per_token: 0.0
-                  per_1m: 0.12
+                  per_1m: 0.24
                 cache_write:
                   per_token: 0.0
                   per_1m: 1.5
@@ -12885,7 +13136,7 @@ models:
           context_window: 262144
           output_tokens: 262144
         availability: unknown
-        lifecycle: preview
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -12936,9 +13187,9 @@ models:
         limits:
           context_window: 8192
           input_tokens: 0
-          output_tokens: 8192
+          output_tokens: 7372
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions
@@ -12962,9 +13213,9 @@ models:
         limits:
           context_window: 131072
           input_tokens: 0
-          output_tokens: 131072
+          output_tokens: 16384
         availability: unknown
-        lifecycle: unknown
+        lifecycle: deprecated
         service:
           operations:
             - chat-completions

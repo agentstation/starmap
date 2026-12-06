@@ -6,13 +6,14 @@ authors:
 - id: qwen
   name: qwen
 description: Qwen vision-language model for visual reasoning, documents, and agent tasks
+status: deprecated
 
 # Model metadata
 metadata:
   release_date: 2026-02-23
   open_weights: false
 lineage:
-  family: qwen
+  family: qwen-flash
 
 # Model features
 features:

@@ -1034,7 +1034,7 @@
   extensions:
     models.dev:
       fields:
-        api: https://inference.hetzner.com/api/v1
+        api: https://inference.hetzner.com/v1
         env:
         - HETZNER_API_KEY
         npm: "@ai-sdk/openai-compatible"

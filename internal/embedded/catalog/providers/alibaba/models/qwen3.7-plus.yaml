@@ -13,7 +13,7 @@ metadata:
   open_weights: false
   knowledge_cutoff: 2025-04-01
 lineage:
-  family: qwen
+  family: qwen-plus
 
 # Model features
 features:
@@ -83,7 +83,7 @@ pricing:
   tokens:
     cache_read:
       per_token: 0.0
-      per_1m: 0.04
+      per_1m: 0.08
     cache_write:
       per_token: 0.0
       per_1m: 0.5
@@ -99,7 +99,7 @@ pricing:
     tokens:
       cache_read:
         per_token: 0.0
-        per_1m: 0.12
+        per_1m: 0.24
       cache_write:
         per_token: 0.0
         per_1m: 1.5
@@ -115,7 +115,7 @@ pricing:
     tokens:
       cache_read:
         per_token: 0.0
-        per_1m: 0.12
+        per_1m: 0.24
       cache_write:
         per_token: 0.0
         per_1m: 1.5

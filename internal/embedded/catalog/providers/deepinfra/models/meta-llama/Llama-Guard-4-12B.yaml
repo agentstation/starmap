@@ -1,22 +1,22 @@
-# meta-llama/Llama-Guard-4-12B - Llama Guard 4 is a natively multimodal safety classifier wit...
+# meta-llama/Llama-Guard-4-12B - Multimodal Llama 4-based safety classifier for moderating pr...
 id: meta-llama/Llama-Guard-4-12B
 model: meta/llama-guard-4-12b
 name: meta-llama/Llama-Guard-4-12B
 authors:
 - id: meta
   name: meta
-description: |-
-  Llama Guard 4 is a natively multimodal safety classifier with 12 billion parameters trained jointly on text and multiple images. Llama Guard 4 is a dense architecture pruned from the Llama 4 Scout pre-trained model and fine-tuned for content safety classification. Similar to previous versions, it can be used to classify content in both LLM inputs (prompt classification) and in LLM responses (response classification). It itself acts as an LLM: it generates text in its output that indicates whether a given prompt or response is safe or unsafe, and if unsafe, it also lists the content categories violated.
+description: Multimodal Llama 4-based safety classifier for moderating prompts and responses
 
 # Model metadata
 metadata:
-  release_date: null
-  open_weights: false
+  release_date: 2025-04-29
+  open_weights: true
   tags:
   - chat
   - vlm
   - vision
 lineage:
+  family: llama-guard
   root: meta-llama/Llama-Guard-4-12B
 
 # Model features
@@ -24,6 +24,7 @@ features:
   modalities:
     input:
     - text
+    - image
     output:
     - text
 
@@ -32,7 +33,7 @@ features:
   tools: false
   tool_choice: false
   web_search: false
-  attachments: false
+  attachments: true
 
   # Reasoning & Verbosity
   reasoning: false
@@ -96,6 +97,12 @@ limits:
   context_window: 163840
   input_tokens: 0
   output_tokens: 163840
+extensions:
+  models.dev:
+    fields:
+      unknown_fields:
+      - checksum: sha256:d121680599bb3db32401202fdfe6785ef2507a5b490df6a547bfcc2731d24aa5
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2026-07-11T20:15:13.088609Z

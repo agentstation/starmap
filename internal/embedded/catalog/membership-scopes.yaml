@@ -7,8 +7,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:c2ee3c5bd6df527d67514ab2fa4ffb9d1a0b1208a1255f0215e0a5848953f2d8
-    observed_at: "2026-11-30T08:14:45.62571219Z"
+    observation_id: observation:v4:1e87219f07bc28d35f11f53f48bd55dc9d866305cd1688bcee2a1be50c6e138a
+    observed_at: "2026-12-06T01:43:01.568273416Z"
     model_ids:
     - deepseek-v4-flash-0731
     - deepseek-v4-flash-0731-us
@@ -83,8 +83,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:6f350e1507db86f3d5052dbc9645a63ba1223a3bb14fba509287ac5aee390c8a
-    observed_at: "2026-11-30T08:14:45.315152959Z"
+    observation_id: observation:v4:84b5f00034f07c01b6784b7282ed72dc1bae488cb4f8f8b6322737370eb88696
+    observed_at: "2026-12-06T01:43:00.942715159Z"
     model_ids:
     - claude-fable-5
     - claude-fable-5-1
@@ -97,7 +97,6 @@
     - claude-opus-4-8
     - claude-opus-5
     - claude-opus-5-5
-    - claude-sonnet-4-5-20250929
     - claude-sonnet-4-6
     - claude-sonnet-5
     - claude-sonnet-5-5
@@ -111,8 +110,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:584573a0e4ca7c2ce0f5051fc3cae82dffa1e39d7c6380b25325352e0c3010df
-    observed_at: "2026-11-30T08:14:45.213766802Z"
+    observation_id: observation:v4:166852b8cfd39c61ad7a604a3e22f8920ab1f468092a95aac615c267da0436c4
+    observed_at: "2026-12-06T01:43:01.037247041Z"
     model_ids:
     - gpt-oss-120b
     - qwen-3.8-27b
@@ -126,8 +125,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:acca5b102153ec115e5a3b515deb33d47c4374a2d6b2582499ba07ecd3c3534a
-    observed_at: "2026-11-30T08:14:45.381544424Z"
+    observation_id: observation:v4:a1fb74ed16be03352d7971fbe2f11e87a6bd8d62db29bfb3e46923add4079fb7
+    observed_at: "2026-12-06T01:43:01.240374998Z"
     model_ids:
     - BAAI/bge-base-en-v1.5
     - BAAI/bge-en-icl
@@ -189,8 +188,6 @@
     - RadixArk/DaisyRose-27B
     - ResembleAI/chatterbox-multilingual
     - ResembleAI/chatterbox-turbo
-    - Sao10K/L3-8B-Lunaris-v1-Turbo
-    - Sao10K/L3.1-70B-Euryale-v2.2
     - Wan-AI/Wan2.2-T2V-A14B
     - Wan-AI/Wan2.6-T2I
     - Wan-AI/Wan2.6-T2V
@@ -254,15 +251,12 @@
     - intfloat/e5-large-v2
     - intfloat/multilingual-e5-large
     - intfloat/multilingual-e5-large-instruct
-    - inworld-ai/realtime-tts-1.5-max
-    - inworld-ai/realtime-tts-1.5-mini
     - inworld-ai/realtime-tts-2
     - meta-llama/Llama-3.3-70B-Instruct-Turbo
     - meta-llama/Llama-4-Scout-17B-16E-Instruct
     - meta-llama/Llama-Guard-4-12B
     - meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo
     - meta-models/Muse-Glimmer-30B
-    - microsoft/phi-4
     - mistralai/Mistral-Nemo-Instruct-2407
     - mistralai/Mistral-Small-24B-Instruct-2501
     - mistralai/Mistral-Small-3.2-24B-Instruct-2506
@@ -291,7 +285,6 @@
     - sentence-transformers/paraphrase-MiniLM-L6-v2
     - sesame/csm-1b
     - shibing624/text2vec-base-chinese
-    - stabilityai/sdxl-turbo
     - tencent/Hy4
     - tencent/Hy4-flash
     - thenlper/gte-base
@@ -314,8 +307,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:b4aedfda985507b52ac51905c98b22d1a48243c071b665050808c65833c68445
-    observed_at: "2026-11-30T08:14:45.42038263Z"
+    observation_id: observation:v4:6d09ff2a46b6d41939ef59fc396edf6af67396af20192eefc1c055c0b256281f
+    observed_at: "2026-12-06T01:43:01.555094762Z"
     model_ids:
     - deepseek-flash
     - deepseek-v4-pro
@@ -329,8 +322,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:f56f0d2375fba419a31936e93d583b884492523ea1e0c822cb1efeec1eb7dfdc
-    observed_at: "2026-11-30T08:14:45.347548051Z"
+    observation_id: observation:v4:20b6200cb1420bae175550b1e02cda99dfd5a6d2941f18513e3a717db41ebff1
+    observed_at: "2026-12-06T01:43:01.050046096Z"
     model_ids:
     - accounts/fireworks/models/deepseek-v4p1-flash
     - accounts/fireworks/models/deepseek-v4p1-flash-1017
@@ -381,8 +374,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:e5f14ce92f236711ad5a22e3c049ba0f71ce4df20c09b4d28c093b445759885e
-    observed_at: "2026-11-30T08:14:45.171790034Z"
+    observation_id: observation:v4:6a3dacf8bc248298c6ec199eb93ad22fb09487c591a69a8a23a71726ef6233ea
+    observed_at: "2026-12-06T01:43:00.866895227Z"
     model_ids:
     - antigravity-preview-05-2026
     - antigravity-preview-09-2026
@@ -427,6 +420,8 @@
     - gemini-4-argon
     - gemini-4-carbon
     - gemini-4-hydrogen
+    - gemini-4-live
+    - gemini-4-live-translate
     - gemini-4-neon
     - gemini-decision-1
     - gemini-embedding-001
@@ -459,8 +454,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:692a28e17cd767ecf0800200090a5befd718697bcbd1f9890c0f497d5bbcc10f
-    observed_at: "2026-11-30T08:14:45.394182725Z"
+    observation_id: observation:v4:0612d2685096c6e3bc264f08fead0439b118c0b15c5e8ed32a846fcb033544d5
+    observed_at: "2026-12-06T01:43:01.385923999Z"
     model_ids:
     - allam-2-7b
     - canopylabs/orpheus-arabic-saudi
@@ -500,8 +495,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:93cfc82d35343042e68df20514a8f711c7a6709be6883984da60d7ec06e0351c
-    observed_at: "2026-11-30T08:14:45.613728049Z"
+    observation_id: observation:v4:52fc5121cd945a1a609ddcbdca2402849c5f4a2b26b9ecad9f9f37dd9aa16a1e
+    observed_at: "2026-12-06T01:43:01.047429466Z"
     model_ids:
     - codestral-2508
     - codestral-embed
@@ -564,8 +559,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:1a6d10715149e1f04a3de372b946c0fc95737f81de1beb3b7942994bd7d36362
-    observed_at: "2026-11-30T08:14:45.583669442Z"
+    observation_id: observation:v4:1fd034034eab679f93be677a83653471036a324bd3249844730d7e3213bd8ac7
+    observed_at: "2026-12-06T01:43:01.313535377Z"
     model_ids:
     - kimi-k2.6
     - kimi-k2.7-code
@@ -582,11 +577,10 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:67ba2a5b005e2494310b630eb3ce58aebee1b35a814015bfca1627cd58638f57
-    observed_at: "2026-11-30T08:14:46.151064303Z"
+    observation_id: observation:v4:bd144c9f68d43efe6a8f24f2e562c4065f8a3b55b3273ae6d2e6d1bac280a117
+    observed_at: "2026-12-06T01:43:01.836175453Z"
     model_ids:
     - chat-latest
-    - chatgpt-image-latest
     - gpt-4.1
     - gpt-4.1-2025-04-14
     - gpt-4.1-mini
@@ -652,8 +646,6 @@
     - gpt-audio-2025-08-28
     - gpt-audio-mini
     - gpt-audio-mini-2025-12-15
-    - gpt-image-1-mini
-    - gpt-image-1.5
     - gpt-image-2
     - gpt-image-2-2026-04-21
     - gpt-image-2.5-flare

@@ -100,6 +100,22 @@ modes:
     provider:
       body:
         service_tier: priority
+  flex:
+    pricing:
+      tokens:
+        cache_read:
+          per_token: 0.0
+          per_1m: 0.125
+        input:
+          per_token: 0.0
+          per_1m: 1.25
+        output:
+          per_token: 0.0
+          per_1m: 7.5
+      currency: USD
+    provider:
+      body:
+        service_tier: flex
 
 # Model pricing
 pricing:

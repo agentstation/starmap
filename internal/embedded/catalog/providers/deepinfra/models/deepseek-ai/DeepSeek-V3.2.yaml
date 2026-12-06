@@ -9,13 +9,14 @@ description: DeepSeek chat model for instruction following, coding, and analysis
 
 # Model metadata
 metadata:
-  release_date: 2025-12-02
-  open_weights: false
-  knowledge_cutoff: 2024-12-01
+  release_date: 2025-12-01
+  open_weights: true
+  knowledge_cutoff: 2024-07-01
   tags:
   - chat
   - prompt_cache
 lineage:
+  family: deepseek
   root: deepseek-ai/DeepSeek-V3.2
 
 # Model features
@@ -106,6 +107,9 @@ extensions:
         field: reasoning_content
       reasoning_options:
       - type: toggle
+      unknown_fields:
+      - checksum: sha256:24364986e9faa07d515c23083a9b2e0e8ddbb9daf75b31914687331cdb0b2422
+        path: models[].canonical_model_id
 
 # Timestamps
 created_at: 2025-12-02T00:00:00Z

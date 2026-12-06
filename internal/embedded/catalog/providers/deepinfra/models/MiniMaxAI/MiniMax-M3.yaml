@@ -18,7 +18,7 @@ metadata:
   - prompt_cache
   - reasoning
 lineage:
-  family: minimax
+  family: minimax-m
   root: MiniMaxAI/MiniMax-M3
 
 # Model features
@@ -102,7 +102,7 @@ pricing:
 limits:
   context_window: 524288
   input_tokens: 0
-  output_tokens: 512000
+  output_tokens: 524288
 extensions:
   models.dev:
     fields:

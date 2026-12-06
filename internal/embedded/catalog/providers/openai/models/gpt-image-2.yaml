@@ -6,6 +6,7 @@ authors:
 - id: openai
   name: openai
 description: Image model for prompt-driven generation, editing, and visual design workflows
+status: deprecated
 
 # Model metadata
 metadata:

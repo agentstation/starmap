@@ -19,7 +19,7 @@ metadata:
   - prompt_cache
   - reasoning_effort
 lineage:
-  family: qwen
+  family: qwen-vl
   root: Qwen/Qwen3-VL-235B-A22B-Instruct
 
 # Model features

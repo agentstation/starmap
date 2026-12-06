@@ -83,8 +83,8 @@ features:
 reasoning:
   levels:
   - low
-  - medium
   - high
+  - maximum
   default: null
 
 # Model pricing
