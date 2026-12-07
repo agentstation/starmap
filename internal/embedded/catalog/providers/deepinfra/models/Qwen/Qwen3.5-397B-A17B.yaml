@@ -108,6 +108,8 @@ limits:
 extensions:
   models.dev:
     fields:
+      reasoning_options:
+      - type: toggle
       unknown_fields:
       - checksum: sha256:989a98c4219a06229807f4e227ad575ef3b9b230dbf1f839c89c7eede57e0a54
         path: models[].canonical_model_id
