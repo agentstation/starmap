@@ -90,8 +90,11 @@ The checkpoint saves the baseline bytes, so a restored checkpoint replays exactl
 A price change reaches the billing one run later.
 Example: a run drops the Kimi `cache_read` price.
 That run publishes the declaration `[input, cache_read]` with no `cache_read` price.
-Validation accepts the declaration, but monetary admission rejects the `cache_read` class until a rate exists.
 The next run publishes the declaration `[input]`.
+
+During the run that drops the price, validation accepts the declaration.
+The `cache_read` class has no rate, so a consumer cannot value a request to that model.
+Until the next run, Starport monetary admission treats the spend bound of that model as unknown.
 
 ### Mark
 
