@@ -10,6 +10,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"reflect"
 	"strings"
 	"sync/atomic"
 	"testing"
@@ -122,7 +123,7 @@ func TestPublicationCommandCollectsStagesRestartsAndRetries(t *testing.T) {
 		t.Fatal("successful request did not produce fresh evidence")
 	}
 	retry := commandResult(t, arguments)
-	if retry != first || requests.Load() != 1 {
+	if !reflect.DeepEqual(retry, first) || requests.Load() != 1 {
 		t.Fatal("retry acquired new evidence or changed prepared output")
 	}
 	failed.Store(true)
