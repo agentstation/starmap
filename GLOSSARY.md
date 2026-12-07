@@ -14,6 +14,7 @@ identifiers, command names, API fields, and protocol values remain exact.
 | author | A person or organization that creates a model definition. |  | approved | `docs/CATALOG_IDENTITY.md` |
 | authority policy | The field order and merge rule that select a source value for one catalog fact. |  | approved | `docs/CATALOG_AUTHORITY_POLICY.md` |
 | AWS | Amazon Web Services, which provides the S3 storage service. |  | approved | `docs/CATALOG_STORE_CONTRACT.md` |
+| cache_read | The text-chat billing class and token price for input tokens that a provider reads from its cache. |  | approved | `docs/CATALOG_TEXT_BILLING.md` |
 | caller-owned | Controlled by the code that calls an API, not by the called component. |  | approved | `AGENTS.md` |
 | catalog | The immutable read model that contains definitions, offerings, and author membership. |  | approved | `pkg/catalogs/catalog.go` |
 | catalog artifact | The archive and detached statement that distribute one validated catalog generation. |  | approved | `docs/CATALOG_ARTIFACT_FORMAT.md` |
@@ -31,6 +32,7 @@ identifiers, command names, API fields, and protocol values remain exact.
 | CLI | The command-line interface for Starmap operations. |  | approved | `docs/CLI.md` |
 | compare-and-swap | An atomic update that succeeds only when the stored value matches an expected value. |  | approved | `docs/CATALOG_STORE_CONTRACT.md` |
 | CORS | Cross-Origin Resource Sharing, an HTTP mechanism that permits selected cross-origin requests. |  | approved | `docs/DOCKER.md` |
+| DeepInfra | A model provider. The catalog publisher derives text-chat billing for its chat offerings. |  | approved | `internal/catalog/publication/derived_billing.go` |
 | embedded catalog | The verified catalog baseline that Starmap compiles into its binary. |  | approved | `internal/sources/embedded/source.go` |
 | effective catalog | The immutable catalog that a connected runtime builds from its retained layers. |  | approved | `runtime/layers.go` |
 | egress | The outbound network traffic that a Starmap process starts. |  | approved | `docs/ARCHITECTURE.md` |
