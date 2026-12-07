@@ -12,8 +12,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/agentstation/starmap"
 	testcatalog "github.com/agentstation/starmap/internal/test/catalog"
 	"github.com/agentstation/starmap/pkg/catalogs"
+	"github.com/agentstation/starmap/pkg/catalogs/storage"
 	"github.com/agentstation/starmap/pkg/sources"
 	catalogruntime "github.com/agentstation/starmap/runtime"
 )
@@ -261,6 +263,69 @@ func TestPublisherSchema19FleetRecordReplays(t *testing.T) {
 	if err := catalogruntime.ValidateFleetReplay(t.Context(), record.Snapshot, catalogruntime.WithSource(fleetRecordSource{})); err != nil {
 		t.Fatalf("replay the schema-19 fleet record: %v", err)
 	}
+}
+
+// A connected runtime reads each published catalog from its source and retains
+// recovery inputs. Replay of those inputs must accept the derived billing, its
+// mark, and a later withdrawal.
+func TestPublisherDerivedBillingCatalogReplaysInConnectedRuntime(t *testing.T) {
+	catalog, profile := derivedBillingFixture(t)
+	at := time.Date(2026, 9, 14, 0, 0, 0, 0, time.UTC)
+	addCacheWrite := func(models map[string]*catalogs.Model) {
+		models[derivedBillingPlain].Pricing.Tokens.CacheWrite = &catalogs.ModelTokenCost{Per1M: 0.3}
+	}
+	first := derivedBillingCycle(t, derivedBillingState(t, catalog), profile, derivedBillingRun(t, catalog, profile, at, nil), "first")
+	changed := derivedBillingCycle(t, first.Next, profile, derivedBillingRun(t, catalog, profile, at.Add(time.Minute), addCacheWrite), "changed")
+	withdrawn := derivedBillingCycle(t, changed.Next, profile, derivedBillingRun(t, catalog, profile, at.Add(2*time.Minute), addCacheWrite), "withdrawn")
+	if offeringBilling(t, withdrawn.Next.Generation(), derivedBillingPlain) != nil {
+		t.Fatal("the withdrawal cycle did not withdraw the derived Plain billing")
+	}
+	for name, published := range map[string]catalogs.Generation{"derived": first.Next.Generation(), "withdrawn": withdrawn.Next.Generation()} {
+		t.Run(name, func(t *testing.T) {
+			source := publishedCatalogSource{generation: published}
+			owner := catalogruntime.DirectoryOwner{Product: "starmap", Deployment: "derived-billing", Instance: "replay"}
+			directory := filepath.Join(t.TempDir(), "runtime")
+			store := storage.NewMemory()
+			connected, err := catalogruntime.Open(t.Context(), catalogruntime.WithStateDirectory(directory), catalogruntime.WithDirectoryOwner(owner),
+				catalogruntime.WithSchedulerIdentity(source.Identity()), catalogruntime.WithSource(source), catalogruntime.WithAcquisitionEnabled(false),
+				catalogruntime.WithRetentionEnabled(false), catalogruntime.WithClientOptions(starmap.WithCatalogStore(store)))
+			if err != nil {
+				t.Fatal(err)
+			}
+			t.Cleanup(func() { _ = connected.Close() })
+			if _, err := connected.RefreshSource(t.Context()); err != nil {
+				t.Fatal(err)
+			}
+			accepted, err := store.Current(t.Context())
+			if err != nil {
+				t.Fatal(err)
+			}
+			wantTextChatBilling(t, accepted, derivedBillingKimi, catalogs.TokenBillingInput, catalogs.TokenBillingCacheRead)
+			if plain := offeringBilling(t, accepted, derivedBillingPlain); (plain != nil) != (name == "derived") {
+				t.Fatalf("Plain billing = %s in the %s catalog", billingJSON(t, plain), name)
+			}
+			checksums, err := catalogruntime.CatalogRecoveryChecksums(t.Context(), directory, owner, source.Identity(), accepted)
+			if err != nil || len(checksums) != 1 {
+				t.Fatalf("recovery inputs = %v, %v; want one record", checksums, err)
+			}
+			recovery, err := catalogruntime.ReadCatalogRecovery(t.Context(), directory, owner, source.Identity(), accepted, checksums[0])
+			if err != nil {
+				t.Fatal(err)
+			}
+			if err := catalogruntime.ValidateCatalogReplay(t.Context(), accepted, recovery, catalogruntime.WithSource(source)); err != nil {
+				t.Fatalf("replay the %s catalog: %v", name, err)
+			}
+		})
+	}
+}
+
+// publishedCatalogSource serves one published catalog generation.
+type publishedCatalogSource struct{ generation catalogs.Generation }
+
+func (publishedCatalogSource) Identity() string { return "published-catalog" }
+
+func (s publishedCatalogSource) Read(context.Context) (catalogruntime.SourceRead, error) {
+	return catalogruntime.SourceRead{Changed: true, Generation: s.generation.Copy(), PublishedAt: s.generation.Manifest.GeneratedAt}, nil
 }
 
 // fleetRecordSource is the configured source of the fleet record. Validation
