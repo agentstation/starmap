@@ -2,17 +2,18 @@ package main
 
 import (
 	"bytes"
-	"encoding/json"
 	"net/http"
 	"net/http/httptest"
-	"os"
 	"path/filepath"
-	"strings"
 	"testing"
+
+	"github.com/agentstation/starmap/pkg/catalogs"
 )
 
-// A retried run reads its retained preparation, so the billing exclusions of the first attempt must survive in that record.
-func TestPublicationCommandReportsRetainedBillingExclusions(t *testing.T) {
+// The derive step reads the accepted catalog. A DeepInfra chat model whose cache_read
+// price is above its input price gets no billing, and the report names it. A retried
+// run reads its retained preparation and reports the same exclusion.
+func TestPublicationCommandReportsBillingExclusions(t *testing.T) {
 	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
 		w.Header().Set("Content-Type", "application/json")
 		_, _ = w.Write([]byte(`{"object":"list","data":[{"id":"one","object":"model"}]}`))
@@ -20,36 +21,21 @@ func TestPublicationCommandReportsRetainedBillingExclusions(t *testing.T) {
 	defer server.Close()
 	t.Setenv("PUBLICATION_FIXTURE_KEY", "fixture")
 	root := t.TempDir()
-	profile, state, checksum := commandInputs(t, root, server.URL)
-	output := filepath.Join(root, "prepared")
-	prepare := func() []byte {
-		t.Helper()
+	chat := &catalogs.ModelFeatures{Modalities: catalogs.ModelModalities{Input: []catalogs.ModelModality{catalogs.ModelModalityText}, Output: []catalogs.ModelModality{catalogs.ModelModalityText}}}
+	kimi := &catalogs.Model{ID: "moonshotai/Kimi-K2.6", Name: "Kimi", ModelRef: "author/kimi", Features: chat, Pricing: &catalogs.ModelPricing{Currency: catalogs.ModelPricingCurrencyUSD,
+		Tokens: &catalogs.ModelTokenPricing{Input: &catalogs.ModelTokenCost{Per1M: 0.75}, Output: &catalogs.ModelTokenCost{Per1M: 3.5}, CacheRead: &catalogs.ModelTokenCost{Per1M: 1}}}}
+	deepinfra := catalogs.Provider{ID: catalogs.ProviderIDDeepInfra, Name: "DeepInfra", Models: map[string]*catalogs.Model{kimi.ID: kimi}}
+	profile, state, checksum := commandInputs(t, root, server.URL, deepinfra)
+	args := []string{"-profile", profile, "-state", state, "-state-checksum", checksum,
+		"-publisher-id", "command-publisher", "-run-id", "billing-exclusions", "-output-dir", filepath.Join(root, "prepared")}
+	const want = `"billing_exclusions":[{"provider_id":"deepinfra","provider_model_id":"moonshotai/Kimi-K2.6","reason":"cache_read_above_input"}]`
+	for _, attempt := range []string{"first", "retry"} {
 		var report bytes.Buffer
-		args := []string{"-profile", profile, "-state", state, "-state-checksum", checksum,
-			"-publisher-id", "command-publisher", "-run-id", "billing-exclusions", "-output-dir", output}
 		if err := run(t.Context(), args, &report); err != nil {
 			t.Fatal(err)
 		}
-		return report.Bytes()
-	}
-	if raw := prepare(); bytes.Contains(raw, []byte(`"billing_exclusions"`)) {
-		t.Fatalf("report %s names billing exclusions for a provider without derived-billing terms", raw)
-	}
-	cache := filepath.Join(output, "prepared-"+strings.TrimPrefix(digest([]byte("billing-exclusions")), "sha256:")+".json")
-	var record map[string]json.RawMessage
-	if err := json.Unmarshal([]byte(mustRead(t, cache)), &record); err != nil {
-		t.Fatal(err)
-	}
-	const exclusions = `[{"provider_id":"deepinfra","provider_model_id":"moonshotai/Kimi-K2.6","reason":"cache_read_above_input"}]`
-	record["billing_exclusions"] = json.RawMessage(exclusions)
-	data, err := json.Marshal(record)
-	if err != nil {
-		t.Fatal(err)
-	}
-	if err := os.WriteFile(cache, data, 0o600); err != nil {
-		t.Fatal(err)
-	}
-	if raw := prepare(); !bytes.Contains(raw, []byte(`"billing_exclusions":`+exclusions)) {
-		t.Fatalf("report %s does not contain the retained billing exclusions %s", raw, exclusions)
+		if !bytes.Contains(report.Bytes(), []byte(want)) {
+			t.Fatalf("%s report %s does not contain %s", attempt, report.Bytes(), want)
+		}
 	}
 }

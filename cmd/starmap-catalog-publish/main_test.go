@@ -228,7 +228,9 @@ func commandReceipt(t *testing.T, report prepareReport) artifact.PublicationRece
 	return receipt
 }
 
-func commandInputs(t *testing.T, root, endpoint string) (string, string, string) {
+// commandInputs writes a profile and an initial state. Each model of an extra provider
+// references the author model whose ID is the last segment of its model reference.
+func commandInputs(t *testing.T, root, endpoint string, extra ...catalogs.Provider) (string, string, string) {
 	t.Helper()
 	builder := catalogs.NewEmpty()
 	if err := builder.SetAuthor(catalogs.Author{ID: "author", Name: "Author"}); err != nil {
@@ -236,6 +238,17 @@ func commandInputs(t *testing.T, root, endpoint string) (string, string, string)
 	}
 	if err := builder.SetAuthorModel("author", catalogs.Model{ID: "one", Name: "One", Authors: []catalogs.Author{{ID: "author", Name: "Author"}}}); err != nil {
 		t.Fatal(err)
+	}
+	for _, provider := range extra {
+		for _, model := range provider.Models {
+			id := strings.TrimPrefix(string(model.ModelRef), "author/")
+			if err := builder.SetAuthorModel("author", catalogs.Model{ID: id, Name: id, Authors: []catalogs.Author{{ID: "author", Name: "Author"}}}); err != nil {
+				t.Fatal(err)
+			}
+		}
+		if err := builder.SetProvider(provider); err != nil {
+			t.Fatal(err)
+		}
 	}
 	credentials := testcatalog.APIKeyCredentials("PUBLICATION_FIXTURE_KEY", "Authorization", catalogs.ProviderCredentialSchemeBearer)
 	provider := catalogs.Provider{ID: "provider", Name: "Provider", Models: map[string]*catalogs.Model{"one": {ID: "one", Name: "One", ModelRef: "author/one"}}, Credentials: credentials, Catalog: &catalogs.ProviderCatalog{Endpoint: catalogs.ProviderEndpoint{Type: catalogs.EndpointTypeOpenAI, URL: endpoint, ProtocolOptions: testcatalog.OpenAIProtocolOptions()}}}
