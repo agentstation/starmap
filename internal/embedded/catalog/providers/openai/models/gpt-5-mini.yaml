@@ -12,7 +12,7 @@ status: deprecated
 metadata:
   release_date: 2025-08-07
   open_weights: false
-  knowledge_cutoff: 2024-05-30
+  knowledge_cutoff: 2024-05-31
 lineage:
   family: gpt-mini
 
