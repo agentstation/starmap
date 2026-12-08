@@ -168,6 +168,37 @@ func TestPublisherDerivedBillingSurvivesPromotionRoundTrip(t *testing.T) {
 	}
 }
 
+// Until a promotion merges, each scheduled run selects the same embedded copy without
+// billing. The derived baseline must stay byte-stable and keep one mark per model.
+func TestPublisherKeepsDerivedBaselineStableBeforePromotion(t *testing.T) {
+	catalog, profile := derivedBillingFixture(t)
+	original := publicationBaselineFixture(t, catalog)
+	state, err := NewState(original, "derived-billing-publisher")
+	if err != nil {
+		t.Fatal(err)
+	}
+	at := time.Date(2026, 9, 14, 0, 0, 0, 0, time.UTC)
+	var baselines []catalogs.Generation
+	for cycle, runID := range []string{"first", "second", "third", "fourth"} {
+		prepared := derivedBillingPromotionCycle(t, state, original, profile, derivedBillingRun(t, catalog, profile, at.Add(time.Duration(cycle)*time.Minute), nil), runID)
+		wantTextChatBilling(t, prepared.Next.Generation(), derivedBillingKimi, catalogs.TokenBillingInput, catalogs.TokenBillingCacheRead)
+		baseline, err := catalogs.DecodeCatalogGeneration(prepared.Next.baseline)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if marks := baseline.Provenance().FindModelField(catalogs.ProviderIDDeepInfra, derivedBillingKimi, "billing"); len(marks) != 1 {
+			t.Fatalf("%s baseline has %d billing provenance entries for %s, want 1", runID, len(marks), derivedBillingKimi)
+		}
+		baselines = append(baselines, prepared.Next.baseline)
+		state = prepared.Next
+	}
+	for index := 2; index < len(baselines); index++ {
+		if !bytes.Equal(baselines[index].Payload, baselines[index-1].Payload) || baselines[index].Manifest.GenerationID != baselines[index-1].Manifest.GenerationID {
+			t.Fatalf("cycle %d changed the derived baseline although the embedded copy did not change", index+1)
+		}
+	}
+}
+
 func dropKimiCacheRead(models map[string]*catalogs.Model) {
 	models[derivedBillingKimi].Pricing.Tokens.CacheRead = nil
 }

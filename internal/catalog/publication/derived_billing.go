@@ -6,6 +6,7 @@ import (
 	"math"
 	"slices"
 	"strings"
+	"time"
 
 	"github.com/agentstation/starmap"
 	"github.com/agentstation/starmap/pkg/catalogs"
@@ -121,10 +122,8 @@ func deriveBaselineBilling(state *State) (*State, []DerivedBillingExclusion, err
 				continue
 			case derivable:
 				model.Billing = want
-				marks[key] = []provenance.Entry{{
-					Source: sources.LocalCatalogID, Field: derivedBillingField, Value: want,
-					Timestamp: state.current.Manifest.GeneratedAt, Reason: derivedTextChatBillingReason,
-				}}
+				accepted := current.Provenance().FindModelField(providerID, id, derivedBillingField)
+				marks[key] = []provenance.Entry{derivedMark(want, state.current.Manifest.GeneratedAt, marks[key], accepted)}
 			case marked || model.Billing == nil && onlyDerivedMarks(marks[key]):
 				model.Billing = nil
 				delete(marks, key)
@@ -264,8 +263,32 @@ func samePrice(left, right float64) bool {
 // isDerivedBilling reports whether the billing is the record that this step
 // wrote. The latest provenance entry must carry the mark and the same value.
 func isDerivedBilling(billing *catalogs.ModelBilling, entries []provenance.Entry) bool {
+	_, marked := latestDerivedMark(billing, entries)
+	return marked
+}
+
+// derivedMark returns the mark for derived billing. It keeps an earlier mark with
+// the same value and its timestamp. An embedded copy that precedes promotion
+// lacks the billing, so the baseline merge removes it and this step adds it
+// again. The earlier mark keeps the baseline bytes the same in that cycle.
+func derivedMark(billing *catalogs.ModelBilling, at time.Time, earlier ...[]provenance.Entry) provenance.Entry {
+	for _, entries := range earlier {
+		if mark, marked := latestDerivedMark(billing, entries); marked {
+			mark.Value = billing
+			return mark
+		}
+	}
+	return provenance.Entry{
+		Source: sources.LocalCatalogID, Field: derivedBillingField, Value: billing,
+		Timestamp: at, Reason: derivedTextChatBillingReason,
+	}
+}
+
+// latestDerivedMark returns the latest entry when it is a mark of this step with
+// the same billing value.
+func latestDerivedMark(billing *catalogs.ModelBilling, entries []provenance.Entry) (provenance.Entry, bool) {
 	if billing == nil || len(entries) == 0 {
-		return false
+		return provenance.Entry{}, false
 	}
 	latest := entries[0]
 	for _, entry := range entries[1:] {
@@ -273,7 +296,7 @@ func isDerivedBilling(billing *catalogs.ModelBilling, entries []provenance.Entry
 			latest = entry
 		}
 	}
-	return latest.Reason == derivedTextChatBillingReason && sameBilling(latest.Value, billing)
+	return latest, latest.Reason == derivedTextChatBillingReason && sameBilling(latest.Value, billing)
 }
 
 // onlyDerivedMarks reports whether a billing field has only entries that this
