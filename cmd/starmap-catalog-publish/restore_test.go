@@ -7,6 +7,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"reflect"
 	"slices"
 	"sync/atomic"
 	"testing"
@@ -39,7 +40,7 @@ func TestPublicationCommandRestoresExactInputsWithoutAcquisition(t *testing.T) {
 	if mustRead(t, restored.StatePath) != mustRead(t, prepared.StatePath) || mustRead(t, restored.ReceiptPath) != mustRead(t, prepared.ReceiptPath) {
 		t.Fatal("restore changed original publication bytes")
 	}
-	if commandResult(t, args) != restored || requests.Load() != 1 {
+	if !reflect.DeepEqual(commandResult(t, args), restored) || requests.Load() != 1 {
 		t.Fatal("repeated restore changed its output or started acquisition")
 	}
 	for _, name := range []string{"receipt-digest", "checkpoint-digest", "run-id", "publisher-id", "profile", "baseline", "canceled"} {

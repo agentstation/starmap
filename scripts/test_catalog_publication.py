@@ -629,6 +629,34 @@ class AcquisitionDiagnosticsTests(unittest.TestCase):
                 self.assertFalse((self.publisher.root / "schema-supersession.log").exists())
                 self.assertFalse(self.publisher.stage.exists())
 
+    def test_prepare_retains_billing_exclusions_from_tool_report(self):
+        self.execute("")
+        self.assertFalse((self.publisher.root / "billing-exclusions.log").exists())
+        exclusions = [{"provider_id": "deepinfra", "provider_model_id": "moonshotai/Kimi-K2.6", "reason": "cache_read_above_input"},
+                      {"provider_id": "deepinfra", "provider_model_id": "new/Model", "reason": "absent_from_baseline"}]
+        self.result["billing_exclusions"] = exclusions
+        publication.write_json(self.publisher.control, {"acquire": True, "channels": {"catalog/v2": {"document": None}}})
+        with patch.object(publication, "MAX_BILLING_EXCLUSIONS", 1, create=True):
+            self.execute("")
+        retained = publication.read_json(self.publisher.root / "billing-exclusions.log")
+        self.assertEqual(retained, {"schema_version": 1, "run_id": "github-42", "exclusion_count": 2,
+                                    "omitted_count": 1, "exclusions": exclusions[:1]})
+        self.assertIn("2 chat models received no derived billing.", self.summary.read_text(encoding="utf-8"))
+
+    def test_prepare_rejects_invalid_billing_exclusions(self):
+        valid = {"provider_id": "deepinfra", "provider_model_id": "moonshotai/Kimi-K2.6", "reason": "cache_read_above_input"}
+        invalid = [[dict(valid, reason="unknown")], [dict(valid, provider_model_id="bad\tidentity")],
+                   [dict(valid, provider_id="")], [dict(valid, provider_model_id="x" * 4097)],
+                   [dict(valid, provider_id=7)], [dict(valid, detail="private-fixture-message")],
+                   [{"provider_id": "deepinfra"}], [None], valid, "cache_read_above_input"]
+        for exclusions in invalid:
+            with self.subTest(exclusions=exclusions):
+                self.result["billing_exclusions"] = exclusions
+                with self.assertRaises(publication.PublicationError):
+                    self.execute("")
+                self.assertFalse((self.publisher.root / "billing-exclusions.log").exists())
+                self.assertFalse(self.publisher.stage.exists())
+
     def test_report_bounds_preserve_total_and_omitted_counts(self):
         with patch.object(publication, "MAX_ACQUISITION_CORRECTIONS", 2, create=True):
             self.execute("\n".join(json.dumps(event) for event in self.events))

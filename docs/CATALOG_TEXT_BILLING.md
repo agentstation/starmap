@@ -54,6 +54,88 @@ A consumer can use declared provider limits for conservative reservations.
 A narrower reservation needs verified request bounds.
 Approximate token counts cannot establish a strict spending bound.
 
+## Derived DeepInfra billing
+
+The catalog publisher derives `billing.text_chat` for DeepInfra chat offerings on each scheduled run.
+The provider terms are a Go table in `internal/catalog/publication/derived_billing.go`.
+DeepInfra is the only provider in that table.
+The terms state that DeepInfra reports cached input tokens and has no request charge.
+
+The publisher derives billing only from flat USD token prices with no tiers.
+Each derived declaration has these classes:
+
+- `input` contains `input`, and also `cache_read` when a `cache_read` price exists.
+- `output` contains `output`.
+- `request_charge` is false.
+
+The publisher derives no billing in these conditions:
+
+- The input price or the output price is unknown.
+- A `cache_write`, audio, or request price exists.
+- The reasoning price differs from the output price.
+- The `cache_read` price is above the input price.
+
+Authored billing always wins.
+The publisher never replaces billing that it did not derive.
+
+### Baseline step
+
+The step runs after admission and before the publisher replays its baseline.
+It reads prices from the accepted catalog, which is the result of the previous run.
+It writes the billing into the saved publisher baseline.
+It sets a new baseline only when the billing changes.
+When nothing changes, the baseline bytes stay the same.
+The checkpoint saves the baseline bytes, so a restored checkpoint replays exactly.
+
+A price change reaches the billing one run later.
+Example: a run drops the Kimi `cache_read` price.
+That run publishes the declaration `[input, cache_read]` with no `cache_read` price.
+The next run publishes the declaration `[input]`.
+
+During the run that drops the price, validation accepts the declaration.
+The `cache_read` class has no rate, so a consumer cannot value a request to that model.
+Until the next run, Starport monetary admission treats the spend bound of that model as unknown.
+
+A new model has the same delay.
+The provider source admits a DeepInfra model only after a reviewer authors its `model_ref`.
+The first run that publishes the reviewed model publishes it with no billing.
+The next run publishes its derived billing.
+
+### Mark
+
+Each derived declaration has a provenance entry at `model:deepinfra/<model>:billing`.
+The entry has the source `local_catalog`, the field `billing`, and the derived value.
+Its reason starts with `derived by the catalog publisher`.
+The payload keeps provenance, so the mark survives promotion and the embedded copy.
+Provenance is not part of the semantic checksum.
+
+The publisher treats billing as derived only when both conditions are true:
+
+- The latest provenance entry for the model has the derived reason.
+- The entry value equals the current billing.
+
+The publisher replaces or withdraws only billing with this mark.
+A withdrawn class does not come back from an earlier embedded copy, because the mark identifies that copy as derived.
+
+Before a promotion merges, the embedded copy has no derived billing.
+The baseline merge then removes the billing, and the step adds it again.
+The step keeps the earlier mark and its timestamp when the value does not change.
+Thus the baseline bytes stay the same in each run until the promotion.
+
+### Run evidence
+
+The publish tool reports `billing_exclusions` for each covered chat model that received no derived billing.
+Each entry has a provider ID, a provider model ID, and one of these reasons:
+
+| Reason | Meaning |
+| --- | --- |
+| `cache_read_above_input` | The `cache_read` price is above the input price. |
+| `absent_from_baseline` | The model is in the accepted catalog but not in the publisher baseline. |
+
+The catalog-generation workflow writes the entries to `billing-exclusions.log` in the catalog-validation artifact.
+The signed run receipt does not record the exclusions.
+A restored run reports no exclusions.
+
 ## Validation
 
 JSON, YAML, catalog copies, and immutable offerings retain the complete declaration.

@@ -38,6 +38,8 @@ type preparedRecord struct {
 	State           publication.ReceiptRecord `json:"state"`
 	Receipt         publication.ReceiptRecord `json:"receipt"`
 	ReusedArtifact  bool                      `json:"reused_artifact"`
+	// BillingExclusions lets a retried run report the exclusions of its retained preparation.
+	BillingExclusions []publication.DerivedBillingExclusion `json:"billing_exclusions,omitempty"`
 }
 
 type prepareReport struct {
@@ -53,6 +55,9 @@ type prepareReport struct {
 	// SchemaSupersession appears only when the accepted catalog uses an older schema.
 	// The signed run receipt does not record it.
 	SchemaSupersession *schemaSupersessionReport `json:"schema_supersession,omitempty"`
+	// BillingExclusions names the chat models that the derived-billing terms cover but that received no derived billing.
+	// The signed run receipt does not record it. A restored run reports none.
+	BillingExclusions []publication.DerivedBillingExclusion `json:"billing_exclusions,omitempty"`
 }
 
 type schemaSupersessionReport struct {
@@ -192,7 +197,7 @@ func prepare(ctx context.Context, options prepareOptions) (prepareReport, error)
 		if err != nil {
 			return prepareReport{}, err
 		}
-		data, err = json.Marshal(preparedRecord{RequestChecksum: requestChecksum, State: checkpoint, Receipt: candidate.Receipt, ReusedArtifact: candidate.ReusedArtifact})
+		data, err = json.Marshal(preparedRecord{RequestChecksum: requestChecksum, State: checkpoint, Receipt: candidate.Receipt, ReusedArtifact: candidate.ReusedArtifact, BillingExclusions: candidate.BillingExclusions})
 		if err != nil {
 			return prepareReport{}, err
 		}
@@ -312,7 +317,7 @@ func stagePrepared(ctx context.Context, output string, selected preparedRecord) 
 	if err := ctx.Err(); err != nil {
 		return prepareReport{}, err
 	}
-	return prepareReport{Status: "prepared", GenerationID: generation.Manifest.GenerationID, ArchiveChecksum: bundle.Checksum, ArtifactDirectory: assets.Directory, ReceiptPath: filepath.Join(output, receiptName), ReceiptChecksum: selected.Receipt.Checksum, StatePath: filepath.Join(output, stateName), StateChecksum: selected.State.Checksum, ReusedArtifact: selected.ReusedArtifact}, nil
+	return prepareReport{Status: "prepared", GenerationID: generation.Manifest.GenerationID, ArchiveChecksum: bundle.Checksum, ArtifactDirectory: assets.Directory, ReceiptPath: filepath.Join(output, receiptName), ReceiptChecksum: selected.Receipt.Checksum, StatePath: filepath.Join(output, stateName), StateChecksum: selected.State.Checksum, ReusedArtifact: selected.ReusedArtifact, BillingExclusions: selected.BillingExclusions}, nil
 }
 
 func readBounded(path string, limit int64) ([]byte, error) {
