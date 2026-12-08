@@ -112,6 +112,11 @@ The publisher treats billing as derived only when both conditions are true:
 The publisher replaces or withdraws only billing with this mark.
 A withdrawn class does not come back from an earlier embedded copy, because the mark identifies that copy as derived.
 
+Before a promotion merges, the embedded copy has no derived billing.
+The baseline merge then removes the billing, and the step adds it again.
+The step keeps the earlier mark and its timestamp when the value does not change.
+Thus the baseline bytes stay the same in each run until the promotion.
+
 ### Run evidence
 
 The publish tool reports `billing_exclusions` for each covered chat model that received no derived billing.
