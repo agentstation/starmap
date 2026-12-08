@@ -7,6 +7,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"reflect"
 	"strings"
 	"sync/atomic"
 	"testing"
@@ -48,7 +49,7 @@ func TestPublicationCommandSelectsCompiledBaselineAndBindsRetry(t *testing.T) {
 		t.Fatal("resume retained the prior baseline instead of the verified compiled input")
 	}
 	second := commandResult(t, args)
-	if first != second || requests.Load() != 0 {
+	if !reflect.DeepEqual(first, second) || requests.Load() != 0 {
 		t.Fatal("retry changed prepared output or acquired a disabled provider")
 	}
 	var output bytes.Buffer

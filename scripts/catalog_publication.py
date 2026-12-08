@@ -27,6 +27,10 @@ COMMIT = re.compile(r"[0-9a-f]{40}\Z")
 # Retain both models.dev transports at the catalog limit of 10,000 records each.
 MAX_ACQUISITION_CORRECTIONS = 20000
 MAX_CORRECTION_ID_LENGTH = 4096
+# The publish tool names each chat model that the derived-billing terms cover but that received no derived billing.
+# Retain at most one entry per catalog model record.
+MAX_BILLING_EXCLUSIONS = 10000
+BILLING_EXCLUSION_REASONS = frozenset({"cache_read_above_input", "absent_from_baseline"})
 # Validation artifacts are public. Retain only the publish tool's final validation error, whose field and message are constants.
 # Reduce every other failure to one fixed category, because raw stderr can hold provider URLs, credentials, or diagnostics.
 ACQUISITION_ADMISSION_ERROR = re.compile(r"validation failed for field ([a-z][a-z0-9_]{0,47}(?:\.[a-z][a-z0-9_]{0,47}){0,6}): "
@@ -433,6 +437,7 @@ class Publisher:
             raise PublicationError(f"catalog acquisition failed with exit status {acquired.returncode}")
         report = json.loads(acquired.stdout)
         self.retain_schema_supersession(report.get("schema_supersession"))
+        self.retain_billing_exclusions(report.get("billing_exclusions"))
         self.stage.mkdir(exist_ok=True, mode=0o700)
         for filename in ASSETS:
             shutil.copyfile(Path(report["artifact_directory"]) / filename, self.stage / filename)
@@ -488,6 +493,26 @@ class Publisher:
             with open(summary, "a", encoding="utf-8") as stream:
                 stream.write(f"### Catalog schema supersession\n\nThe accepted catalog uses schema {accepted}. "
                              f"This run prepares schema {current}. Restore skipped only the replay equality check.\n\n")
+
+    def retain_billing_exclusions(self, exclusions):
+        if exclusions is None:
+            return
+        keys = {"provider_id", "provider_model_id", "reason"}
+        if not isinstance(exclusions, list) or any(
+                not isinstance(entry, dict) or set(entry) != keys or entry["reason"] not in BILLING_EXCLUSION_REASONS
+                or any(not isinstance(entry[key], str) or not entry[key] or len(entry[key]) > MAX_CORRECTION_ID_LENGTH
+                       or not entry[key].isprintable() for key in ("provider_id", "provider_model_id"))
+                for entry in exclusions):
+            raise PublicationError("publish tool reported invalid billing exclusions")
+        retained = [{key: entry[key] for key in ("provider_id", "provider_model_id", "reason")}
+                    for entry in exclusions[:MAX_BILLING_EXCLUSIONS]]
+        write_json(self.root / "billing-exclusions.log", {"schema_version": 1, "run_id": f"github-{self.run_id}",
+            "exclusion_count": len(exclusions), "omitted_count": len(exclusions) - len(retained), "exclusions": retained})
+        summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary:
+            with open(summary, "a", encoding="utf-8") as stream:
+                stream.write(f"### Catalog derived billing\n\n{len(exclusions)} chat models received no derived billing. "
+                             "The catalog-validation artifact names them and gives each reason in `billing-exclusions.log`.\n\n")
 
     def retain_acquisition_corrections(self, stderr, process_status):
         if isinstance(stderr, bytes):

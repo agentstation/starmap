@@ -43,6 +43,9 @@ type PreparedPublication struct {
 	Decision       Decision
 	Next           *State
 	ReusedArtifact bool
+	// BillingExclusions lists chat models that the derived-billing terms cover
+	// but that received no derived billing in this run.
+	BillingExclusions []DerivedBillingExclusion
 }
 
 // NewState validates an explicitly trusted baseline without acquiring sources.
@@ -156,6 +159,10 @@ func preparePublication(ctx context.Context, state *State, profile Profile, run 
 	if !decision.Allowed {
 		return PreparedPublication{Decision: decision}, admissionError("admission", "required source evidence is unavailable")
 	}
+	state, billingExclusions, err := deriveBaselineBilling(state)
+	if err != nil {
+		return PreparedPublication{}, err
+	}
 	history, bindings, err := publicationHistory(profile, state.history, decision.Inputs)
 	if err != nil {
 		return PreparedPublication{}, err
@@ -201,7 +208,7 @@ func preparePublication(ctx context.Context, state *State, profile Profile, run 
 	}
 	ownedBundle := cloneBundle(bundle)
 	next := &State{baseline: state.baseline.Copy(), current: generation.Copy(), publisherID: state.publisherID, history: history, bundle: &ownedBundle}
-	return PreparedPublication{Bundle: bundle, Receipt: receipt, Decision: decision, Next: next, ReusedArtifact: reused}, nil
+	return PreparedPublication{Bundle: bundle, Receipt: receipt, Decision: decision, Next: next, ReusedArtifact: reused, BillingExclusions: billingExclusions}, nil
 }
 
 func cloneBundle(bundle artifact.Bundle) artifact.Bundle {
