@@ -97,7 +97,7 @@ func deriveBaselineBilling(state *State) (*State, []DerivedBillingExclusion, err
 	var exclusions []DerivedBillingExclusion
 	changed := false
 	for _, providerID := range slices.Sorted(maps.Keys(providerTextChatTerms)) {
-		derived, excluded, err := deriveProviderBilling(current, providerID, providerTextChatTerms[providerID])
+		derived, accepted, excluded, err := deriveProviderBilling(current, providerID, providerTextChatTerms[providerID])
 		if err != nil {
 			return nil, nil, err
 		}
@@ -117,6 +117,11 @@ func deriveBaselineBilling(state *State) (*State, []DerivedBillingExclusion, err
 			marked := isDerivedBilling(model.Billing, marks[key])
 			switch {
 			case model.Billing != nil && !marked:
+				continue
+			case !accepted[catalogs.ProviderModelID(id)]:
+				// The accepted catalog gives no evidence about this model, so the
+				// baseline keeps its record. A new publisher state can select an
+				// embedded catalog with derived billing before it accepts that catalog.
 				continue
 			case derivable && marked && sameBilling(model.Billing, want):
 				continue
@@ -160,18 +165,21 @@ func deriveBaselineBilling(state *State) (*State, []DerivedBillingExclusion, err
 }
 
 // deriveProviderBilling returns the billing that the terms give for each chat
-// offering of the provider in the accepted catalog.
-func deriveProviderBilling(current *catalogs.Catalog, providerID catalogs.ProviderID, terms textChatTerms) (map[catalogs.ProviderModelID]*catalogs.ModelBilling, []DerivedBillingExclusion, error) {
+// offering of the provider in the accepted catalog. It also returns the set of
+// all offerings of the provider in the accepted catalog.
+func deriveProviderBilling(current *catalogs.Catalog, providerID catalogs.ProviderID, terms textChatTerms) (map[catalogs.ProviderModelID]*catalogs.ModelBilling, map[catalogs.ProviderModelID]bool, []DerivedBillingExclusion, error) {
 	offerings, err := current.ProviderOfferings(providerID)
 	if pkgerrors.IsNotFound(err) {
-		return nil, nil, nil
+		return nil, nil, nil, nil
 	}
 	if err != nil {
-		return nil, nil, err
+		return nil, nil, nil, err
 	}
 	derived := make(map[catalogs.ProviderModelID]*catalogs.ModelBilling)
+	accepted := make(map[catalogs.ProviderModelID]bool, len(offerings))
 	var exclusions []DerivedBillingExclusion
 	for _, offering := range offerings {
+		accepted[offering.ProviderModelID] = true
 		if !offering.Supports(catalogs.ProviderOperationChatCompletions) {
 			continue
 		}
@@ -187,7 +195,7 @@ func deriveProviderBilling(current *catalogs.Catalog, providerID catalogs.Provid
 			derived[offering.ProviderModelID] = &catalogs.ModelBilling{TextChat: billing}
 		}
 	}
-	return derived, exclusions, nil
+	return derived, accepted, exclusions, nil
 }
 
 // derive returns the text-chat billing for the pricing, or nil when the pricing
