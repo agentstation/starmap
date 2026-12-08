@@ -96,6 +96,11 @@ During the run that drops the price, validation accepts the declaration.
 The `cache_read` class has no rate, so a consumer cannot value a request to that model.
 Until the next run, Starport monetary admission treats the spend bound of that model as unknown.
 
+A new model has the same delay.
+The provider source admits a DeepInfra model only after a reviewer authors its `model_ref`.
+The first run that publishes the reviewed model publishes it with no billing.
+The next run publishes its derived billing.
+
 ### Mark
 
 Each derived declaration has a provenance entry at `model:deepinfra/<model>:billing`.
