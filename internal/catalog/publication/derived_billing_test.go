@@ -199,6 +199,31 @@ func TestPublisherKeepsDerivedBaselineStableBeforePromotion(t *testing.T) {
 	}
 }
 
+// A new publisher state can select an embedded catalog that already carries derived
+// billing while its accepted catalog has no record of those models. The accepted
+// catalog gives no evidence about the models, so the baseline must stay the
+// verified embedded catalog.
+func TestPublisherKeepsDerivedBillingOfModelsOutsideTheAcceptedCatalog(t *testing.T) {
+	catalog, profile := derivedBillingFixture(t)
+	at := time.Date(2026, 9, 14, 0, 0, 0, 0, time.UTC)
+	published := derivedBillingCycle(t, derivedBillingState(t, catalog), profile, derivedBillingRun(t, catalog, profile, at, nil), "published").Next.Generation()
+	wantTextChatBilling(t, published, derivedBillingKimi, catalogs.TokenBillingInput, catalogs.TokenBillingCacheRead)
+
+	empty, err := catalogs.NewEmpty().Build()
+	if err != nil {
+		t.Fatal(err)
+	}
+	fresh, err := NewState(publicationBaselineFixture(t, empty), "derived-billing-publisher")
+	if err != nil {
+		t.Fatal(err)
+	}
+	prepared := derivedBillingPromotionCycle(t, fresh, published, profile, derivedBillingRun(t, catalog, profile, at.Add(time.Minute), nil), "fresh")
+	if !bytes.Equal(prepared.Next.baseline.Payload, published.Payload) || prepared.Next.baseline.Manifest.GenerationID != published.Manifest.GenerationID {
+		t.Fatal("the derive step changed the embedded baseline although the accepted catalog has no record of its models")
+	}
+	wantTextChatBilling(t, prepared.Next.Generation(), derivedBillingKimi, catalogs.TokenBillingInput, catalogs.TokenBillingCacheRead)
+}
+
 func dropKimiCacheRead(models map[string]*catalogs.Model) {
 	models[derivedBillingKimi].Pricing.Tokens.CacheRead = nil
 }
