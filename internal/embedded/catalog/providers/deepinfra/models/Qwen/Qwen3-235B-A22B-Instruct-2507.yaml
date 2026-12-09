@@ -78,6 +78,13 @@ features:
   format_response: false
   structured_outputs: true
   streaming: true
+billing:
+  text_chat:
+    input:
+    - input
+    output:
+    - output
+    request_charge: false
 
 # Model pricing
 pricing:

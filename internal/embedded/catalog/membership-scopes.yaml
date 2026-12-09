@@ -7,8 +7,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:43b7b1e39238458ba78353341b7b752ed4ae575f0896aa5facdda6fd0e89401f
-    observed_at: "2026-12-07T21:52:52.318346475Z"
+    observation_id: observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7
+    observed_at: "2026-12-08T23:33:28.122937846Z"
     model_ids:
     - deepseek-v4-flash-0731
     - deepseek-v4-flash-0731-us
@@ -83,8 +83,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:80456cf72c99c60512853bcec7d36564726d24c486d617d5e136108e2017ec4c
-    observed_at: "2026-12-07T21:52:52.677727306Z"
+    observation_id: observation:v4:997ff78237c2a4b6cc8db26497bac638d8911c73f9cdfcbce1d1a5650509b281
+    observed_at: "2026-12-08T23:33:28.007643517Z"
     model_ids:
     - claude-fable-5
     - claude-fable-5-1
@@ -110,8 +110,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:63677f68aa4994229a3361086e4da6108823627df3449619fcfedba93daf9086
-    observed_at: "2026-12-07T21:52:52.508742021Z"
+    observation_id: observation:v4:9fd1decad35bb6dc0b3425747e0c9de0b9af4e74c615b9291f19a2b01f62118b
+    observed_at: "2026-12-08T23:33:28.222694701Z"
     model_ids:
     - gpt-oss-120b
     - qwen-3.8-27b
@@ -125,8 +125,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:fcbef549c3cbc8a491b0020c3e072c1d1eb786753948067e4eb0973d8799ff23
-    observed_at: "2026-12-07T21:52:52.657001789Z"
+    observation_id: observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264
+    observed_at: "2026-12-08T23:33:28.472623409Z"
     model_ids:
     - BAAI/bge-base-en-v1.5
     - BAAI/bge-en-icl
@@ -242,8 +242,6 @@
     - google/veo-3.1
     - google/veo-3.1-fast
     - hexgrad/Kokoro-82M
-    - inclusionAI/Ling-3.0-flash
-    - inclusionAI/Ling-3.0-flash-VL
     - inclusionAI/Ling-3.2-flash
     - inclusionAI/LingSante-3.1-air-VL
     - intfloat/e5-base-v2
@@ -306,8 +304,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:1150aabb25bca7df593aab19d652a5147be869bc213757418a9497be0d84911d
-    observed_at: "2026-12-07T21:52:52.405110206Z"
+    observation_id: observation:v4:cfa74569d3e5a77abb8c35d1925b9f5a6ed3148f9f2ebfffb3e2e755d6c7201c
+    observed_at: "2026-12-08T23:33:28.284534685Z"
     model_ids:
     - deepseek-flash
     - deepseek-v4-pro
@@ -321,8 +319,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:6254fa3f2b1626f6ade5d92ce2c0b9a6f3625978c67fcacb9b89fadb7bfc64b1
-    observed_at: "2026-12-07T21:52:52.372121004Z"
+    observation_id: observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b
+    observed_at: "2026-12-08T23:33:29.105233373Z"
     model_ids:
     - accounts/fireworks/models/deepseek-v4p1-flash
     - accounts/fireworks/models/deepseek-v4p1-flash-1017
@@ -373,8 +371,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:29d9cb42e6d2f533265c59c0fb63531b69f8c0d103fe61f1f8efb3cf83f8bd1d
-    observed_at: "2026-12-07T21:52:52.154326035Z"
+    observation_id: observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55
+    observed_at: "2026-12-08T23:33:28.578393016Z"
     model_ids:
     - antigravity-preview-05-2026
     - antigravity-preview-09-2026
@@ -429,6 +427,7 @@
     - gemini-flash-latest
     - gemini-flash-lite-latest
     - gemini-nano-banana-2.1
+    - gemini-nano-banana-3
     - gemini-omni-1.1-flash
     - gemini-omni-1.2-flash
     - gemini-omni-flash-preview
@@ -453,8 +452,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:fa998d80a6b3890a6410d80bbccb53c80458a4a3351d80b4e1af6d76b433063a
-    observed_at: "2026-12-07T21:52:52.361357061Z"
+    observation_id: observation:v4:2a7faa0da05aded3e821e4bd0fff4e649177a21147cee9a00de78e4a144aa963
+    observed_at: "2026-12-08T23:33:28.301175108Z"
     model_ids:
     - allam-2-7b
     - canopylabs/orpheus-arabic-saudi
@@ -494,8 +493,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:aa78fb900ee0e2e5f6c024335cacdd7463068ee2899b973dd551536f57fbc0d3
-    observed_at: "2026-12-07T21:52:52.623736866Z"
+    observation_id: observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce
+    observed_at: "2026-12-08T23:33:28.118225819Z"
     model_ids:
     - codestral-2508
     - codestral-embed
@@ -558,8 +557,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:2206ff7c5166a7af6425ac3b01dbf362ca1825e7b867c5bcef71723df6ef03fe
-    observed_at: "2026-12-07T21:52:52.352135105Z"
+    observation_id: observation:v4:b6252201ad4172f14b6e4d1b70dc80459f33f2f8b589c8e19f8f670ab875f786
+    observed_at: "2026-12-08T23:33:28.449234033Z"
     model_ids:
     - kimi-k2.6
     - kimi-k2.7-code
@@ -576,8 +575,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:a3dc4e7c482daef6ffead79d86ca93354f26eba5e4c2de6416c50bedaa2aab2a
-    observed_at: "2026-12-07T21:52:53.431536806Z"
+    observation_id: observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a
+    observed_at: "2026-12-08T23:33:28.791082878Z"
     model_ids:
     - chat-latest
     - gpt-4.1
