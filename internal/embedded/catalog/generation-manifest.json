@@ -1,16 +1,16 @@
 {
   "manifest_version": 2,
   "schema_version": 19,
-  "generation_id": "bindings-34f0b663c6d1c58873f1c7cc379f333ad10bb9ac642aa64113d236ab88c0794b.local.30a85535d8f9",
-  "generated_at": "2026-12-08T23:33:29.770009797Z",
+  "generation_id": "bindings-5f21016e3cbbe13a42025fb4d8344ce91c69220ef31e1f4e274fcf62cb9504b8.local.5b3e4c8da89b",
+  "generated_at": "2026-12-09T11:16:27.682211559Z",
   "payload": {
-    "checksum": "sha256:bff3002213535a187c493be9297d71cbff8e51c1157c31358d99852eb8441e4f",
-    "size_bytes": 27155234,
+    "checksum": "sha256:124411c2ce6129f2cb39f388d52c1845922575eceac37549d012896027414f9f",
+    "size_bytes": 27155155,
     "media_type": "application/vnd.agentstation.starmap.catalog+json"
   },
   "validation": {
     "validator_version": "starmap-v1",
-    "validated_at": "2026-12-08T23:33:29.770009797Z",
+    "validated_at": "2026-12-09T11:16:27.682211559Z",
     "status": "passed",
     "error_count": 0,
     "warning_count": 0,
@@ -21,7 +21,7 @@
       }
     ]
   },
-  "sync_run_id": "github-48187303876",
+  "sync_run_id": "github-48289157390",
   "source_observations": [
     {
       "source": "models_dev_http",
@@ -121,6 +121,18 @@
     },
     {
       "source": "providers",
+      "observation_id": "observation:v4:102967389c337349bcec5fb253d63c420fd73771c60761d51f0d810dce7cf5db",
+      "observed_at": "2026-12-09T11:16:26.71943983Z",
+      "revision": {
+        "kind": "content_digest",
+        "value": "sha256:ba535f7de34dfbfc58e10390563f0a28399b8b4e7011c578ae3b39cca161253e"
+      },
+      "completeness": "complete",
+      "status": "succeeded",
+      "evidence_checksum": "sha256:ba535f7de34dfbfc58e10390563f0a28399b8b4e7011c578ae3b39cca161253e"
+    },
+    {
+      "source": "providers",
       "observation_id": "observation:v4:10ce8ba5d267274882bacc091b429bda16598368ca8fb625b3176a9ebde45214",
       "observed_at": "2026-09-20T13:03:28.549885543Z",
       "revision": {
@@ -181,6 +193,18 @@
     },
     {
       "source": "providers",
+      "observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
+      "observed_at": "2026-12-09T11:16:26.221870423Z",
+      "revision": {
+        "kind": "content_digest",
+        "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
+      },
+      "completeness": "complete",
+      "status": "succeeded",
+      "evidence_checksum": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
+    },
+    {
+      "source": "providers",
       "observation_id": "observation:v4:2438dc17dc958357f3414deeb6e6a7ba77c36dee0c6b2ce43c1be10598f0592f",
       "observed_at": "2026-10-10T14:29:50.121399869Z",
       "revision": {
@@ -214,18 +238,6 @@
       "completeness": "complete",
       "status": "succeeded",
       "evidence_checksum": "sha256:ae430078f2fc607368ff8c8cb379f1423943df38adcfdbc8664d20417775b229"
-    },
-    {
-      "source": "providers",
-      "observation_id": "observation:v4:2a7faa0da05aded3e821e4bd0fff4e649177a21147cee9a00de78e4a144aa963",
-      "observed_at": "2026-12-08T23:33:28.301175108Z",
-      "revision": {
-        "kind": "content_digest",
-        "value": "sha256:f904f31ec9a0ea52cc02c8912605b973e81c889c18b7eacfbbc0c99c4d60f010"
-      },
-      "completeness": "complete",
-      "status": "succeeded",
-      "evidence_checksum": "sha256:f904f31ec9a0ea52cc02c8912605b973e81c889c18b7eacfbbc0c99c4d60f010"
     },
     {
       "source": "providers",
@@ -337,18 +349,6 @@
     },
     {
       "source": "providers",
-      "observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
-      "observed_at": "2026-12-08T23:33:28.472623409Z",
-      "revision": {
-        "kind": "content_digest",
-        "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
-      },
-      "completeness": "complete",
-      "status": "succeeded",
-      "evidence_checksum": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
-    },
-    {
-      "source": "providers",
       "observation_id": "observation:v4:40c7944458d6fb83ee66c33d93a5f283e00b310ebb5d7260f1448b3c1d841c2a",
       "observed_at": "2026-10-06T01:19:38.596829601Z",
       "revision": {
@@ -457,18 +457,6 @@
     },
     {
       "source": "providers",
-      "observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
-      "observed_at": "2026-12-08T23:33:29.105233373Z",
-      "revision": {
-        "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
-      },
-      "completeness": "complete",
-      "status": "succeeded",
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
-    },
-    {
-      "source": "providers",
       "observation_id": "observation:v4:4b3cec4c8958433142a5bf088749775cc9e33dd9295abd913c341abc0eddbead",
       "observed_at": "2026-10-06T18:21:36.096602679Z",
       "revision": {
@@ -541,6 +529,18 @@
     },
     {
       "source": "providers",
+      "observation_id": "observation:v4:59fa222b6ed70d45e9dcdab9504fd0fef422315c936421283f8e3f0f8769480f",
+      "observed_at": "2026-12-09T11:16:26.569345969Z",
+      "revision": {
+        "kind": "content_digest",
+        "value": "sha256:79cb6647f0ccd9c6a84d16ef8084187eec0a855578f7536a15c0878d86c9a5f1"
+      },
+      "completeness": "complete",
+      "status": "succeeded",
+      "evidence_checksum": "sha256:79cb6647f0ccd9c6a84d16ef8084187eec0a855578f7536a15c0878d86c9a5f1"
+    },
+    {
+      "source": "providers",
       "observation_id": "observation:v4:5b3d5b30b3bfd247639a198712f61e37ef6d98e5a2a0cf102810412517fb4093",
       "observed_at": "2026-10-14T13:45:10.908791123Z",
       "revision": {
@@ -589,15 +589,15 @@
     },
     {
       "source": "providers",
-      "observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
-      "observed_at": "2026-12-08T23:33:28.578393016Z",
+      "observation_id": "observation:v4:6316d92b7b04420ce031720ea5819e30e921b0afed2cf219f69c32449f9a464d",
+      "observed_at": "2026-12-09T11:16:26.625935679Z",
       "revision": {
         "kind": "content_digest",
-        "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
+        "value": "sha256:f904f31ec9a0ea52cc02c8912605b973e81c889c18b7eacfbbc0c99c4d60f010"
       },
       "completeness": "complete",
       "status": "succeeded",
-      "evidence_checksum": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
+      "evidence_checksum": "sha256:f904f31ec9a0ea52cc02c8912605b973e81c889c18b7eacfbbc0c99c4d60f010"
     },
     {
       "source": "providers",
@@ -721,6 +721,18 @@
     },
     {
       "source": "providers",
+      "observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
+      "observed_at": "2026-12-09T11:16:26.439580751Z",
+      "revision": {
+        "kind": "content_digest",
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
+      },
+      "completeness": "complete",
+      "status": "succeeded",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
+    },
+    {
+      "source": "providers",
       "observation_id": "observation:v4:729e8d6feb6f4c5b2e66f1562488b0c485d24f3fbde81f588593c2b0fd66a27e",
       "observed_at": "2026-10-06T11:17:00.430790766Z",
       "revision": {
@@ -805,18 +817,6 @@
     },
     {
       "source": "providers",
-      "observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
-      "observed_at": "2026-12-08T23:33:28.791082878Z",
-      "revision": {
-        "kind": "content_digest",
-        "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
-      },
-      "completeness": "complete",
-      "status": "succeeded",
-      "evidence_checksum": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
-    },
-    {
-      "source": "providers",
       "observation_id": "observation:v4:8c8b3a3336e1bfee41bd31c6678eff7e63368df6c02cd9e8c2b8b32ec6947abc",
       "observed_at": "2026-09-26T13:04:35.023304033Z",
       "revision": {
@@ -853,15 +853,15 @@
     },
     {
       "source": "providers",
-      "observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
-      "observed_at": "2026-12-08T23:33:28.122937846Z",
+      "observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
+      "observed_at": "2026-12-09T11:16:26.412341368Z",
       "revision": {
         "kind": "content_digest",
-        "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
       "completeness": "complete",
       "status": "succeeded",
-      "evidence_checksum": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
     },
     {
       "source": "providers",
@@ -877,30 +877,6 @@
     },
     {
       "source": "providers",
-      "observation_id": "observation:v4:997ff78237c2a4b6cc8db26497bac638d8911c73f9cdfcbce1d1a5650509b281",
-      "observed_at": "2026-12-08T23:33:28.007643517Z",
-      "revision": {
-        "kind": "content_digest",
-        "value": "sha256:79cb6647f0ccd9c6a84d16ef8084187eec0a855578f7536a15c0878d86c9a5f1"
-      },
-      "completeness": "complete",
-      "status": "succeeded",
-      "evidence_checksum": "sha256:79cb6647f0ccd9c6a84d16ef8084187eec0a855578f7536a15c0878d86c9a5f1"
-    },
-    {
-      "source": "providers",
-      "observation_id": "observation:v4:9fd1decad35bb6dc0b3425747e0c9de0b9af4e74c615b9291f19a2b01f62118b",
-      "observed_at": "2026-12-08T23:33:28.222694701Z",
-      "revision": {
-        "kind": "content_digest",
-        "value": "sha256:2bc8b5420400fcd4a98b3decd2329577e12e15ea8709532a1d4959109ee9a363"
-      },
-      "completeness": "complete",
-      "status": "succeeded",
-      "evidence_checksum": "sha256:2bc8b5420400fcd4a98b3decd2329577e12e15ea8709532a1d4959109ee9a363"
-    },
-    {
-      "source": "providers",
       "observation_id": "observation:v4:a1fb74ed16be03352d7971fbe2f11e87a6bd8d62db29bfb3e46923add4079fb7",
       "observed_at": "2026-12-06T01:43:01.240374998Z",
       "revision": {
@@ -913,18 +889,6 @@
     },
     {
       "source": "providers",
-      "observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
-      "observed_at": "2026-12-08T23:33:28.118225819Z",
-      "revision": {
-        "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
-      },
-      "completeness": "complete",
-      "status": "succeeded",
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
-    },
-    {
-      "source": "providers",
       "observation_id": "observation:v4:acca5b102153ec115e5a3b515deb33d47c4374a2d6b2582499ba07ecd3c3534a",
       "observed_at": "2026-11-30T08:14:45.381544424Z",
       "revision": {
@@ -934,6 +898,18 @@
       "completeness": "complete",
       "status": "succeeded",
       "evidence_checksum": "sha256:2ee583d31b38014d2c17cae5975c69d66d41abfa3f220cf1a248cdcb208a8f95"
+    },
+    {
+      "source": "providers",
+      "observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
+      "observed_at": "2026-12-09T11:16:27.198237691Z",
+      "revision": {
+        "kind": "content_digest",
+        "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
+      },
+      "completeness": "complete",
+      "status": "succeeded",
+      "evidence_checksum": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
     },
     {
       "source": "providers",
@@ -1009,18 +985,6 @@
     },
     {
       "source": "providers",
-      "observation_id": "observation:v4:b6252201ad4172f14b6e4d1b70dc80459f33f2f8b589c8e19f8f670ab875f786",
-      "observed_at": "2026-12-08T23:33:28.449234033Z",
-      "revision": {
-        "kind": "content_digest",
-        "value": "sha256:542151a7d6d9e75531460daf4a7f7ce95c48e1715d85547ba378cbc2b8c9af5b"
-      },
-      "completeness": "complete",
-      "status": "succeeded",
-      "evidence_checksum": "sha256:542151a7d6d9e75531460daf4a7f7ce95c48e1715d85547ba378cbc2b8c9af5b"
-    },
-    {
-      "source": "providers",
       "observation_id": "observation:v4:b64706ac09dff2565d7f76cd7d1f00b76dc803639b0b7392cab8868438ed3cb4",
       "observed_at": "2026-10-19T15:37:07.613303579Z",
       "revision": {
@@ -1030,6 +994,18 @@
       "completeness": "complete",
       "status": "succeeded",
       "evidence_checksum": "sha256:246fbdc7ea7b340002a487eef499d24bff6f792d7fe0540f3397a9ec405ebe62"
+    },
+    {
+      "source": "providers",
+      "observation_id": "observation:v4:b7865514c4af052e34858afb5906cf3a281b1a92d7c2c62a35721fd5155a7d06",
+      "observed_at": "2026-12-09T11:16:26.384785906Z",
+      "revision": {
+        "kind": "content_digest",
+        "value": "sha256:e8896922b8a68857ff80855bcf1f540e39841825f3a5cff0eb47be0978934466"
+      },
+      "completeness": "complete",
+      "status": "succeeded",
+      "evidence_checksum": "sha256:e8896922b8a68857ff80855bcf1f540e39841825f3a5cff0eb47be0978934466"
     },
     {
       "source": "providers",
@@ -1090,18 +1066,6 @@
       "completeness": "complete",
       "status": "succeeded",
       "evidence_checksum": "sha256:fdd7724fd3466b88ac274ed10ceb56367abc5dcc7f728e2ae003ea07ae8b794d"
-    },
-    {
-      "source": "providers",
-      "observation_id": "observation:v4:cfa74569d3e5a77abb8c35d1925b9f5a6ed3148f9f2ebfffb3e2e755d6c7201c",
-      "observed_at": "2026-12-08T23:33:28.284534685Z",
-      "revision": {
-        "kind": "content_digest",
-        "value": "sha256:ba535f7de34dfbfc58e10390563f0a28399b8b4e7011c578ae3b39cca161253e"
-      },
-      "completeness": "complete",
-      "status": "succeeded",
-      "evidence_checksum": "sha256:ba535f7de34dfbfc58e10390563f0a28399b8b4e7011c578ae3b39cca161253e"
     },
     {
       "source": "providers",
@@ -1174,6 +1138,18 @@
       "completeness": "complete",
       "status": "succeeded",
       "evidence_checksum": "sha256:f925a18256e6c7a095ffaddd84b65d8d6fe7edb6aa7112c5a0acec2eac2b3504"
+    },
+    {
+      "source": "providers",
+      "observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
+      "observed_at": "2026-12-09T11:16:26.835550508Z",
+      "revision": {
+        "kind": "content_digest",
+        "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
+      },
+      "completeness": "complete",
+      "status": "succeeded",
+      "evidence_checksum": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
     },
     {
       "source": "providers",
@@ -1261,6 +1237,18 @@
     },
     {
       "source": "providers",
+      "observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
+      "observed_at": "2026-12-09T11:16:26.825884731Z",
+      "revision": {
+        "kind": "content_digest",
+        "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
+      },
+      "completeness": "complete",
+      "status": "succeeded",
+      "evidence_checksum": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
+    },
+    {
+      "source": "providers",
       "observation_id": "observation:v4:f255954918bcd57221c4c6aa99f5eb86ad27380168e2dc75e0bd833071528e7d",
       "observed_at": "2026-10-10T20:05:38.614603338Z",
       "revision": {
@@ -1318,6 +1306,18 @@
       "completeness": "complete",
       "status": "succeeded",
       "evidence_checksum": "sha256:09251a72a1e9fc6875111249cd349d0d90e8f30da1bb747d1d14499445943422"
+    },
+    {
+      "source": "providers",
+      "observation_id": "observation:v4:f9a205514a74bff21913807eb633a48d8d32464ee966b8789be48fb444790b49",
+      "observed_at": "2026-12-09T11:16:26.33946998Z",
+      "revision": {
+        "kind": "content_digest",
+        "value": "sha256:2bc8b5420400fcd4a98b3decd2329577e12e15ea8709532a1d4959109ee9a363"
+      },
+      "completeness": "complete",
+      "status": "succeeded",
+      "evidence_checksum": "sha256:2bc8b5420400fcd4a98b3decd2329577e12e15ea8709532a1d4959109ee9a363"
     },
     {
       "source": "providers",
@@ -1386,7 +1386,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "deepseek-v4-flash-0731",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1400,7 +1400,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "deepseek-v4-flash-0731-us",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1414,7 +1414,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "deepseek-v4-pro-0813",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1428,7 +1428,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "deepseek-v4-pro-0813-us",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1442,7 +1442,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "deepseek-v4.1-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1456,7 +1456,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "deepseek-v4.1-flash-1017",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1470,7 +1470,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "glm-5.2-us",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1484,7 +1484,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "glm-5.3",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1498,7 +1498,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "kimi-k3",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1512,7 +1512,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "kimi-k3.1-pro",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1526,7 +1526,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen-flash-character",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1540,7 +1540,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen-image-3.0",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1554,7 +1554,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen-image-3.0-pro",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1568,7 +1568,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen-plus-character",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1596,7 +1596,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen3.7-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1610,7 +1610,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen3.7-flash-2026-07-15",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1624,7 +1624,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen3.8-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1638,7 +1638,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen3.8-max",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1652,7 +1652,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen3.8-max-0902",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1666,7 +1666,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen3.8-omni-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1680,7 +1680,7 @@
       "provider_id": "alibaba",
       "provider_model_id": "qwen4-max",
       "source": "providers",
-      "source_observation_id": "observation:v4:946af5045dba0d4af259bd4ec6d29df0c8e4359c47edeb6f59a71dfc24a406d7",
+      "source_observation_id": "observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:0c1bbfec2a13503b1ac56a27f72ea7d7939273a5e2e3f50166468ca426b7e2cc"
@@ -1694,7 +1694,7 @@
       "provider_id": "anthropic",
       "provider_model_id": "claude-fable-5-1",
       "source": "providers",
-      "source_observation_id": "observation:v4:997ff78237c2a4b6cc8db26497bac638d8911c73f9cdfcbce1d1a5650509b281",
+      "source_observation_id": "observation:v4:59fa222b6ed70d45e9dcdab9504fd0fef422315c936421283f8e3f0f8769480f",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:79cb6647f0ccd9c6a84d16ef8084187eec0a855578f7536a15c0878d86c9a5f1"
@@ -1708,7 +1708,7 @@
       "provider_id": "anthropic",
       "provider_model_id": "claude-fable-5-2",
       "source": "providers",
-      "source_observation_id": "observation:v4:997ff78237c2a4b6cc8db26497bac638d8911c73f9cdfcbce1d1a5650509b281",
+      "source_observation_id": "observation:v4:59fa222b6ed70d45e9dcdab9504fd0fef422315c936421283f8e3f0f8769480f",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:79cb6647f0ccd9c6a84d16ef8084187eec0a855578f7536a15c0878d86c9a5f1"
@@ -1722,7 +1722,7 @@
       "provider_id": "anthropic",
       "provider_model_id": "claude-haiku-5-5",
       "source": "providers",
-      "source_observation_id": "observation:v4:997ff78237c2a4b6cc8db26497bac638d8911c73f9cdfcbce1d1a5650509b281",
+      "source_observation_id": "observation:v4:59fa222b6ed70d45e9dcdab9504fd0fef422315c936421283f8e3f0f8769480f",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:79cb6647f0ccd9c6a84d16ef8084187eec0a855578f7536a15c0878d86c9a5f1"
@@ -1736,7 +1736,7 @@
       "provider_id": "anthropic",
       "provider_model_id": "claude-opus-5",
       "source": "providers",
-      "source_observation_id": "observation:v4:997ff78237c2a4b6cc8db26497bac638d8911c73f9cdfcbce1d1a5650509b281",
+      "source_observation_id": "observation:v4:59fa222b6ed70d45e9dcdab9504fd0fef422315c936421283f8e3f0f8769480f",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:79cb6647f0ccd9c6a84d16ef8084187eec0a855578f7536a15c0878d86c9a5f1"
@@ -1750,7 +1750,7 @@
       "provider_id": "anthropic",
       "provider_model_id": "claude-opus-5-5",
       "source": "providers",
-      "source_observation_id": "observation:v4:997ff78237c2a4b6cc8db26497bac638d8911c73f9cdfcbce1d1a5650509b281",
+      "source_observation_id": "observation:v4:59fa222b6ed70d45e9dcdab9504fd0fef422315c936421283f8e3f0f8769480f",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:79cb6647f0ccd9c6a84d16ef8084187eec0a855578f7536a15c0878d86c9a5f1"
@@ -1764,7 +1764,7 @@
       "provider_id": "anthropic",
       "provider_model_id": "claude-sonnet-5-5",
       "source": "providers",
-      "source_observation_id": "observation:v4:997ff78237c2a4b6cc8db26497bac638d8911c73f9cdfcbce1d1a5650509b281",
+      "source_observation_id": "observation:v4:59fa222b6ed70d45e9dcdab9504fd0fef422315c936421283f8e3f0f8769480f",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:79cb6647f0ccd9c6a84d16ef8084187eec0a855578f7536a15c0878d86c9a5f1"
@@ -3332,7 +3332,7 @@
       "provider_id": "cerebras",
       "provider_model_id": "qwen-3.8-27b",
       "source": "providers",
-      "source_observation_id": "observation:v4:9fd1decad35bb6dc0b3425747e0c9de0b9af4e74c615b9291f19a2b01f62118b",
+      "source_observation_id": "observation:v4:f9a205514a74bff21913807eb633a48d8d32464ee966b8789be48fb444790b49",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:2bc8b5420400fcd4a98b3decd2329577e12e15ea8709532a1d4959109ee9a363"
@@ -3360,7 +3360,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "BAAI/bge-m3-multi-8k",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3388,7 +3388,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Bria/fibo-2.0",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3402,7 +3402,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Bria/fibo_edit-1.5",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3416,7 +3416,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Bria/remove_background_guided",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3430,7 +3430,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Lightricks/LTX-2.3-Fast",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3444,7 +3444,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Lightricks/LTX-2.3-Pro",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3458,7 +3458,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Lightricks/LTX-2.5-Fast",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3472,7 +3472,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Lightricks/LTX-2.5-Pro",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3486,7 +3486,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Qwen/Qwen3-ASR-0.6B",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3500,7 +3500,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Qwen/Qwen3-ASR-1.7B",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3528,7 +3528,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Qwen/Qwen3.8-27B",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3542,7 +3542,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Qwen/Qwen3.8-Flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3556,7 +3556,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Qwen/Qwen3.8-Max",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3570,7 +3570,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "Qwen/Qwen4-Max",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3584,7 +3584,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "RadixArk/DaisyRose-27B",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3598,7 +3598,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "XiaomiMiMo/MiMo-V2.6-Flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3612,7 +3612,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "XiaomiMiMo/MiMo-V2.6-Pro",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3626,7 +3626,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "anthropic/claude-opus-5",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3640,7 +3640,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "anthropic/claude-opus-5-5",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3654,7 +3654,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "anthropic/claude-sonnet-5-5",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3668,7 +3668,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3682,7 +3682,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3696,7 +3696,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3710,7 +3710,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "deepseek-ai/DeepSeek-V4.1-Flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3724,7 +3724,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3738,7 +3738,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "google/gemini-3.7-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3752,7 +3752,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "google/gemma-4-31B-it-Ultra",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3780,7 +3780,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "google/nano-banana-2",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3794,7 +3794,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "google/nano-banana-2-lite",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3808,7 +3808,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "google/nano-banana-pro",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3920,7 +3920,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "inclusionAI/Ling-3.2-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3934,7 +3934,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "inclusionAI/LingSante-3.1-air-VL",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3948,7 +3948,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "meta-models/Muse-Glimmer-30B",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3962,7 +3962,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "moonshotai/Kimi-K3",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3976,7 +3976,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "moonshotai/Kimi-K3.1-Pro",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -3990,7 +3990,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -4004,7 +4004,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -4018,7 +4018,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "openai/gpt-oss-120b-Ultra",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -4060,7 +4060,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "tencent/Hy4",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -4074,7 +4074,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "tencent/Hy4-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -4116,7 +4116,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "thinkingmachines/Inkling-2-Mini",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -4130,7 +4130,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "thinkingmachines/Inkling-2-Small",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -4144,7 +4144,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "thinkingmachines/Inkling-Small",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -4158,7 +4158,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "zai-org/GLM-5.3",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -4172,7 +4172,7 @@
       "provider_id": "deepinfra",
       "provider_model_id": "zai-org/GLM-5.3-Flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:3ee9dab92c6a1c9ddcf4a4deb507a83c277e199079ecfdd6d940d78f31644264",
+      "source_observation_id": "observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:c4994e1e7dd1862e780717e5f509d5da5cfe8739a4d7e0d213487458580f2c94"
@@ -4186,7 +4186,7 @@
       "provider_id": "deepseek",
       "provider_model_id": "deepseek-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:cfa74569d3e5a77abb8c35d1925b9f5a6ed3148f9f2ebfffb3e2e755d6c7201c",
+      "source_observation_id": "observation:v4:102967389c337349bcec5fb253d63c420fd73771c60761d51f0d810dce7cf5db",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:ba535f7de34dfbfc58e10390563f0a28399b8b4e7011c578ae3b39cca161253e"
@@ -4242,12 +4242,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/deepseek-v4p1-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4256,12 +4256,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/deepseek-v4p1-flash-1017",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4270,12 +4270,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/ember-1",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4284,12 +4284,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/glm-5p3",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4298,12 +4298,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/glm-5p3-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4312,12 +4312,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/hy4-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4326,12 +4326,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/inkling",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4340,12 +4340,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/inkling-2-mini",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4354,12 +4354,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/inkling-2-small",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4382,12 +4382,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/kimi-k3",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4396,12 +4396,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/kimi-k3p1-pro",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4424,12 +4424,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/minimax-m3",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4438,12 +4438,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/minimax-m3p1-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4466,12 +4466,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/muse-spark-open",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4480,12 +4480,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/nemotron-3-ultra-nvfp4",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4494,12 +4494,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4508,12 +4508,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/qwen3-embedding-8b",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4522,12 +4522,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/qwen3-reranker-8b",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4550,12 +4550,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/qwen3p8-2p4t-a95b",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4564,12 +4564,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/qwen3p8-max",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4578,12 +4578,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/qwen4-max",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4592,12 +4592,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/models/rune",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4606,12 +4606,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4620,12 +4620,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4634,12 +4634,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4648,12 +4648,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4662,12 +4662,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/glm-5p2-fast",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4676,12 +4676,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/glm-5p3-fast",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4690,12 +4690,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/glm-5p3-flash-flex",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4704,12 +4704,26 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/glm-5p3-flex",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
+      "reason": "provider offering has no explicit canonical model reference and was quarantined",
+      "prior_reviewed_model_link": ""
+    },
+    {
+      "code": "unresolved_model_reference",
+      "provider_id": "fireworks-ai",
+      "provider_model_id": "accounts/fireworks/routers/glm-5p3-flex-spot",
+      "source": "providers",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
+      "source_revision": {
+        "kind": "content_digest",
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
+      },
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4718,12 +4732,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/glm-5p3-spot",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4732,12 +4746,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/kimi-k3-fast",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4746,12 +4760,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/kimi-k3-spot",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4760,12 +4774,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4774,12 +4788,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/rune",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4788,12 +4802,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "accounts/fireworks/routers/spot-deepseek-v4-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4802,12 +4816,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "auto",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4816,12 +4830,12 @@
       "provider_id": "fireworks-ai",
       "provider_model_id": "firerouter/auto",
       "source": "providers",
-      "source_observation_id": "observation:v4:486709ecd839d10c8c8b9719e7621166b76427751c13cf38175917a83a4c794b",
+      "source_observation_id": "observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e"
+        "value": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d"
       },
-      "evidence_checksum": "sha256:9e6f5663044cf9eaeac5c98df6fa59563b8b66db68db6971ef086eacd2eb9e0e",
+      "evidence_checksum": "sha256:6c24d414447cd54ce47c98c4aeb3c4171dd8a275a1c5a328cdd185b2d739083d",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -4830,7 +4844,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "antigravity-preview-09-2026",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4844,7 +4858,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "antigravity-preview-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4858,7 +4872,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-3.5-flash-lite",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4872,7 +4886,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-3.5-transcribe",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4886,7 +4900,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-3.5-transcribe-live",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4900,7 +4914,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-3.6-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4914,7 +4928,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-3.7-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4928,7 +4942,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-3.8-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4942,7 +4956,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-3.8-flash-lite-tts",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4956,7 +4970,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-3.8-flash-tts",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4970,7 +4984,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-3.8-live",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4984,7 +4998,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-3.8-live-extended-thinking",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -4998,7 +5012,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-4-argon",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5012,7 +5026,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-4-carbon",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5026,7 +5040,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-4-hydrogen",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5040,7 +5054,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-4-live",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5054,7 +5068,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-4-live-translate",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5068,7 +5082,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-4-neon",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5082,7 +5096,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-decision-1",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5096,7 +5110,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-nano-banana-2.1",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5110,7 +5124,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-nano-banana-3",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5124,7 +5138,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-omni-1.1-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5138,7 +5152,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-omni-1.2-flash",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5152,7 +5166,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-robotics-er-2-preview",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5166,7 +5180,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "gemini-robotics-er-2-streaming-preview",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5180,7 +5194,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "genie-4",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5194,7 +5208,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "lyria-3.5",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5208,7 +5222,7 @@
       "provider_id": "google-ai-studio",
       "provider_model_id": "lyria-realtime-exp",
       "source": "providers",
-      "source_observation_id": "observation:v4:6477a52bfe0f12da5315fe7c2d2ce17a706349b95b1a65b3acb91f7f0fa68e55",
+      "source_observation_id": "observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:df6806acf163fa3503f3e7c53813b63e9f75950022a08d48c32b7b213219c375"
@@ -5222,7 +5236,7 @@
       "provider_id": "groq",
       "provider_model_id": "qwen/qwen3.8-27b",
       "source": "providers",
-      "source_observation_id": "observation:v4:2a7faa0da05aded3e821e4bd0fff4e649177a21147cee9a00de78e4a144aa963",
+      "source_observation_id": "observation:v4:6316d92b7b04420ce031720ea5819e30e921b0afed2cf219f69c32449f9a464d",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:f904f31ec9a0ea52cc02c8912605b973e81c889c18b7eacfbbc0c99c4d60f010"
@@ -5264,12 +5278,12 @@
       "provider_id": "mistral",
       "provider_model_id": "codestral-2508",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5278,12 +5292,12 @@
       "provider_id": "mistral",
       "provider_model_id": "codestral-embed",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5292,12 +5306,12 @@
       "provider_id": "mistral",
       "provider_model_id": "codestral-embed-2505",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5306,12 +5320,12 @@
       "provider_id": "mistral",
       "provider_model_id": "codestral-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5348,12 +5362,12 @@
       "provider_id": "mistral",
       "provider_model_id": "magistral-medium-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5362,12 +5376,12 @@
       "provider_id": "mistral",
       "provider_model_id": "magistral-small-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5376,12 +5390,12 @@
       "provider_id": "mistral",
       "provider_model_id": "ministral-14b-2512",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5390,12 +5404,12 @@
       "provider_id": "mistral",
       "provider_model_id": "ministral-14b-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5404,12 +5418,12 @@
       "provider_id": "mistral",
       "provider_model_id": "ministral-3b-2512",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5418,12 +5432,12 @@
       "provider_id": "mistral",
       "provider_model_id": "ministral-3b-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5432,12 +5446,12 @@
       "provider_id": "mistral",
       "provider_model_id": "ministral-8b-2512",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5446,12 +5460,12 @@
       "provider_id": "mistral",
       "provider_model_id": "ministral-8b-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5460,12 +5474,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-code-fim-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5474,12 +5488,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-code-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5488,12 +5502,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-embed",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5502,12 +5516,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-embed-2312",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5516,12 +5530,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-medium",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5530,12 +5544,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-medium-2604",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5544,12 +5558,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-medium-3",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5558,12 +5572,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-medium-3-5",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5572,12 +5586,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-medium-3.5",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5586,12 +5600,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-medium-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5600,12 +5614,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-moderation-2603",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5614,12 +5628,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-ocr-2512",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5628,12 +5642,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-ocr-3",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5642,12 +5656,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-ocr-3-0",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5656,12 +5670,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-ocr-4",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5670,12 +5684,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-ocr-4-1",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5684,12 +5698,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-ocr-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5698,12 +5712,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-small-2603",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5712,12 +5726,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-small-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5726,12 +5740,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-vibe-cli-fast",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5740,12 +5754,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-vibe-cli-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5754,12 +5768,12 @@
       "provider_id": "mistral",
       "provider_model_id": "mistral-vibe-cli-with-tools",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5768,12 +5782,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-2602",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5782,12 +5796,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5796,12 +5810,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-realtime-2602",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5810,12 +5824,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-realtime-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5824,12 +5838,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-transcribe-3",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5838,12 +5852,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-transcribe-3-0",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5852,12 +5866,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-transcribe-realtime-2602",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5866,12 +5880,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-transcribe-realtime-3",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5880,12 +5894,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-transcribe-realtime-3-0",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5894,12 +5908,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-tts-2603",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5908,12 +5922,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-tts-3",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5922,12 +5936,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-tts-3-0",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5936,12 +5950,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-mini-tts-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5950,12 +5964,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-small-2507",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5964,12 +5978,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-small-latest",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5978,12 +5992,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-small-transcribe-3",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -5992,12 +6006,12 @@
       "provider_id": "mistral",
       "provider_model_id": "voxtral-small-transcribe-3-0",
       "source": "providers",
-      "source_observation_id": "observation:v4:a7cacdf4a64d386d84a148749a378a88bb2014586f2988af10bc8a1d082165ce",
+      "source_observation_id": "observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea"
+        "value": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68"
       },
-      "evidence_checksum": "sha256:1597f3108c35ce78c3287ff913e849d85714ae80ab0a252d051bde6e406349ea",
+      "evidence_checksum": "sha256:4ae513967b7a05b7fc52f140510816adbdd155c0d3247bf7b631ce8713585e68",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -6006,12 +6020,12 @@
       "provider_id": "moonshot-ai",
       "provider_model_id": "kimi-k3.1-pro",
       "source": "providers",
-      "source_observation_id": "observation:v4:b6252201ad4172f14b6e4d1b70dc80459f33f2f8b589c8e19f8f670ab875f786",
+      "source_observation_id": "observation:v4:b7865514c4af052e34858afb5906cf3a281b1a92d7c2c62a35721fd5155a7d06",
       "source_revision": {
         "kind": "content_digest",
-        "value": "sha256:542151a7d6d9e75531460daf4a7f7ce95c48e1715d85547ba378cbc2b8c9af5b"
+        "value": "sha256:e8896922b8a68857ff80855bcf1f540e39841825f3a5cff0eb47be0978934466"
       },
-      "evidence_checksum": "sha256:542151a7d6d9e75531460daf4a7f7ce95c48e1715d85547ba378cbc2b8c9af5b",
+      "evidence_checksum": "sha256:e8896922b8a68857ff80855bcf1f540e39841825f3a5cff0eb47be0978934466",
       "reason": "provider offering has no explicit canonical model reference and was quarantined",
       "prior_reviewed_model_link": ""
     },
@@ -6020,7 +6034,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-6-astra",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6034,7 +6048,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-6-astra-healthcare",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6048,7 +6062,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-6-luna",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6062,7 +6076,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-6-sol",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6076,7 +6090,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-6.1-sol-healthcare",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6090,7 +6104,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-6.1-terra",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6104,7 +6118,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-6.2-astra",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6118,7 +6132,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-6.2-astra-healthcare",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6132,7 +6146,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-6.2-sol",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6146,7 +6160,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-6.2-sol-healthcare",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6160,7 +6174,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-image-2.5-flare",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6174,7 +6188,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-image-2.5-flare-2026-09-08",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6188,7 +6202,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-image-2.5-sunburst",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6202,7 +6216,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-image-2.5-sunburst-2026-09-08",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6216,7 +6230,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-image-2.6-flare",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6230,7 +6244,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-image-2.6-sunburst",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6244,7 +6258,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-live-1",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6258,7 +6272,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-live-1.1",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6272,7 +6286,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-live-transcribe",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
@@ -6286,7 +6300,7 @@
       "provider_id": "openai",
       "provider_model_id": "gpt-transcribe",
       "source": "providers",
-      "source_observation_id": "observation:v4:8b17d5e460ac0e07cda8e897d2ef390ef7aca6dbfc98e0a510cf4f721b33a49a",
+      "source_observation_id": "observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b",
       "source_revision": {
         "kind": "content_digest",
         "value": "sha256:8a0dd4c1db5d4a84136d4d995af13730c31c66b31b11ac300b20408e370fa74d"
