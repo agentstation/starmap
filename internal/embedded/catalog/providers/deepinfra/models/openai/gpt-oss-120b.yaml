@@ -87,6 +87,14 @@ reasoning:
   - medium
   - high
   default: null
+billing:
+  text_chat:
+    input:
+    - input
+    - cache_read
+    output:
+    - output
+    request_charge: false
 
 # Model pricing
 pricing:

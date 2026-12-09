@@ -88,6 +88,13 @@ reasoning:
   - high
   - maximum
   default: null
+billing:
+  text_chat:
+    input:
+    - input
+    output:
+    - output
+    request_charge: false
 
 # Model pricing
 pricing:
