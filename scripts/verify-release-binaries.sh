@@ -21,8 +21,8 @@ while IFS= read -r binary; do
 		continue
 	fi
 
-	if [[ "${build_info%%$'\n'*}" != *": go1.27.4" ]]; then
-		printf 'release binary does not use Go 1.27.4: %s\n' "$binary" >&2
+	if [[ "${build_info%%$'\n'*}" != *": go1.27.5" ]]; then
+		printf 'release binary does not use Go 1.27.5: %s\n' "$binary" >&2
 		exit 1
 	fi
 
