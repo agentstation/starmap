@@ -8,7 +8,7 @@ See [ARCHITECTURE.md](docs/ARCHITECTURE.md) for the system design.
 
 ## Go Development Standards
 
-**Starmap and Starport use Go 1.27.4 for development, CI, and releases.** Write idiomatic, thread-safe, production-ready code:
+**Starmap and Starport use Go 1.27.5 for development, CI, and releases.** Write idiomatic, thread-safe, production-ready code:
 
 - **Simplicity over cleverness** - Follow Effective Go, prioritize readability
 - **Thread safety first** - Deep copies for shared data, proper RWMutex usage
@@ -55,8 +55,8 @@ make testdata PROVIDER=openai           # Refresh one governed provider fixture
 
 ## Tech Stack
 
-- **Module requirement**: Go 1.27.4
-- **Development/release toolchain**: Go 1.27.4
+- **Module requirement**: Go 1.27.5
+- **Development/release toolchain**: Go 1.27.5
 - **Build System**: Make (see Makefile)
 - **Key Dependencies**: zerolog (logging), cobra (CLI), goccy/go-yaml (YAML)
 - **Testing**: Go testing, testdata pattern with `-update` flag

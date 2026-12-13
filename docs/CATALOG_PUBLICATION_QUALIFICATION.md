@@ -41,7 +41,7 @@ Older workflow revisions can attempt fresh acquisition if their Actions artifact
 Use the current publisher with an explicit receipt to avoid that behavior.
 Wait for the retry to complete, then inspect its run attempt and verify the published channel assets.
 
-Qualification requires GitHub read access and Go 1.27.4.
+Qualification requires GitHub read access and Go 1.27.5.
 It downloads the captured immutable assets and verifies five attestations.
 It restores the captured checkpoint and compares the restored artifact with the captured archive.
 Attestations must identify the expected publisher source and run. Later channel updates do not invalidate the captured, attested channel bytes.
