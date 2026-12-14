@@ -1,4 +1,4 @@
-export GOTOOLCHAIN := go1.27.4
+export GOTOOLCHAIN := go1.27.5
 
 # Starmap Makefile
 # AI Model Catalog CLI
