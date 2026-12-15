@@ -7,8 +7,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:f0c202faeddac12eb1933fa6d5c8fa08329163d52c4663ecd2c174dfdf87f4cc
-    observed_at: "2026-12-09T11:16:26.825884731Z"
+    observation_id: observation:v4:ca636dd18788f21c04194510082186ca1ece3168ed9c1e4f1a4fe145c5eb7134
+    observed_at: "2026-12-15T05:04:59.087040483Z"
     model_ids:
     - deepseek-v4-flash-0731
     - deepseek-v4-flash-0731-us
@@ -83,8 +83,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:59fa222b6ed70d45e9dcdab9504fd0fef422315c936421283f8e3f0f8769480f
-    observed_at: "2026-12-09T11:16:26.569345969Z"
+    observation_id: observation:v4:0c9e2fc964712241e60586459fd7e018fd31288c7e672e207d3a811a2d3d178a
+    observed_at: "2026-12-15T05:04:59.397767208Z"
     model_ids:
     - claude-fable-5
     - claude-fable-5-1
@@ -110,10 +110,11 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:f9a205514a74bff21913807eb633a48d8d32464ee966b8789be48fb444790b49
-    observed_at: "2026-12-09T11:16:26.33946998Z"
+    observation_id: observation:v4:00a48286da60ea9ba3e8c30a6288ef7ad00f200d37710c7bca8e9205d1b482d8
+    observed_at: "2026-12-15T05:04:59.325592113Z"
     model_ids:
     - gpt-oss-120b
+    - inkling-2-small
     - qwen-3.8-27b
   additions: null
 - publisher_id: starmap-public
@@ -125,8 +126,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:d85a68375be90d353392287f1368fa336150b90ae9b744d585650a96ebda226d
-    observed_at: "2026-12-09T11:16:26.835550508Z"
+    observation_id: observation:v4:787cdff2033f10528414681a499ee4a90d1eb551b89c22b4ba4ba7f5c3fcab16
+    observed_at: "2026-12-15T05:04:59.655209421Z"
     model_ids:
     - BAAI/bge-base-en-v1.5
     - BAAI/bge-en-icl
@@ -184,6 +185,7 @@
     - Qwen/Qwen3.8-27B
     - Qwen/Qwen3.8-Flash
     - Qwen/Qwen3.8-Max
+    - Qwen/Qwen4-35B-A3B
     - Qwen/Qwen4-Max
     - RadixArk/DaisyRose-27B
     - ResembleAI/chatterbox-multilingual
@@ -202,11 +204,7 @@
     - anthropic/claude-sonnet-4-6
     - anthropic/claude-sonnet-5
     - anthropic/claude-sonnet-5-5
-    - black-forest-labs/FLUX-1-dev
-    - black-forest-labs/FLUX-1-schnell
     - black-forest-labs/FLUX-1.1-pro
-    - black-forest-labs/FLUX-2-dev
-    - black-forest-labs/FLUX-2-klein-4b
     - black-forest-labs/FLUX-2-klein-9b
     - black-forest-labs/FLUX-2-max
     - black-forest-labs/FLUX-2-pro
@@ -222,6 +220,7 @@
     - deepseek-ai/DeepSeek-V4-Pro-0813
     - deepseek-ai/DeepSeek-V4.1-Flash
     - deepseek-ai/DeepSeek-V4.1-Flash-1017
+    - deepseek-ai/DeepSeek-V4.1-Flash-1214
     - google/gemini-2.5-flash
     - google/gemini-2.5-pro
     - google/gemini-3-pro-image
@@ -304,8 +303,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:102967389c337349bcec5fb253d63c420fd73771c60761d51f0d810dce7cf5db
-    observed_at: "2026-12-09T11:16:26.71943983Z"
+    observation_id: observation:v4:ce8172222fc94289ecdaae514e37af68b8e704ff935d2e9f82211e5925d9fcd2
+    observed_at: "2026-12-15T05:04:59.211773257Z"
     model_ids:
     - deepseek-flash
     - deepseek-v4-pro
@@ -319,11 +318,12 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:718e731d740a6e1a43a7c2a7c4e64120d5bb9cc6bd709c50235edcd7e449c832
-    observed_at: "2026-12-09T11:16:26.439580751Z"
+    observation_id: observation:v4:cc51749a77e5702f4865cc23948b3edaf45947dd7e5a24146e9cbfd41f58ae35
+    observed_at: "2026-12-15T05:04:59.242441141Z"
     model_ids:
     - accounts/fireworks/models/deepseek-v4p1-flash
     - accounts/fireworks/models/deepseek-v4p1-flash-1017
+    - accounts/fireworks/models/deepseek-v4p1-flash-1214
     - accounts/fireworks/models/ember-1
     - accounts/fireworks/models/glm-5p3
     - accounts/fireworks/models/glm-5p3-flash
@@ -346,18 +346,37 @@
     - accounts/fireworks/models/qwen4-max
     - accounts/fireworks/models/rune
     - accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex
+    - accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot
     - accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot
     - accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast
+    - accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot
+    - accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast
+    - accounts/fireworks/routers/deepseek-v4p1-flash-1214-us
     - accounts/fireworks/routers/deepseek-v4p1-flash-spot
+    - accounts/fireworks/routers/deepseek-v4p1-flash-us-spot
+    - accounts/fireworks/routers/ember-1-spot
     - accounts/fireworks/routers/glm-5p2-fast
     - accounts/fireworks/routers/glm-5p3-fast
     - accounts/fireworks/routers/glm-5p3-flash-flex
+    - accounts/fireworks/routers/glm-5p3-flash-flex-spot
+    - accounts/fireworks/routers/glm-5p3-flash-spot
+    - accounts/fireworks/routers/glm-5p3-flash-us-spot
     - accounts/fireworks/routers/glm-5p3-flex
     - accounts/fireworks/routers/glm-5p3-flex-spot
     - accounts/fireworks/routers/glm-5p3-spot
+    - accounts/fireworks/routers/glm-5p3-us-spot
+    - accounts/fireworks/routers/hy4-flash-spot
+    - accounts/fireworks/routers/inkling-2-mini-spot
     - accounts/fireworks/routers/kimi-k3-fast
     - accounts/fireworks/routers/kimi-k3-spot
+    - accounts/fireworks/routers/kimi-k3-us-spot
+    - accounts/fireworks/routers/kimi-k3p1-pro-spot
     - accounts/fireworks/routers/kimi-k3p1-pro-ultrafast
+    - accounts/fireworks/routers/kimi-k3p1-pro-us-spot
+    - accounts/fireworks/routers/muse-spark-open-spot
+    - accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot
+    - accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot
+    - accounts/fireworks/routers/qwen4-max-spot
     - accounts/fireworks/routers/rune
     - accounts/fireworks/routers/spot-deepseek-v4-flash
     - auto
@@ -372,8 +391,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:22d35e8e9cc44a23a1717042e0ccf21fdfcd073a3c6a4d959e424ea398b500d0
-    observed_at: "2026-12-09T11:16:26.221870423Z"
+    observation_id: observation:v4:4a14d14405f1880a27a17a7ab568f5a684263426668901a9b1b88b57e371e22c
+    observed_at: "2026-12-15T05:04:59.467325829Z"
     model_ids:
     - antigravity-preview-05-2026
     - antigravity-preview-09-2026
@@ -435,6 +454,8 @@
     - gemini-pro-latest
     - gemini-robotics-er-2-preview
     - gemini-robotics-er-2-streaming-preview
+    - gemini-transcribe-1
+    - gemini-transcribe-live-1
     - gemma-4-26b-a4b-it
     - gemma-4-31b-it
     - genie-4
@@ -453,8 +474,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:6316d92b7b04420ce031720ea5819e30e921b0afed2cf219f69c32449f9a464d
-    observed_at: "2026-12-09T11:16:26.625935679Z"
+    observation_id: observation:v4:948655157d64f01061cb77a1a35b3495f3dd008f529eedfd0e24b9553c6d220e
+    observed_at: "2026-12-15T05:04:59.455127527Z"
     model_ids:
     - allam-2-7b
     - canopylabs/orpheus-arabic-saudi
@@ -494,8 +515,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:95b11d0701e2c594859392fcfdd190f76b93b49880295c807ef913b4ca40a621
-    observed_at: "2026-12-09T11:16:26.412341368Z"
+    observation_id: observation:v4:4c5672bd9d6b890e19cc229691ee667e3fc63e9c803ac20ec474e41ae9becb7e
+    observed_at: "2026-12-15T05:04:59.109021717Z"
     model_ids:
     - codestral-2508
     - codestral-embed
@@ -558,8 +579,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:b7865514c4af052e34858afb5906cf3a281b1a92d7c2c62a35721fd5155a7d06
-    observed_at: "2026-12-09T11:16:26.384785906Z"
+    observation_id: observation:v4:30a909adfa6eacef813926a24a19c45951f3c147c88b44673c2b80535fc36f44
+    observed_at: "2026-12-15T05:04:59.480766479Z"
     model_ids:
     - kimi-k2.6
     - kimi-k2.7-code
@@ -576,8 +597,8 @@
   public: true
   authority: scope
   inventory:
-    observation_id: observation:v4:ad0dea9ffcab3e328c60c5cc60e0113f2393d56368b74757eab7661dd80ad79b
-    observed_at: "2026-12-09T11:16:27.198237691Z"
+    observation_id: observation:v4:8d3cdb9246794b2965c9f57fdb4171ed9fc66fc4e6605c777ac6e4e06d0bc03f
+    observed_at: "2026-12-15T05:04:59.91688309Z"
     model_ids:
     - chat-latest
     - gpt-4.1
@@ -597,14 +618,6 @@
     - gpt-4o-mini-tts-2025-12-15
     - gpt-4o-transcribe
     - gpt-4o-transcribe-diarize
-    - gpt-5
-    - gpt-5-2025-08-07
-    - gpt-5-mini
-    - gpt-5-mini-2025-08-07
-    - gpt-5-nano
-    - gpt-5-nano-2025-08-07
-    - gpt-5-pro
-    - gpt-5-pro-2025-10-06
     - gpt-5-search-api
     - gpt-5-search-api-2025-10-14
     - gpt-5.1
@@ -632,14 +645,18 @@
     - gpt-6-astra
     - gpt-6-astra-healthcare
     - gpt-6-luna
+    - gpt-6-luna-healthcare
     - gpt-6-sol
     - gpt-6.1-sol
     - gpt-6.1-sol-healthcare
     - gpt-6.1-terra
+    - gpt-6.1-terra-healthcare
     - gpt-6.2-astra
     - gpt-6.2-astra-healthcare
     - gpt-6.2-sol
     - gpt-6.2-sol-healthcare
+    - gpt-6.3-astra
+    - gpt-6.3-astra-healthcare
     - gpt-audio
     - gpt-audio-1.5
     - gpt-audio-2025-08-28
@@ -667,8 +684,6 @@
     - gpt-realtime-translate
     - gpt-realtime-whisper
     - gpt-transcribe
-    - o3
-    - o3-2025-04-16
     - omni-moderation-2024-09-26
     - omni-moderation-latest
     - text-embedding-3-large
