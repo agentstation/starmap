@@ -1,6 +1,6 @@
 schema_version: 2
-generation_id: bindings-4b9474ef5f22a72cd5c2bd98a150a710ade98b822b1a4b0c8e1511a9aca382c1.local.1dcda0d97b7f
-catalog_digest: sha256:94befe01874b5735c7d6ad1f52b6bf756b872758ce30a08047364870d5da6181
+generation_id: bindings-e625cb99e77452b91cf3ce5734eabbf7b81f2231c5844a7792498803ed4777f7.local.f22a069176bd
+catalog_digest: sha256:0fd2701d886f0da70b6ff657067ffb8e7ae623fac85cdb6f3fd8aa2f5fad3c52
 models:
   - model: ai21/jamba-1-5-large
     endpoints:
