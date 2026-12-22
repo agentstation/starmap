@@ -325,7 +325,9 @@ write. There is no last-writer-wins fallback.
 
 The standalone `starmap serve` command uses the CLI's filesystem generation
 store by default. An embedding server selects storage before client
-construction. Use `storage.NewFilesystem` for a persistent local path. For an
+construction.
+
+Use `storage.NewFilesystem` for a persistent local path. For an
 S3-compatible bucket, compose `s3store.New` with `storage.NewObject`. Then inject
 the selected store through `starmap.WithCatalogStore`. Storage mode,
 paths, bucket, prefix, client, credentials, and lifecycle remain deployment

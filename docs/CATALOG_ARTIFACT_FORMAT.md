@@ -201,6 +201,7 @@ equal its catalog layer digest. Publication reads ORAS's immutable manifest
 reference and pulls by that digest. Both the returned layer descriptor and the
 downloaded archive bytes must equal the release archive SHA-256. Publication also
 compares the detached statement byte-for-byte. Tags are discovery aids only.
+
 Enterprise consumers pin the manifest reference and validate the catalog layer
 against a trusted release or hosted archive checksum. This follows ORAS's
 [single-file layer media-type convention](https://oras.land/docs/1.2/how_to_guides/pushing_and_pulling/)

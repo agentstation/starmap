@@ -51,7 +51,8 @@ GOLANGCI_LINT_VERSION=2.14.0
 GOLANGCI_LINT_INSTALL=github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v$(GOLANGCI_LINT_VERSION)
 SWAG_VERSION=2.0.0-rc4
 SWAG_RUN=$(GOCMD) run github.com/swaggo/swag/v2/cmd/swag@v$(SWAG_VERSION)
-TECHNICAL_WRITING?=$(HOME)/.agents/skills/technical-writing/scripts/technical-writing
+TECHNICAL_WRITING?=$(or $(wildcard $(HOME)/.agents/skills/writing/scripts/technical-writing),\
+    $(HOME)/.agents/skills/technical-writing/scripts/technical-writing)
 
 # Colors for output
 RED=\033[0;31m
@@ -209,7 +210,7 @@ lint: ## Run golangci-lint and goago
 	@echo "$(GREEN)Linting complete$(NC)"
 
 technical-writing-check: ## Check the glossary and maintained technical prose
-	@test -x "$(TECHNICAL_WRITING)" || (echo "$(RED)technical-writing skill not found at $(TECHNICAL_WRITING)$(NC)" && exit 1)
+	@test -x "$(TECHNICAL_WRITING)" || (echo "$(RED)technical-writing linter not found at $(TECHNICAL_WRITING)$(NC)" && exit 1)
 	$(TECHNICAL_WRITING) glossary check
 	$(TECHNICAL_WRITING) glossary update --check
 	$(TECHNICAL_WRITING) lint . --mode strict --format text

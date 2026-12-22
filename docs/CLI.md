@@ -202,6 +202,7 @@ starmap config paths --inspect --max-entries 20000 --output wide
 ```
 
 Inspection reports present, absent, unavailable, and inapplicable locations. It reads matching directory entries without creating product files or opening a catalog runtime.
+
 The default budget is 10,000 entries. `--max-entries` requires `--inspect` and accepts 1 through 100,000.
 Unmatched directory entries also consume the budget. A scan that reaches its budget can report `complete: false` even at the directory boundary.
 The budget bounds metadata entries, not elapsed time on slow storage. Inspection is not an atomic snapshot or a readiness verdict.
@@ -332,6 +333,7 @@ The path report includes `source_cache` and `source_checkout`. Reading the repor
 
 `STARMAP_HOME` and `STARMAP_CACHE_DIR` select the same cache root used by these adapters.
 An explicit `update --sources-dir` overrides both source parents. `STARMAP_SOURCES_DIR` remains its environment fallback.
+
 Absolute overrides retain their exact locations. Relative overrides require the explicit configuration-root declaration above.
 Use absolute paths for service configuration.
 Provider and author logo projection uses the selected checkout parent.
