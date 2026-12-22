@@ -557,6 +557,7 @@ Credential references and resolved values do not appear in these scope records.
 
 `DecodeCatalogGeneration` verifies the manifest, payload, schema agreement, and referenced receipts before activation.
 The current decoder accepts schemas 6 through 9. Schema 6 has no scope records. Schema 7 adds effective scopes. Consumers reject schemas beyond their declared support.
+
 Legacy receipts keep their original payload bytes and identity during restore. Older binaries cannot read the new format merely because the new decoder reads old formats.
 
 An operation can open a `RetainDecodedCatalogs` scope to decode equal complete payload bytes one time. The scope changes no manifest, schema, or receipt check.
@@ -783,6 +784,7 @@ Replay also preserves exclusions for metadata resets and their original provider
 
 Manual heads and batches use version 4. Readers also accept versions 1, 2, and 3.
 Version 1 batches cannot contain resets. Version 2 batches permit provider resets, and version 3 also permits metadata resets.
+
 Version 4 adds history checkpoints. New head versions cause older readers to refuse the history.
 Recovery validates reset scopes and matching replacement receipts before applying any retained inputs.
 

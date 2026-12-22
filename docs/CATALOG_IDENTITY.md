@@ -47,6 +47,7 @@ uses a comparable `OfferingKey` and typed `ProviderModelID` and
 `ModelDefinitionID` values. It owns all provider-specific service facts.
 Request-body
 overrides retain exact JSON values rather than passing through `map[string]any`.
+
 `catalogs.ModelDefinition` is its structurally disjoint complement. It owns
 canonical authorship, release metadata, typed lineage, weights, architecture,
 and intrinsic capabilities. It cannot contain provider service facts.
@@ -85,6 +86,7 @@ indexes.
 
 `endpoints.yaml` is a versioned, digest-bound generated projection of that
 join. It is inspectable output, not an editable source or a third authority.
+
 Catalog schema version 3 introduced the `author_models` and `provider_models`
 construction-record collections. Schema version 4 adds provider credential
 profiles and plane references. The current reader accepts schemas 6 through 10. It rejects earlier schemas.

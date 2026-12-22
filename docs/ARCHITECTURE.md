@@ -660,7 +660,9 @@ cross-origin redirects. It permits plain HTTP only for loopback addresses.
 
 The subscriber requires a `storage.Store` that the caller owns.
 `remote.NewContext` loads its verified current generation under the caller
-context. It starts no goroutine or remote request. An optional pinned bootstrap
+context. It starts no goroutine or remote request.
+
+An optional pinned bootstrap
 commits only into an empty store. A durable current generation wins. Corrupt or
 unavailable durable state causes construction to fail. `State` returns one
 atomic catalog, generation identity, payload checksum, timestamp, and sequence.
