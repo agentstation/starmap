@@ -10,6 +10,7 @@ New setting names and API concepts below are proposals unless marked existing.
 
 Updated: 2026-09-05. Status: engineering draft after verified review.
 The review resolution and canonical plan distinguish proposed contracts from implementation evidence.
+
 The [storage review](STORAGE_REVIEW.md) records current file locations and backend behavior.
 The [storage revision](../../plans/proof/starport-production-catalog/storage-revision-2026-09-05/REVIEW_RESOLUTION.md) maps its fourteen findings to the contracts below.
 The accepted [latency target](LATENCY_REVIEW.md) adds the request-path contracts in section 8.9.

@@ -766,6 +766,7 @@ The focused lifecycle fixture uses a small valid durable generation. CSP22 retai
 
 Classification: verified contract conflict owned by CSP2.
 D6 prohibits constructor network requests. The current constructor calls `Current` on caller-supplied storage, including the existing S3 object adapter.
+
 A strict offline constructor and automatic remote-store loading require separate operations. Permitting explicit storage reads would require an accepted clarification to D6.
 The owner question remains pending. Network-silence acceptance stays UNVERIFIED.
 
@@ -1284,6 +1285,7 @@ The [manual retention proof](../../plans/proof/starport-production-catalog/csp3/
 Manual acquisition needs operation ownership throughout source preparation and catalog publication.
 `Runtime.UpdateObservations` now provides that boundary. The callback receives the current catalog and a separate trusted baseline.
 `Runtime.ObservationInputs` exposes the same immutable snapshots for read-only preparation. It reads no source and writes no files.
+
 A callback failure or empty result preserves state. Shutdown cancels the callback and rejects its late result.
 
 A focused regression reproduced a retired provider fact returning through a local catalog projection.

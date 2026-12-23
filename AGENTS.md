@@ -31,7 +31,7 @@ See [ARCHITECTURE.md](docs/ARCHITECTURE.md) for the system design.
 ### Technical writing
 
 - Use `GLOSSARY.md` for developer-facing prose.
-- Use the `technical-writing` skill before you edit durable prose.
+- Use the `writing` skill before you edit durable prose.
 - Run `make technical-writing-check` after each durable prose change.
 - Strict mode applies to maintained documentation and source comments.
 - The project policy excludes historical reviews and structured catalog data.
@@ -182,6 +182,7 @@ it here.
 `verify-provider-fixture-drift.sh` owns the fixture maximum-age and wire-drift
 policy. Offline tests stay hermetic. `Fixture.Verify` checks identity, bytes,
 and the content digest. It never consults the calendar.
+
 `Fixture.VerifyFreshness` enforces `max_age`. Only this credentialed gate calls
 it. A live capture must clear a stale or drifted fixture. Clear a reported
 fixture with `make testdata PROVIDER=<provider-id>`.

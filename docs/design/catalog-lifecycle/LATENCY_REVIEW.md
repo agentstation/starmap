@@ -192,6 +192,7 @@ It is not a universal mechanism for low gateway overhead.
 **F6. Advisory fleet state still uses synchronous I/O.** Route planning calls availability refresh.
 The [shared availability implementation][sp-health] scans peer records and reads their values when its refresh interval permits.
 Health transitions can synchronously publish shared state.
+
 The [shared latency tracker][sp-latency] can also read peers or publish a snapshot from a request callback.
 Some operations use a background context without a request deadline.
 The default five-second refresh interval limits frequency, but the request that starts the refresh still pays its cost.

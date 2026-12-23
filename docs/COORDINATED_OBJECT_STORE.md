@@ -73,6 +73,7 @@ Required content can exceed retention targets. The retention report then sets `O
 `Current` and `Get` create temporary reader claims while they load stored bytes.
 `AcquireGeneration` returns independent bytes and a release function that retains stored content until successful release.
 If the caller cancels the acquisition context, reader protection continues.
+
 The release function supports repeated calls and retries after a failed release.
 Release uses a separate thirty-second timeout. Failed acquisition also attempts cleanup with a separate timeout after a possibly accepted claim.
 If coordination remains unavailable, cleanup can fail and leave a claim for fenced recovery.
